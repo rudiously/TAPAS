@@ -1,0 +1,96 @@
+{
+  "city": "lucknow",
+  "city_name": "Lucknow",
+  "status": "insufficient_observation_coverage",
+  "data_classification": "real_legacy_validation",
+  "sources": [
+    {
+      "id": "LC09_L2SP_144042_20260527_02_T1",
+      "acquired_at": "2026-05-27T05:06:35.564016Z",
+      "platform": "landsat-9",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.0,
+      "files": [
+        "data/processed/lucknow/landsat_validation.geojson",
+        "data/processed/lucknow/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "acquisition_dates": [
+    "2026-05-27"
+  ],
+  "grid_resolution_m": 500,
+  "crs": "EPSG:32644",
+  "total_grid_cells": 1800,
+  "valid_grid_cells": 112,
+  "observation_coverage_pct": 6.222222222222222,
+  "coverage_pct_by_date": {
+    "2026-05-27": 6.222222222222222
+  },
+  "valid_grid_cells_by_date": {
+    "2026-05-27": 112
+  },
+  "rows": 112,
+  "columns": [
+    "grid_id",
+    "geometry",
+    "observed_lst_celsius",
+    "city",
+    "observation_date",
+    "landsat_scene_id",
+    "data_classification",
+    "valid_lst_samples",
+    "lst_sample_coverage",
+    "ndvi_mean",
+    "ndbi_mean",
+    "ndwi_mean",
+    "estimated_albedo",
+    "frac_vegetation",
+    "frac_water",
+    "frac_impervious",
+    "building_density",
+    "elevation_m",
+    "air_temp_max",
+    "wind_speed_mean",
+    "solar_radiation",
+    "optical_sample_coverage",
+    "sentinel_scene_id"
+  ],
+  "available_real_predictors": [],
+  "missing_feature_pct": {
+    "ndvi_mean": 100.0,
+    "ndbi_mean": 100.0,
+    "ndwi_mean": 100.0,
+    "estimated_albedo": 100.0,
+    "frac_vegetation": 100.0,
+    "frac_water": 100.0,
+    "frac_impervious": 100.0,
+    "building_density": 100.0,
+    "elevation_m": 100.0,
+    "air_temp_max": 100.0,
+    "wind_speed_mean": 100.0,
+    "solar_radiation": 100.0
+  },
+  "observed_lst_celsius": {
+    "min": 36.3680850758272,
+    "max": 47.1799848615917,
+    "mean": 42.91164621467288
+  },
+  "pixel_qa_verified": false,
+  "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+  "hotspot_analysis_eligible": false,
+  "hotspot_scope": null,
+  "hotspot_eligible_dates": [],
+  "real_data_training_eligible": false,
+  "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+  "known_limitations": [
+    "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+    "Legacy nominal 500 m geometry is retained and only reprojected.",
+    "Grid aggregation does not increase the native thermal observation resolution.",
+    "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+    "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+  ],
+  "minimum_lst_sample_coverage": null,
+  "observations_file": "data/real/lucknow/legacy_validation/observations.parquet",
+  "quality_report_file": "data/real/lucknow/legacy_validation/quality.json"
+}

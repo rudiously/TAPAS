@@ -1,0 +1,169 @@
+{
+  "city": "patna",
+  "city_name": "Patna",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_141042_20260412_02_T1",
+      "acquired_at": "2026-04-12T04:48:19.691842Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.47,
+      "files": [
+        "data/processed/patna/landsat_validation.geojson",
+        "data/processed/patna/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-12"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 2343,
+  "observed_lst_celsius": {
+    "min": 26.846726361443014,
+    "max": 46.73268127441406,
+    "mean": 37.71768217355691
+  },
+  "valid_grid_cells": 2343,
+  "analysis_dates": [
+    "2026-04-12"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-04-12",
+      "valid_cells": 2343,
+      "evaluated_cells": 2343,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 37.71768217355691,
+      "max_observed_lst_celsius": 46.73268127441406,
+      "nominal_hotspot_count": 462,
+      "nominal_coldspot_count": 448,
+      "nominal_class_counts": {
+        "not_significant": 1433,
+        "very_hot_hotspot": 253,
+        "very_cold_coldspot": 252,
+        "hot_hotspot": 121,
+        "cold_coldspot": 114,
+        "moderate_hotspot": 88,
+        "moderate_coldspot": 82
+      },
+      "fdr_hotspot_count": 258,
+      "fdr_coldspot_count": 256,
+      "cluster_count": 10,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "patna-2026-04-12-H001",
+      "observation_date": "2026-04-12",
+      "cell_count": 40,
+      "area_km2": 9.99999999999872,
+      "mean_observed_lst_celsius": 41.549776039981516,
+      "max_observed_lst_celsius": 44.142356872558594,
+      "mean_gi_z_score": 3.385083554523425,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H002",
+      "observation_date": "2026-04-12",
+      "cell_count": 5,
+      "area_km2": 1.249999999999767,
+      "mean_observed_lst_celsius": 40.88679404605219,
+      "max_observed_lst_celsius": 41.3804141773897,
+      "mean_gi_z_score": 2.7176783833003686,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H003",
+      "observation_date": "2026-04-12",
+      "cell_count": 7,
+      "area_km2": 1.7500000000003348,
+      "mean_observed_lst_celsius": 40.933900373970815,
+      "max_observed_lst_celsius": 41.55426173226643,
+      "mean_gi_z_score": 2.780002507396251,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H004",
+      "observation_date": "2026-04-12",
+      "cell_count": 12,
+      "area_km2": 3.000000000000931,
+      "mean_observed_lst_celsius": 41.2784887641634,
+      "max_observed_lst_celsius": 42.16810729346886,
+      "mean_gi_z_score": 2.908256884931546,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H005",
+      "observation_date": "2026-04-12",
+      "cell_count": 18,
+      "area_km2": 4.499999999998807,
+      "mean_observed_lst_celsius": 41.55289512467081,
+      "max_observed_lst_celsius": 43.297415657439444,
+      "mean_gi_z_score": 3.1155747400488405,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H006",
+      "observation_date": "2026-04-12",
+      "cell_count": 5,
+      "area_km2": 1.2500000000000726,
+      "mean_observed_lst_celsius": 40.11911129011003,
+      "max_observed_lst_celsius": 40.91491065635813,
+      "mean_gi_z_score": 2.6212217872533214,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H007",
+      "observation_date": "2026-04-12",
+      "cell_count": 35,
+      "area_km2": 8.74999999999984,
+      "mean_observed_lst_celsius": 42.76479314897418,
+      "max_observed_lst_celsius": 45.46243465647978,
+      "mean_gi_z_score": 4.057368273949544,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H008",
+      "observation_date": "2026-04-12",
+      "cell_count": 9,
+      "area_km2": 2.250000000000684,
+      "mean_observed_lst_celsius": 41.36316243853307,
+      "max_observed_lst_celsius": 44.70208381204044,
+      "mean_gi_z_score": 2.9980586525790907,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H009",
+      "observation_date": "2026-04-12",
+      "cell_count": 25,
+      "area_km2": 6.250000000001542,
+      "mean_observed_lst_celsius": 42.01041909821718,
+      "max_observed_lst_celsius": 43.95464728860294,
+      "mean_gi_z_score": 3.5264288398018646,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "patna-2026-04-12-H010",
+      "observation_date": "2026-04-12",
+      "cell_count": 102,
+      "area_km2": 25.49999999999686,
+      "mean_observed_lst_celsius": 43.09205299870229,
+      "max_observed_lst_celsius": 46.73268127441406,
+      "mean_gi_z_score": 4.552789171843767,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

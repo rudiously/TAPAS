@@ -1,0 +1,129 @@
+{
+  "city": "nagpur",
+  "city_name": "Nagpur",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_144045_20260503_02_T1",
+      "acquired_at": "2026-05-03T05:07:54.242816Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.0,
+      "files": [
+        "data/processed/nagpur/landsat_validation.geojson",
+        "data/processed/nagpur/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-05-03"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 2596,
+  "observed_lst_celsius": {
+    "min": 32.30257217776817,
+    "max": 61.52513212316177,
+    "mean": 50.71889561280713
+  },
+  "valid_grid_cells": 2596,
+  "analysis_dates": [
+    "2026-05-03"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-05-03",
+      "valid_cells": 2596,
+      "evaluated_cells": 2596,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 50.71889561280713,
+      "max_observed_lst_celsius": 61.52513212316177,
+      "nominal_hotspot_count": 735,
+      "nominal_coldspot_count": 820,
+      "nominal_class_counts": {
+        "not_significant": 1041,
+        "very_cold_coldspot": 473,
+        "very_hot_hotspot": 469,
+        "cold_coldspot": 228,
+        "hot_hotspot": 176,
+        "moderate_coldspot": 119,
+        "moderate_hotspot": 90
+      },
+      "fdr_hotspot_count": 555,
+      "fdr_coldspot_count": 580,
+      "cluster_count": 6,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "nagpur-2026-05-03-H001",
+      "observation_date": "2026-05-03",
+      "cell_count": 413,
+      "area_km2": 103.24999999999262,
+      "mean_observed_lst_celsius": 55.76565045402829,
+      "max_observed_lst_celsius": 61.52513212316177,
+      "mean_gi_z_score": 3.929454052668702,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "nagpur-2026-05-03-H002",
+      "observation_date": "2026-05-03",
+      "cell_count": 8,
+      "area_km2": 2.000000000000262,
+      "mean_observed_lst_celsius": 54.60937719114099,
+      "max_observed_lst_celsius": 55.34146656709559,
+      "mean_gi_z_score": 2.771767927949412,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "nagpur-2026-05-03-H003",
+      "observation_date": "2026-05-03",
+      "cell_count": 92,
+      "area_km2": 22.999999999998238,
+      "mean_observed_lst_celsius": 54.3703632518297,
+      "max_observed_lst_celsius": 56.506175321691174,
+      "mean_gi_z_score": 2.75826806451272,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "nagpur-2026-05-03-H004",
+      "observation_date": "2026-05-03",
+      "cell_count": 4,
+      "area_km2": 0.9999999999998981,
+      "mean_observed_lst_celsius": 55.26401155135211,
+      "max_observed_lst_celsius": 55.42663933249081,
+      "mean_gi_z_score": 2.9304402877364097,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "nagpur-2026-05-03-H005",
+      "observation_date": "2026-05-03",
+      "cell_count": 7,
+      "area_km2": 1.7499999999990106,
+      "mean_observed_lst_celsius": 54.47637316429904,
+      "max_observed_lst_celsius": 55.91642449718858,
+      "mean_gi_z_score": 2.546234716628977,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "nagpur-2026-05-03-H006",
+      "observation_date": "2026-05-03",
+      "cell_count": 31,
+      "area_km2": 7.749999999998791,
+      "mean_observed_lst_celsius": 55.02794617302764,
+      "max_observed_lst_celsius": 56.934661548442904,
+      "mean_gi_z_score": 3.178776537429811,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

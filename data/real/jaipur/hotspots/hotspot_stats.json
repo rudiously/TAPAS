@@ -1,0 +1,42 @@
+{
+  "city": "jaipur",
+  "city_name": "Jaipur",
+  "available": false,
+  "observations_available": true,
+  "reason": "No acquisition meets the exploratory threshold of 50% coverage and 30 observed cells. Reported coverage: 35.22%. Observed cells: 634.",
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "insufficient_observation_coverage",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_147042_20260609_02_T1",
+      "acquired_at": "2026-06-09T05:24:54.920325Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.0,
+      "files": [
+        "data/processed/jaipur/landsat_validation.geojson",
+        "data/processed/jaipur/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-06-09"
+  ],
+  "observation_coverage_pct": 35.22222222222222,
+  "total_grid_cells": 1800,
+  "observed_lst_celsius": {
+    "min": 39.30714650197072,
+    "max": 48.900950712316174,
+    "mean": 45.066736038971484
+  },
+  "valid_grid_cells": 634,
+  "analysis_dates": [],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [],
+  "clusters": [],
+  "hotspot_geojson_available": false
+}

@@ -1,0 +1,364 @@
+{
+  "city": "pune",
+  "city_name": "Pune",
+  "generated_at": "2026-12-11T16:52:34.106638+05:30",
+  "analysis_mode": "assumption_based_planning",
+  "area": {
+    "grid_id": null,
+    "cluster_id": "pune-2026-04-14-H001",
+    "observation_date": "2026-04-14",
+    "observed_baseline_lst_celsius": 50.452534387772566,
+    "target_area_m2": 2250000.0000004945,
+    "observed_cells": 9
+  },
+  "observations": {
+    "city": "pune",
+    "city_name": "Pune",
+    "observation_date": "2026-04-14",
+    "mean_lst_c": 47.25356047332613,
+    "max_lst_c": 58.025462431066174,
+    "valid_cells": 1892,
+    "observation_coverage_pct": 100.0,
+    "hot_cells": 352,
+    "cold_cells": 378,
+    "cluster_count": 9,
+    "data_quality_status": "legacy_satellite_qa_unverified",
+    "pixel_qa_verified": false,
+    "sources": [
+      {
+        "id": "LC09_L2SP_147047_20260414_02_T1",
+        "acquired_at": "2026-04-14T05:27:36.180174Z",
+        "platform": "landsat-9",
+        "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+        "scene_cloud_cover_pct": 0.0,
+        "files": [
+          "data/processed/pune/landsat_validation.geojson",
+          "data/processed/pune/landsat_validation_meta.json"
+        ]
+      }
+    ],
+    "limitations": [
+      "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+      "Legacy nominal 500 m geometry is retained and only reprojected.",
+      "Grid aggregation does not increase the native thermal observation resolution.",
+      "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+      "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+    ],
+    "availability": {
+      "observations": "Exploratory",
+      "hotspots": "Exploratory",
+      "site_specific_cooling": "Unavailable",
+      "site_specific_optimization": "Unavailable",
+      "hypothetical_planning": "Assumption-based"
+    }
+  },
+  "hotspots": {
+    "available": true,
+    "method": "Getis-Ord Gi*",
+    "radius_m": 750.0,
+    "fdr_alpha": 0.05,
+    "cluster": {
+      "cluster_id": "pune-2026-04-14-H001",
+      "observation_date": "2026-04-14",
+      "cell_count": 9,
+      "area_km2": 2.2500000000004947,
+      "mean_observed_lst_celsius": 50.452534387772566,
+      "max_observed_lst_celsius": 52.174774275519034,
+      "mean_gi_z_score": 2.725514316239517,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    "grid": null,
+    "hot_cells": 352,
+    "cold_cells": 378,
+    "reason": null,
+    "geojson": "/api/v1/hotspots/gi-star?city=pune&observation_date=2026-04-14"
+  },
+  "heat_drivers": {
+    "city": "pune",
+    "observed_lst_available": true,
+    "statistical_hotspots_available": true,
+    "phase1_training_eligible": false,
+    "real_model_available": false,
+    "synthetic_demo_model_available": true,
+    "legacy_demo_available": true,
+    "shap_available": {
+      "real_data": false,
+      "synthetic_demo": true,
+      "observed_data": false
+    },
+    "uncertainty_available": false,
+    "mode": "real_data",
+    "available": false,
+    "mode_notice": null,
+    "reason": "No trained real-data model covers this city.",
+    "requirements": [
+      "QA-verified Landsat target accepted by the Phase 1 training loader",
+      "At least two genuine populated predictors with verified source metadata",
+      "At least 30 target rows with two or more supported predictor values per city"
+    ],
+    "feature_availability": {
+      "training_features": [],
+      "city_reported_real_predictors": []
+    },
+    "validation_availability": {},
+    "spatial_generalisation": "unavailable",
+    "temporal_generalisation": "unavailable",
+    "cross_city_generalisation": "unavailable",
+    "provenance": null,
+    "run_id": null,
+    "explanations_available": false,
+    "prediction_uncertainty": {
+      "available": false,
+      "method_prepared": "split conformal on held-out spatial block maxima",
+      "reason": "No independent, eligible real-data spatial calibration set has been evaluated."
+    },
+    "known_limitations": [
+      "Model contributions explain fitted predictions and do not establish causation.",
+      "Spatial blocking avoids repeated cell leakage. Adjacent blocks can remain correlated."
+    ],
+    "verified_predictors": []
+  },
+  "synthetic_demo": null,
+  "scenario": {
+    "city": "pune",
+    "mode": "assumption_based",
+    "location_bound": false,
+    "label": "Assumption-based cooling scenario — not a validated site-specific prediction.",
+    "observed_context": {
+      "city": "pune",
+      "city_name": "Pune",
+      "grid_id": null,
+      "cluster_id": "pune-2026-04-14-H001",
+      "observation_date": "2026-04-14",
+      "acquisition_dates": [
+        "2026-04-14"
+      ],
+      "observed_baseline_lst_celsius": 50.452534387772566,
+      "target_area_m2": 2250000.0000004945,
+      "observed_cells": 9,
+      "hotspot_available": true,
+      "hotspot_unavailable_reason": null,
+      "pixel_qa_verified": false,
+      "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+      "sources": [
+        {
+          "id": "LC09_L2SP_147047_20260414_02_T1",
+          "acquired_at": "2026-04-14T05:27:36.180174Z",
+          "platform": "landsat-9",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.0,
+          "files": [
+            "data/processed/pune/landsat_validation.geojson",
+            "data/processed/pune/landsat_validation_meta.json"
+          ]
+        }
+      ]
+    },
+    "heat_transfer_assumptions": {
+      "central_w_m2_k": 20.0,
+      "low_w_m2_k": null,
+      "high_w_m2_k": null
+    },
+    "scenario_input_provenance": "User-entered hypothetical values",
+    "model_limitations": [
+      "Flux changes are averaged over the analysis area and the specified period.",
+      "The reduced energy balance omits storage, advection and changes in longwave radiation.",
+      "Any temperature change is a conditional surface-temperature response. Air temperature and thermal comfort are outside the model.",
+      "Cost inputs are illustrative assumptions in INR, with annual maintenance reported separately."
+    ],
+    "missing_required_inputs": [],
+    "effects": [
+      {
+        "intervention": "cool_roofs",
+        "surface_pool": "roof",
+        "assumptions": {
+          "available_area_m2": 200.0,
+          "treated_fraction": 0.5,
+          "solar_w_m2": 600.0,
+          "existing_albedo": 0.2,
+          "proposed_albedo": 0.6
+        },
+        "analysis_area_m2": 1000.0,
+        "period_hours": 6.0,
+        "treated_area_m2": 100.0,
+        "available_area_m2": 200.0,
+        "feasibility_status": "conditional",
+        "missing_required_inputs": [],
+        "constraints": [],
+        "delta_absorbed_shortwave_w_m2": -24.0,
+        "delta_latent_heat_w_m2": 0.0,
+        "delta_surface_energy_w_m2": -24.0,
+        "conditional_surface_temperature_change_c": -1.2,
+        "conditional_cooling_benefit_c": 1.2,
+        "sensitivity": null,
+        "estimated_post_intervention_lst_celsius": null,
+        "water_demand_l_per_period": 0.0,
+        "installation_cost_inr_m2": null,
+        "maintenance_cost_inr_m2_year": null,
+        "installation_cost_inr": null,
+        "maintenance_cost_inr_year": null,
+        "effective_canopy_area_m2": null
+      }
+    ],
+    "portfolio": {
+      "feasibility_status": "conditional",
+      "constraints": [],
+      "treated_area_m2": 100.0,
+      "water_demand_l_per_period": 0.0,
+      "installation_cost_inr": null,
+      "maintenance_cost_inr_year": null,
+      "conditional_surface_temperature_change_c": -1.2,
+      "method": "Single active measure"
+    },
+    "feasibility_status": "conditional",
+    "status": "conditional"
+  },
+  "optimization": {
+    "status": "ok",
+    "mode": "assumption_based",
+    "assumptions": {
+      "mode": "assumption_based",
+      "grid_id": null,
+      "cluster_id": "pune-2026-04-14-H001",
+      "observation_date": "2026-04-14",
+      "reference_area_m2": 1000.0,
+      "period_hours": 6.0,
+      "heat_transfer_w_m2_k": 20.0,
+      "assume_disjoint_independent": false,
+      "limits": {
+        "installation_budget_inr": 80000.0,
+        "maintenance_budget_inr_year": 10000.0,
+        "water_budget_l": 140.0,
+        "total_area_m2": 350.0,
+        "roof_area_m2": 200.0,
+        "planting_area_m2": 200.0,
+        "pavement_area_m2": 180.0,
+        "water_site_area_m2": 100.0,
+        "ground_area_m2": 220.0
+      },
+      "interventions": {
+        "tree_cover": {
+          "min_area_m2": 0.0,
+          "max_area_m2": 0.0,
+          "installation_cost_inr_m2": 650.0,
+          "maintenance_cost_inr_m2_year": 60.0,
+          "physical": {
+            "solar_w_m2": 600.0,
+            "evaporation_mm": 1.0,
+            "water_efficiency": 0.8,
+            "existing_albedo": 0.2,
+            "shade_fraction": 0.5,
+            "maturity_fraction": 0.75
+          }
+        },
+        "cool_roofs": {
+          "min_area_m2": 0.0,
+          "max_area_m2": 200.0,
+          "installation_cost_inr_m2": 400.0,
+          "maintenance_cost_inr_m2_year": 40.0,
+          "physical": {
+            "existing_albedo": 0.2,
+            "proposed_albedo": 0.6,
+            "solar_w_m2": 600.0
+          }
+        },
+        "green_roofs": {
+          "min_area_m2": 0.0,
+          "max_area_m2": 0.0,
+          "installation_cost_inr_m2": 1000.0,
+          "maintenance_cost_inr_m2_year": 150.0,
+          "physical": {
+            "evaporation_mm": 1.0,
+            "water_efficiency": 0.8
+          }
+        },
+        "reflective_pavements": {
+          "min_area_m2": 0.0,
+          "max_area_m2": 0.0,
+          "installation_cost_inr_m2": 300.0,
+          "maintenance_cost_inr_m2_year": 30.0,
+          "physical": {
+            "existing_albedo": 0.2,
+            "proposed_albedo": 0.6,
+            "solar_w_m2": 600.0
+          }
+        },
+        "water_cooling": {
+          "min_area_m2": 0.0,
+          "max_area_m2": 0.0,
+          "installation_cost_inr_m2": 550.0,
+          "maintenance_cost_inr_m2_year": 100.0,
+          "physical": {
+            "evaporation_mm": 1.0,
+            "water_efficiency": 0.8
+          }
+        }
+      },
+      "min_treated_area_m2": 0.0,
+      "min_energy_reduction_w_m2": 0.0,
+      "population_size": 36,
+      "generations": 24,
+      "seed": 42
+    },
+    "units": {
+      "area": "m²",
+      "energy": "W/m² of reference area",
+      "installation": "INR",
+      "maintenance": "INR/year",
+      "water": "L per analysis period",
+      "temperature": "°C (surface)"
+    },
+    "limitations": [
+      "Energy terms are additive only for explicitly disjoint footprints with independent period-average responses.",
+      "Roof options share the same roof budget. Planting and water-site options share the ground budget.",
+      "Coupled temperature changes are unavailable. Single-measure temperature changes use the supplied Phase 3 coefficient.",
+      "The optimiser uses area-proportional costs and water use. Fixed servicing costs and water loads are outside this model.",
+      "Costs and physical inputs are hypothetical. The observed Landsat context is excluded from suitability and objective calculations.",
+      "The reported frontier is non-dominated among evaluated allocations. The continuous global frontier is approximated."
+    ],
+    "solution": {
+      "solution_id": "S0001",
+      "allocations_m2": {
+        "tree_cover": 0.0,
+        "cool_roofs": 200.0,
+        "green_roofs": 0.0,
+        "reflective_pavements": 0.0,
+        "water_cooling": 0.0
+      },
+      "mode": "assumption_based",
+      "site_data_status": "verified_site_predictors_unavailable",
+      "treated_area_m2": 200.0,
+      "energy_reduction_w_m2": 47.99999999999999,
+      "conditional_surface_cooling_c": 2.4,
+      "installation_cost_inr": 80000.0,
+      "annual_maintenance_inr": 8000.0,
+      "water_demand_l": 0.0,
+      "installation_budget_utilisation_pct": 100.0,
+      "constraints_satisfied": true,
+      "constraint_slack": {
+        "installation_budget_inr": 0.0,
+        "maintenance_budget_inr_year": 2000.0,
+        "water_budget_l": 140.0,
+        "total_area_m2": 150.0,
+        "roof_area_m2": 0.0,
+        "planting_area_m2": 200.0,
+        "pavement_area_m2": 180.0,
+        "water_site_area_m2": 100.0,
+        "ground_area_m2": 220.0,
+        "min_treated_area_m2": 200.0,
+        "min_energy_reduction_w_m2": 47.99999999999999
+      }
+    },
+    "strategies": {
+      "maximum_cooling": "Highest energy reduction, then lowest installation cost.",
+      "water_efficient": "Lowest water demand, then highest energy reduction and lowest installation cost."
+    }
+  },
+  "limitations": [
+    "Surface temperatures and spatial statistics do not establish intervention suitability.",
+    "Assumption-based outputs require field verification before any implementation decision.",
+    "Pixel-level Landsat QA could not be independently verified.",
+    "Verified predictors and an eligible real-data model are unavailable.",
+    "Calibrated prediction uncertainty is unavailable."
+  ]
+}

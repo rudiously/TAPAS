@@ -1,0 +1,129 @@
+{
+  "city": "kolkata",
+  "city_name": "Kolkata",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_138044_20260423_02_T1",
+      "acquired_at": "2026-04-23T04:30:32.366447Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 4.56,
+      "files": [
+        "data/processed/kolkata/landsat_validation.geojson",
+        "data/processed/kolkata/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-23"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 1845,
+  "observed_lst_celsius": {
+    "min": 29.995076638192042,
+    "max": 45.34373563878677,
+    "mean": 39.03472538479624
+  },
+  "valid_grid_cells": 1845,
+  "analysis_dates": [
+    "2026-04-23"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-04-23",
+      "valid_cells": 1845,
+      "evaluated_cells": 1845,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 39.03472538479624,
+      "max_observed_lst_celsius": 45.34373563878677,
+      "nominal_hotspot_count": 449,
+      "nominal_coldspot_count": 401,
+      "nominal_class_counts": {
+        "not_significant": 995,
+        "very_cold_coldspot": 288,
+        "very_hot_hotspot": 224,
+        "hot_hotspot": 137,
+        "moderate_hotspot": 88,
+        "cold_coldspot": 61,
+        "moderate_coldspot": 52
+      },
+      "fdr_hotspot_count": 242,
+      "fdr_coldspot_count": 300,
+      "cluster_count": 6,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "kolkata-2026-04-23-H001",
+      "observation_date": "2026-04-23",
+      "cell_count": 24,
+      "area_km2": 5.999999999998952,
+      "mean_observed_lst_celsius": 42.46491155107404,
+      "max_observed_lst_celsius": 44.9253044128418,
+      "mean_gi_z_score": 3.459403538581912,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "kolkata-2026-04-23-H002",
+      "observation_date": "2026-04-23",
+      "cell_count": 66,
+      "area_km2": 16.499999999997176,
+      "mean_observed_lst_celsius": 42.30486668757427,
+      "max_observed_lst_celsius": 45.09442138671875,
+      "mean_gi_z_score": 3.722593049628663,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "kolkata-2026-04-23-H003",
+      "observation_date": "2026-04-23",
+      "cell_count": 4,
+      "area_km2": 1.0000000000014553,
+      "mean_observed_lst_celsius": 41.46651545857888,
+      "max_observed_lst_celsius": 42.17056094898897,
+      "mean_gi_z_score": 2.5204575483461475,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "kolkata-2026-04-23-H004",
+      "observation_date": "2026-04-23",
+      "cell_count": 137,
+      "area_km2": 34.25000000000125,
+      "mean_observed_lst_celsius": 42.29235346446819,
+      "max_observed_lst_celsius": 44.56921766868512,
+      "mean_gi_z_score": 3.609677945794052,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "kolkata-2026-04-23-H005",
+      "observation_date": "2026-04-23",
+      "cell_count": 1,
+      "area_km2": 0.24999999999976716,
+      "mean_observed_lst_celsius": 41.36515808105469,
+      "max_observed_lst_celsius": 41.36515808105469,
+      "mean_gi_z_score": 2.463552471886553,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "kolkata-2026-04-23-H006",
+      "observation_date": "2026-04-23",
+      "cell_count": 10,
+      "area_km2": 2.5000000000000875,
+      "mean_observed_lst_celsius": 42.90726598767823,
+      "max_observed_lst_celsius": 45.167033965574866,
+      "mean_gi_z_score": 3.731547444360399,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

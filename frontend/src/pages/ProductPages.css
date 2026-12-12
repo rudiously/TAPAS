@@ -1,0 +1,29 @@
+.tapas-page { height: 100%; overflow: auto; padding: clamp(16px, 3vw, 34px); display: grid; gap: 18px; align-content: start; }
+.tapas-page h1, .tapas-page h2, .tapas-page h3 { margin: 0 0 .55rem; }
+.tapas-panel, .tapas-report section { padding: 18px; }
+.tapas-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 10px; margin: 12px 0; }
+.tapas-metrics div { padding: 10px; border: 1px solid var(--glass-border); border-radius: 8px; }
+.tapas-metrics dt { color: var(--text-secondary); font-size: .82rem; }
+.tapas-metrics dd { margin: 3px 0 0; font-weight: 600; overflow-wrap: anywhere; }
+.plan-links { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; margin: 8px 0; }
+.plan-links a, .plan-links button { color: var(--text-primary); background: var(--panel-bg-solid);
+  border: 1px solid var(--glass-border); padding: 7px 10px; border-radius: 6px; text-decoration: none; cursor: pointer; }
+.tapas-table-wrap { overflow: auto; }
+.tapas-table-wrap table { border-collapse: collapse; width: 100%; }
+.tapas-table-wrap th, .tapas-table-wrap td { padding: 9px; border-bottom: 1px solid var(--glass-border); text-align: left; vertical-align: top; }
+.tapas-current { background: var(--panel-bg-solid); }
+.tapas-table-wrap details ul { width: 210px; padding-left: 15px; overflow-wrap: anywhere; }
+.tapas-report section + section { border-top: 1px solid var(--glass-border); }
+.tapas-report pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .83rem; }
+.print-assumptions { margin: 9px 0; }
+@media print {
+  .sidebar, .sidebar-restore-btn, .tapas-print-controls, .plan-links { display: none !important; }
+  html, body, #root, .app-container, .main-content, .tapas-page {
+    display: block !important; height: auto !important; overflow: visible !important;
+    width: auto !important; margin: 0 !important; background: white !important; color: black !important;
+  }
+  .tapas-report section { color: black; padding: 12px 0; border-top: 1px solid #ccc; }
+  .tapas-report h2, .tapas-report h3 { break-after: avoid; color: black; }
+  .tapas-report .tapas-metrics div { break-inside: avoid; border-color: #ccc; }
+  .tapas-report dt { color: #333; }
+}

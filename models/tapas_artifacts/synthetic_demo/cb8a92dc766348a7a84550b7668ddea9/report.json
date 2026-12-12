@@ -1,0 +1,1292 @@
+{
+  "available": true,
+  "mode": "synthetic_demo",
+  "run_id": "cb8a92dc766348a7a84550b7668ddea9",
+  "notice": "Demonstration model trained on synthetic data. Performance and feature explanations do not establish real-world predictive accuracy.",
+  "training_sample_count": 2400,
+  "training_cities": [
+    "ahmedabad",
+    "bengaluru",
+    "bhopal",
+    "chandigarh",
+    "chennai",
+    "coimbatore",
+    "guwahati",
+    "hyderabad",
+    "jaipur",
+    "kochi",
+    "kolkata",
+    "lucknow",
+    "mumbai",
+    "nagpur",
+    "new_delhi",
+    "patna",
+    "pune",
+    "surat",
+    "vijayawada",
+    "visakhapatnam"
+  ],
+  "observation_dates": [],
+  "features": [
+    "frac_impervious",
+    "frac_vegetation",
+    "frac_bare_soil",
+    "frac_water",
+    "ndvi_mean",
+    "ndvi_std",
+    "ndbi_mean",
+    "building_density",
+    "building_height_mean",
+    "road_density",
+    "park_area_frac",
+    "tree_canopy_frac",
+    "dist_to_water",
+    "water_area_frac",
+    "air_temp_max",
+    "wind_speed_mean",
+    "solar_radiation",
+    "veg_imperv_ratio",
+    "green_deficit",
+    "thermal_mass_proxy",
+    "cooling_potential",
+    "sky_view_factor"
+  ],
+  "feature_definitions": {
+    "frac_impervious": "Impervious surface fraction",
+    "frac_vegetation": "Vegetated surface fraction",
+    "frac_bare_soil": "Bare-soil surface fraction",
+    "frac_water": "Water surface fraction",
+    "ndvi_mean": "Mean normalised difference vegetation index",
+    "ndvi_std": "Within-cell standard deviation of vegetation index",
+    "ndbi_mean": "Mean normalised difference built-up index",
+    "building_density": "Building density feature as defined by dataset provenance",
+    "building_height_mean": "Mean building height (m)",
+    "road_density": "Road length density (m/km\u00b2 in the C1 demo)",
+    "park_area_frac": "Park area fraction",
+    "tree_canopy_frac": "Tree canopy fraction",
+    "dist_to_water": "Distance to water (m)",
+    "water_area_frac": "Water coverage proxy",
+    "air_temp_max": "Maximum air temperature (\u00b0C)",
+    "wind_speed_mean": "Mean wind speed (m/s)",
+    "solar_radiation": "Incoming shortwave radiation (W/m\u00b2)",
+    "veg_imperv_ratio": "Vegetation fraction divided by impervious fraction plus 0.01",
+    "green_deficit": "Nonnegative deficit proxy based on vegetation and park fractions",
+    "thermal_mass_proxy": "Building density times mean building height",
+    "cooling_potential": "Shortwave radiation times nonvegetated fraction",
+    "sky_view_factor": "C1 proxy derived from relative building height"
+  },
+  "constraint_vector": [
+    1,
+    -1,
+    0,
+    0,
+    -1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "validation": {
+    "spatial_block": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 1.859483408093601,
+          "mae": 1.4729449629663791,
+          "r2": 0.8358709774997516,
+          "testing_sample_count": 2400,
+          "cities": {
+            "ahmedabad": {
+              "rmse": 1.6614930132675958,
+              "mae": 1.3731905459341458,
+              "r2": 0.6948643541146928,
+              "testing_sample_count": 120
+            },
+            "bengaluru": {
+              "rmse": 2.3227478938096677,
+              "mae": 1.9798918112799013,
+              "r2": 0.24060188045943287,
+              "testing_sample_count": 120
+            },
+            "bhopal": {
+              "rmse": 1.7628481804004734,
+              "mae": 1.3939331130758374,
+              "r2": 0.563656749758929,
+              "testing_sample_count": 120
+            },
+            "chandigarh": {
+              "rmse": 1.4117805017970533,
+              "mae": 1.127584538466515,
+              "r2": 0.6148738164270546,
+              "testing_sample_count": 120
+            },
+            "chennai": {
+              "rmse": 1.4082538514233518,
+              "mae": 1.1022136973832963,
+              "r2": 0.7257460168947276,
+              "testing_sample_count": 120
+            },
+            "coimbatore": {
+              "rmse": 2.9981820209086787,
+              "mae": 2.672132018537423,
+              "r2": -0.23986989227679278,
+              "testing_sample_count": 120
+            },
+            "guwahati": {
+              "rmse": 1.4841340514061536,
+              "mae": 1.1267759542845766,
+              "r2": 0.6827590241196038,
+              "testing_sample_count": 120
+            },
+            "hyderabad": {
+              "rmse": 1.9591498586585876,
+              "mae": 1.567687163737518,
+              "r2": 0.45514310572326,
+              "testing_sample_count": 120
+            },
+            "jaipur": {
+              "rmse": 1.4927796320295508,
+              "mae": 1.15501577500397,
+              "r2": 0.6946718722995159,
+              "testing_sample_count": 120
+            },
+            "kochi": {
+              "rmse": 1.9440630184484455,
+              "mae": 1.6420449125614673,
+              "r2": 0.5298845778280276,
+              "testing_sample_count": 120
+            },
+            "kolkata": {
+              "rmse": 2.5817504699020595,
+              "mae": 2.2293477890202547,
+              "r2": -0.010120064213204882,
+              "testing_sample_count": 120
+            },
+            "lucknow": {
+              "rmse": 1.5282095755520824,
+              "mae": 1.196165883190406,
+              "r2": 0.5915206618303746,
+              "testing_sample_count": 120
+            },
+            "mumbai": {
+              "rmse": 1.5404375620442434,
+              "mae": 1.1828823958856527,
+              "r2": 0.702120958582491,
+              "testing_sample_count": 120
+            },
+            "nagpur": {
+              "rmse": 1.927808709637435,
+              "mae": 1.5801151546484224,
+              "r2": 0.6017282767836309,
+              "testing_sample_count": 120
+            },
+            "new_delhi": {
+              "rmse": 1.8755361104246309,
+              "mae": 1.5270329883548317,
+              "r2": 0.5073779463064034,
+              "testing_sample_count": 120
+            },
+            "patna": {
+              "rmse": 1.597182972215606,
+              "mae": 1.2831708575007772,
+              "r2": 0.6778980794300018,
+              "testing_sample_count": 120
+            },
+            "pune": {
+              "rmse": 2.333264883974455,
+              "mae": 1.9688929736481968,
+              "r2": 0.24727059719231514,
+              "testing_sample_count": 120
+            },
+            "surat": {
+              "rmse": 1.5759976072529072,
+              "mae": 1.1616296949723774,
+              "r2": 0.7054729496000659,
+              "testing_sample_count": 120
+            },
+            "vijayawada": {
+              "rmse": 1.2314390082479334,
+              "mae": 0.981893748385031,
+              "r2": 0.7408069395574715,
+              "testing_sample_count": 120
+            },
+            "visakhapatnam": {
+              "rmse": 1.5076169272104274,
+              "mae": 1.2072982434569823,
+              "r2": 0.6003961462812739,
+              "testing_sample_count": 120
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 1.8528917103732228,
+          "mae": 1.4578966068903605,
+          "r2": 0.8370325595826197,
+          "testing_sample_count": 2400,
+          "cities": {
+            "ahmedabad": {
+              "rmse": 1.6372589325034634,
+              "mae": 1.3416351432800295,
+              "r2": 0.703700687976172,
+              "testing_sample_count": 120
+            },
+            "bengaluru": {
+              "rmse": 2.265093991362859,
+              "mae": 1.8652731920878096,
+              "r2": 0.277832693333101,
+              "testing_sample_count": 120
+            },
+            "bhopal": {
+              "rmse": 1.7303881406027097,
+              "mae": 1.3092651468912757,
+              "r2": 0.5795779371481822,
+              "testing_sample_count": 120
+            },
+            "chandigarh": {
+              "rmse": 1.6737620428869417,
+              "mae": 1.363207677205404,
+              "r2": 0.45867745296561413,
+              "testing_sample_count": 120
+            },
+            "chennai": {
+              "rmse": 1.4405536503758327,
+              "mae": 1.1275395596822102,
+              "r2": 0.7130211287978024,
+              "testing_sample_count": 120
+            },
+            "coimbatore": {
+              "rmse": 2.6152312649329685,
+              "mae": 2.2564715366363526,
+              "r2": 0.05663377722854457,
+              "testing_sample_count": 120
+            },
+            "guwahati": {
+              "rmse": 1.5582362993196897,
+              "mae": 1.2429616629282634,
+              "r2": 0.650288710686727,
+              "testing_sample_count": 120
+            },
+            "hyderabad": {
+              "rmse": 2.2746593715089207,
+              "mae": 1.8429180310567224,
+              "r2": 0.2655201640273396,
+              "testing_sample_count": 120
+            },
+            "jaipur": {
+              "rmse": 1.3986959824662473,
+              "mae": 1.0270405031840009,
+              "r2": 0.731946138512795,
+              "testing_sample_count": 120
+            },
+            "kochi": {
+              "rmse": 1.4083230341740554,
+              "mae": 1.147235217412313,
+              "r2": 0.7532890725535938,
+              "testing_sample_count": 120
+            },
+            "kolkata": {
+              "rmse": 2.9277031642330886,
+              "mae": 2.590774715423584,
+              "r2": -0.2989682991357916,
+              "testing_sample_count": 120
+            },
+            "lucknow": {
+              "rmse": 1.4826038628381606,
+              "mae": 1.1977424023946124,
+              "r2": 0.6155370311564116,
+              "testing_sample_count": 120
+            },
+            "mumbai": {
+              "rmse": 1.5036921531901508,
+              "mae": 1.2263992392222092,
+              "r2": 0.7161626034919575,
+              "testing_sample_count": 120
+            },
+            "nagpur": {
+              "rmse": 2.07743021744035,
+              "mae": 1.759158599853515,
+              "r2": 0.5375077220696011,
+              "testing_sample_count": 120
+            },
+            "new_delhi": {
+              "rmse": 1.8417576494366272,
+              "mae": 1.445841908772787,
+              "r2": 0.5249624344434933,
+              "testing_sample_count": 120
+            },
+            "patna": {
+              "rmse": 1.692747692991291,
+              "mae": 1.33759512201945,
+              "r2": 0.6382001082627188,
+              "testing_sample_count": 120
+            },
+            "pune": {
+              "rmse": 2.154406484464706,
+              "mae": 1.6941893679300946,
+              "r2": 0.358249691722455,
+              "testing_sample_count": 120
+            },
+            "surat": {
+              "rmse": 1.6358113111880324,
+              "mae": 1.2716008008321125,
+              "r2": 0.6826923853473084,
+              "testing_sample_count": 120
+            },
+            "vijayawada": {
+              "rmse": 1.3408020680714612,
+              "mae": 1.019923926035563,
+              "r2": 0.6927252324730331,
+              "testing_sample_count": 120
+            },
+            "visakhapatnam": {
+              "rmse": 1.3717528668142376,
+              "mae": 1.0911583849589028,
+              "r2": 0.6691741699005072,
+              "testing_sample_count": 120
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 1.8465122719968146,
+          "mae": 1.4541201745033265,
+          "r2": 0.8381528096384319,
+          "testing_sample_count": 2400,
+          "cities": {
+            "ahmedabad": {
+              "rmse": 1.6589832375837934,
+              "mae": 1.346058268229167,
+              "r2": 0.6957855058863294,
+              "testing_sample_count": 120
+            },
+            "bengaluru": {
+              "rmse": 2.242537518858677,
+              "mae": 1.8404901739756268,
+              "r2": 0.29214418681358256,
+              "testing_sample_count": 120
+            },
+            "bhopal": {
+              "rmse": 1.7322143257863682,
+              "mae": 1.3176735000610351,
+              "r2": 0.5786900742915735,
+              "testing_sample_count": 120
+            },
+            "chandigarh": {
+              "rmse": 1.667996218116136,
+              "mae": 1.355412490844727,
+              "r2": 0.4624005568717272,
+              "testing_sample_count": 120
+            },
+            "chennai": {
+              "rmse": 1.4947022424659324,
+              "mae": 1.176509905497233,
+              "r2": 0.6910413060348688,
+              "testing_sample_count": 120
+            },
+            "coimbatore": {
+              "rmse": 2.6142782208071855,
+              "mae": 2.2563709081014,
+              "r2": 0.05732121610202612,
+              "testing_sample_count": 120
+            },
+            "guwahati": {
+              "rmse": 1.5546801025141588,
+              "mae": 1.236181011835734,
+              "r2": 0.651883106933814,
+              "testing_sample_count": 120
+            },
+            "hyderabad": {
+              "rmse": 2.283355088082623,
+              "mae": 1.839584852854411,
+              "r2": 0.2598937950372119,
+              "testing_sample_count": 120
+            },
+            "jaipur": {
+              "rmse": 1.4186049997785082,
+              "mae": 1.0482762463887532,
+              "r2": 0.7242608799418175,
+              "testing_sample_count": 120
+            },
+            "kochi": {
+              "rmse": 1.4040891714850396,
+              "mae": 1.1304496987660726,
+              "r2": 0.7547702243304912,
+              "testing_sample_count": 120
+            },
+            "kolkata": {
+              "rmse": 2.9007768388865327,
+              "mae": 2.560371514638265,
+              "r2": -0.27518473879420835,
+              "testing_sample_count": 120
+            },
+            "lucknow": {
+              "rmse": 1.4778299602285863,
+              "mae": 1.1966388219197592,
+              "r2": 0.6180089441075476,
+              "testing_sample_count": 120
+            },
+            "mumbai": {
+              "rmse": 1.50193310920908,
+              "mae": 1.2188125330607098,
+              "r2": 0.7168262904420085,
+              "testing_sample_count": 120
+            },
+            "nagpur": {
+              "rmse": 2.045864143550556,
+              "mae": 1.740740439097086,
+              "r2": 0.5514558687538594,
+              "testing_sample_count": 120
+            },
+            "new_delhi": {
+              "rmse": 1.8199803950213758,
+              "mae": 1.4275246416727707,
+              "r2": 0.5361298682550092,
+              "testing_sample_count": 120
+            },
+            "patna": {
+              "rmse": 1.67979869371057,
+              "mae": 1.3464875361124673,
+              "r2": 0.6437142523458186,
+              "testing_sample_count": 120
+            },
+            "pune": {
+              "rmse": 2.1301240206086787,
+              "mae": 1.6738656133015957,
+              "r2": 0.3726345895340495,
+              "testing_sample_count": 120
+            },
+            "surat": {
+              "rmse": 1.6251358021799067,
+              "mae": 1.280462666829427,
+              "r2": 0.6868204493989742,
+              "testing_sample_count": 120
+            },
+            "vijayawada": {
+              "rmse": 1.3168662740172032,
+              "mae": 1.0052455736796062,
+              "r2": 0.7035981521351227,
+              "testing_sample_count": 120
+            },
+            "visakhapatnam": {
+              "rmse": 1.3632338046050254,
+              "mae": 1.0852470932006837,
+              "r2": 0.6732704973125307,
+              "testing_sample_count": 120
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 1800,
+          "testing_sample_count": 600,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "ahmedabad",
+            "bengaluru",
+            "bhopal",
+            "chandigarh",
+            "chennai",
+            "coimbatore",
+            "guwahati",
+            "hyderabad",
+            "jaipur",
+            "kochi",
+            "kolkata",
+            "lucknow",
+            "mumbai",
+            "nagpur",
+            "new_delhi",
+            "patna",
+            "pune",
+            "surat",
+            "vijayawada",
+            "visakhapatnam"
+          ]
+        },
+        {
+          "training_sample_count": 1800,
+          "testing_sample_count": 600,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "ahmedabad",
+            "bengaluru",
+            "bhopal",
+            "chandigarh",
+            "chennai",
+            "coimbatore",
+            "guwahati",
+            "hyderabad",
+            "jaipur",
+            "kochi",
+            "kolkata",
+            "lucknow",
+            "mumbai",
+            "nagpur",
+            "new_delhi",
+            "patna",
+            "pune",
+            "surat",
+            "vijayawada",
+            "visakhapatnam"
+          ]
+        },
+        {
+          "training_sample_count": 1800,
+          "testing_sample_count": 600,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "ahmedabad",
+            "bengaluru",
+            "bhopal",
+            "chandigarh",
+            "chennai",
+            "coimbatore",
+            "guwahati",
+            "hyderabad",
+            "jaipur",
+            "kochi",
+            "kolkata",
+            "lucknow",
+            "mumbai",
+            "nagpur",
+            "new_delhi",
+            "patna",
+            "pune",
+            "surat",
+            "vijayawada",
+            "visakhapatnam"
+          ]
+        },
+        {
+          "training_sample_count": 1800,
+          "testing_sample_count": 600,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "ahmedabad",
+            "bengaluru",
+            "bhopal",
+            "chandigarh",
+            "chennai",
+            "coimbatore",
+            "guwahati",
+            "hyderabad",
+            "jaipur",
+            "kochi",
+            "kolkata",
+            "lucknow",
+            "mumbai",
+            "nagpur",
+            "new_delhi",
+            "patna",
+            "pune",
+            "surat",
+            "vijayawada",
+            "visakhapatnam"
+          ]
+        }
+      ]
+    },
+    "temporal_holdout": {
+      "status": "unavailable",
+      "reason": "At least two distinct observed acquisition dates are required."
+    },
+    "leave_one_city_out": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 1.9909559885011117,
+          "mae": 1.5840461502997576,
+          "r2": 0.8118413937952266,
+          "testing_sample_count": 2400,
+          "cities": {
+            "ahmedabad": {
+              "rmse": 1.6967538883520046,
+              "mae": 1.4069891080413044,
+              "r2": 0.6817755003683686,
+              "testing_sample_count": 120
+            },
+            "bengaluru": {
+              "rmse": 2.7326373218121662,
+              "mae": 2.4208352140773752,
+              "r2": -0.051064477419985765,
+              "testing_sample_count": 120
+            },
+            "bhopal": {
+              "rmse": 1.8379392424419703,
+              "mae": 1.4465379210921763,
+              "r2": 0.5256916829347316,
+              "testing_sample_count": 120
+            },
+            "chandigarh": {
+              "rmse": 1.4210931897276449,
+              "mae": 1.1259093191115421,
+              "r2": 0.6097761554618129,
+              "testing_sample_count": 120
+            },
+            "chennai": {
+              "rmse": 1.45057756795085,
+              "mae": 1.135036798193101,
+              "r2": 0.7090134183336962,
+              "testing_sample_count": 120
+            },
+            "coimbatore": {
+              "rmse": 3.238917595113633,
+              "mae": 2.938136055593163,
+              "r2": -0.4469713117623222,
+              "testing_sample_count": 120
+            },
+            "guwahati": {
+              "rmse": 1.4647871273061785,
+              "mae": 1.1072303467547477,
+              "r2": 0.6909761153844167,
+              "testing_sample_count": 120
+            },
+            "hyderabad": {
+              "rmse": 2.062799484948808,
+              "mae": 1.663746645671282,
+              "r2": 0.39596630623240536,
+              "testing_sample_count": 120
+            },
+            "jaipur": {
+              "rmse": 1.4990757259544163,
+              "mae": 1.1655376885097612,
+              "r2": 0.6920908770522256,
+              "testing_sample_count": 120
+            },
+            "kochi": {
+              "rmse": 2.2826437283832317,
+              "mae": 1.9581421922992406,
+              "r2": 0.35187304117775553,
+              "testing_sample_count": 120
+            },
+            "kolkata": {
+              "rmse": 2.791689084306401,
+              "mae": 2.4531685132414704,
+              "r2": -0.1810779595499652,
+              "testing_sample_count": 120
+            },
+            "lucknow": {
+              "rmse": 1.5765101065215814,
+              "mae": 1.2366989685943721,
+              "r2": 0.565291853439666,
+              "testing_sample_count": 120
+            },
+            "mumbai": {
+              "rmse": 1.5572429378775032,
+              "mae": 1.1916084329856163,
+              "r2": 0.6955860939004892,
+              "testing_sample_count": 120
+            },
+            "nagpur": {
+              "rmse": 2.0623729322680253,
+              "mae": 1.7104887378321274,
+              "r2": 0.5441877451551557,
+              "testing_sample_count": 120
+            },
+            "new_delhi": {
+              "rmse": 2.2292392132745027,
+              "mae": 1.888533444980389,
+              "r2": 0.3040527264751135,
+              "testing_sample_count": 120
+            },
+            "patna": {
+              "rmse": 1.6279678513902966,
+              "mae": 1.315566597735452,
+              "r2": 0.6653617194612795,
+              "testing_sample_count": 120
+            },
+            "pune": {
+              "rmse": 2.456005987679627,
+              "mae": 2.1033927363190967,
+              "r2": 0.16599311986791365,
+              "testing_sample_count": 120
+            },
+            "surat": {
+              "rmse": 1.5657350402372194,
+              "mae": 1.1597729322738846,
+              "r2": 0.7092962578302053,
+              "testing_sample_count": 120
+            },
+            "vijayawada": {
+              "rmse": 1.21866893039573,
+              "mae": 0.9760839208049851,
+              "r2": 0.7461547538657691,
+              "testing_sample_count": 120
+            },
+            "visakhapatnam": {
+              "rmse": 1.5922876315395647,
+              "mae": 1.27750743188407,
+              "r2": 0.5542506678431417,
+              "testing_sample_count": 120
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 2.099630116286917,
+          "mae": 1.6675901163419087,
+          "r2": 0.7907399355000294,
+          "testing_sample_count": 2400,
+          "cities": {
+            "ahmedabad": {
+              "rmse": 1.7594238639010855,
+              "mae": 1.409768655141195,
+              "r2": 0.6578339923780048,
+              "testing_sample_count": 120
+            },
+            "bengaluru": {
+              "rmse": 2.7211963291628076,
+              "mae": 2.3406751435597735,
+              "r2": -0.04228171851080931,
+              "testing_sample_count": 120
+            },
+            "bhopal": {
+              "rmse": 1.8601762502561354,
+              "mae": 1.4082591832478841,
+              "r2": 0.5141450527175051,
+              "testing_sample_count": 120
+            },
+            "chandigarh": {
+              "rmse": 1.7988577841674567,
+              "mae": 1.471953474680583,
+              "r2": 0.3747375520070598,
+              "testing_sample_count": 120
+            },
+            "chennai": {
+              "rmse": 1.496334597610417,
+              "mae": 1.1463728777567548,
+              "r2": 0.6903661137628418,
+              "testing_sample_count": 120
+            },
+            "coimbatore": {
+              "rmse": 3.0480424694971733,
+              "mae": 2.679095657984415,
+              "r2": -0.2814514325651081,
+              "testing_sample_count": 120
+            },
+            "guwahati": {
+              "rmse": 1.7529036849616109,
+              "mae": 1.382194154103597,
+              "r2": 0.5574532800552885,
+              "testing_sample_count": 120
+            },
+            "hyderabad": {
+              "rmse": 2.5848080530804354,
+              "mae": 2.14634117380778,
+              "r2": 0.051573385905906766,
+              "testing_sample_count": 120
+            },
+            "jaipur": {
+              "rmse": 1.4382775061967707,
+              "mae": 1.1075549710591635,
+              "r2": 0.716560228106414,
+              "testing_sample_count": 120
+            },
+            "kochi": {
+              "rmse": 1.908435624548937,
+              "mae": 1.6216055285135904,
+              "r2": 0.5469575986747737,
+              "testing_sample_count": 120
+            },
+            "kolkata": {
+              "rmse": 3.6201793892452843,
+              "mae": 3.3022372957865396,
+              "r2": -0.9861161879072604,
+              "testing_sample_count": 120
+            },
+            "lucknow": {
+              "rmse": 1.6328776410292634,
+              "mae": 1.3115278002421062,
+              "r2": 0.5336504680606617,
+              "testing_sample_count": 120
+            },
+            "mumbai": {
+              "rmse": 1.5327984381581468,
+              "mae": 1.2590257333119712,
+              "r2": 0.7050680337488768,
+              "testing_sample_count": 120
+            },
+            "nagpur": {
+              "rmse": 2.3557824173484523,
+              "mae": 2.054914393107096,
+              "r2": 0.4052671201270692,
+              "testing_sample_count": 120
+            },
+            "new_delhi": {
+              "rmse": 2.129152555758227,
+              "mae": 1.7317679112752282,
+              "r2": 0.365142067665164,
+              "testing_sample_count": 120
+            },
+            "patna": {
+              "rmse": 1.8213691435102388,
+              "mae": 1.4557446568806967,
+              "r2": 0.5811293594163747,
+              "testing_sample_count": 120
+            },
+            "pune": {
+              "rmse": 2.372737936205115,
+              "mae": 1.9299846572875978,
+              "r2": 0.22158653675516027,
+              "testing_sample_count": 120
+            },
+            "surat": {
+              "rmse": 1.691208314750213,
+              "mae": 1.3786046282450357,
+              "r2": 0.6608371384256311,
+              "testing_sample_count": 120
+            },
+            "vijayawada": {
+              "rmse": 1.341123749792881,
+              "mae": 1.057035363515218,
+              "r2": 0.6925777736708743,
+              "testing_sample_count": 120
+            },
+            "visakhapatnam": {
+              "rmse": 1.472250948295917,
+              "mae": 1.15713906733195,
+              "r2": 0.6189242234068899,
+              "testing_sample_count": 120
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 2.1004382952942953,
+          "mae": 1.6692870889981588,
+          "r2": 0.7905788098443929,
+          "testing_sample_count": 2400,
+          "cities": {
+            "ahmedabad": {
+              "rmse": 1.761552838577617,
+              "mae": 1.428032694498698,
+              "r2": 0.6570054217132668,
+              "testing_sample_count": 120
+            },
+            "bengaluru": {
+              "rmse": 2.829753665673849,
+              "mae": 2.4398820997873942,
+              "r2": -0.12710046732625857,
+              "testing_sample_count": 120
+            },
+            "bhopal": {
+              "rmse": 1.8498304850484055,
+              "mae": 1.424315751393636,
+              "r2": 0.5195343948519068,
+              "testing_sample_count": 120
+            },
+            "chandigarh": {
+              "rmse": 1.7549375912364944,
+              "mae": 1.441489903767904,
+              "r2": 0.4048971358078036,
+              "testing_sample_count": 120
+            },
+            "chennai": {
+              "rmse": 1.5615436968068772,
+              "mae": 1.1955472386678063,
+              "r2": 0.6627908645874511,
+              "testing_sample_count": 120
+            },
+            "coimbatore": {
+              "rmse": 3.045098642104573,
+              "mae": 2.6815086873372396,
+              "r2": -0.2789773527768262,
+              "testing_sample_count": 120
+            },
+            "guwahati": {
+              "rmse": 1.742075839056324,
+              "mae": 1.391862819035848,
+              "r2": 0.5629036969288879,
+              "testing_sample_count": 120
+            },
+            "hyderabad": {
+              "rmse": 2.5608762871196977,
+              "mae": 2.127092511494955,
+              "r2": 0.06905433565227326,
+              "testing_sample_count": 120
+            },
+            "jaipur": {
+              "rmse": 1.4826016224951104,
+              "mae": 1.1331838582356772,
+              "r2": 0.6988212301299239,
+              "testing_sample_count": 120
+            },
+            "kochi": {
+              "rmse": 1.8172302517669379,
+              "mae": 1.536001630147298,
+              "r2": 0.5892252530629865,
+              "testing_sample_count": 120
+            },
+            "kolkata": {
+              "rmse": 3.6011471358555243,
+              "mae": 3.2800862515767415,
+              "r2": -0.9652879916056065,
+              "testing_sample_count": 120
+            },
+            "lucknow": {
+              "rmse": 1.5963884787986176,
+              "mae": 1.2938298784891766,
+              "r2": 0.5542601831993936,
+              "testing_sample_count": 120
+            },
+            "mumbai": {
+              "rmse": 1.5599638604103683,
+              "mae": 1.2720855261484787,
+              "r2": 0.6945213784908157,
+              "testing_sample_count": 120
+            },
+            "nagpur": {
+              "rmse": 2.3330033874732012,
+              "mae": 2.0417275187174475,
+              "r2": 0.416712948113352,
+              "testing_sample_count": 120
+            },
+            "new_delhi": {
+              "rmse": 2.1062678234099828,
+              "mae": 1.7038775672912603,
+              "r2": 0.37871598966874065,
+              "testing_sample_count": 120
+            },
+            "patna": {
+              "rmse": 1.8351818540919578,
+              "mae": 1.4427833023071286,
+              "r2": 0.5747520936172428,
+              "testing_sample_count": 120
+            },
+            "pune": {
+              "rmse": 2.406679611822487,
+              "mae": 1.9571551780700687,
+              "r2": 0.19915706511850828,
+              "testing_sample_count": 120
+            },
+            "surat": {
+              "rmse": 1.6884899475131547,
+              "mae": 1.3840363464355472,
+              "r2": 0.6619265704468933,
+              "testing_sample_count": 120
+            },
+            "vijayawada": {
+              "rmse": 1.373401016468165,
+              "mae": 1.0682237866719564,
+              "r2": 0.6776020397494695,
+              "testing_sample_count": 120
+            },
+            "visakhapatnam": {
+              "rmse": 1.4468840133847543,
+              "mae": 1.1430192298889161,
+              "r2": 0.6319429895806801,
+              "testing_sample_count": 120
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "ahmedabad"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "bengaluru"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "bhopal"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "chandigarh"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "chennai"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "coimbatore"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "guwahati"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "hyderabad"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "jaipur"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "kochi"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "kolkata"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "lucknow"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "mumbai"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "nagpur"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "patna"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "pune"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "surat"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "vijayawada"
+          ]
+        },
+        {
+          "training_sample_count": 2280,
+          "testing_sample_count": 120,
+          "training_dates": [],
+          "testing_dates": [],
+          "testing_cities": [
+            "visakhapatnam"
+          ]
+        }
+      ]
+    }
+  },
+  "provenance": {
+    "new_delhi": {
+      "path": "data/processed/new_delhi/features.parquet",
+      "sha256": "ab5a67ac79144193e5f2c4ed176333d1e11c65b56de309fa8823c21a6cfeebd0",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "mumbai": {
+      "path": "data/processed/mumbai/features.parquet",
+      "sha256": "004c579563906b38100ded9b3357cbbf0f4164d7efa88fdf426ef1e6a84fb6de",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "bengaluru": {
+      "path": "data/processed/bengaluru/features.parquet",
+      "sha256": "9a4992978a48fda0c400e741388a63261500b472cc6c28772fa21ca567710338",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "chennai": {
+      "path": "data/processed/chennai/features.parquet",
+      "sha256": "25cc778568dbe0b12a737f6c5eb51db8fe701fd43b5b9b9a5c2ddd2b0a3c36ed",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "kolkata": {
+      "path": "data/processed/kolkata/features.parquet",
+      "sha256": "348193e9ea136b01d467c12a306c085fc2659f864c61cd06b4b86179a26cd487",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "hyderabad": {
+      "path": "data/processed/hyderabad/features.parquet",
+      "sha256": "f1b229ae29b0cde5a9fabe2f9084ff23344fcb25e516b10c2409a707f07bd33a",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "pune": {
+      "path": "data/processed/pune/features.parquet",
+      "sha256": "cb89ca1cb94e7f7c32ddc026ab905af12bcf85c1f7efa206aadcc48be3e1f0a7",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "ahmedabad": {
+      "path": "data/processed/ahmedabad/features.parquet",
+      "sha256": "c3bd025a51cb1f3772c04c3186f0c70dd3312770e4518922327917445f76c64d",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "jaipur": {
+      "path": "data/processed/jaipur/features.parquet",
+      "sha256": "7891e33a6eccebbfb063488fc65f54b82f63234d6ea0588b48e14fc92ea617fe",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "lucknow": {
+      "path": "data/processed/lucknow/features.parquet",
+      "sha256": "13582ec400640a0fd7c349d1a688ba16c7d977a989e4e10558111994a68dbead",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "surat": {
+      "path": "data/processed/surat/features.parquet",
+      "sha256": "c8935216737fb1bf993e83a69ca815afd28689ef65ab27a4c8763e6cb7f72441",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "kochi": {
+      "path": "data/processed/kochi/features.parquet",
+      "sha256": "f9157456112fd2db7551c0ade003a286216c64a89935b6b429bc20c020cb5365",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "chandigarh": {
+      "path": "data/processed/chandigarh/features.parquet",
+      "sha256": "65e5a8ca6c3674db45446f4e242c0983fcffb8ce419ad9086e0eaf2863e99599",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "nagpur": {
+      "path": "data/processed/nagpur/features.parquet",
+      "sha256": "ccd9e020f1ad74b3a2f0caa25613d26c5bc3e025799a82f1012785522b3b9201",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "patna": {
+      "path": "data/processed/patna/features.parquet",
+      "sha256": "5e83a9cb920003d99cc173dfcd9285ab50cf197a31330e4e3d4d578733fcfe55",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "bhopal": {
+      "path": "data/processed/bhopal/features.parquet",
+      "sha256": "01c77608b1c268ce01502d1ab15a9609feeaebcc714c18460a8a8405e6bbb947",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "visakhapatnam": {
+      "path": "data/processed/visakhapatnam/features.parquet",
+      "sha256": "5668c3d41dd3c9147ab0cd64d9152d57251bf35324fec13a195129bb082c12be",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "guwahati": {
+      "path": "data/processed/guwahati/features.parquet",
+      "sha256": "71e92270069dcad37739dce3eb6ff8e9a0ed640e3272b2f295bcdacf9213c74a",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "vijayawada": {
+      "path": "data/processed/vijayawada/features.parquet",
+      "sha256": "f131cbcc54958e82185afa315eb68f13467f9686d181b2695e13cb04094dcf9a",
+      "classification": "C1 generated synthetic features and target"
+    },
+    "coimbatore": {
+      "path": "data/processed/coimbatore/features.parquet",
+      "sha256": "a71554f33bb237111e946e88973ca6984c39ae9be381efdecb949d23c66b3a9c",
+      "classification": "C1 generated synthetic features and target"
+    }
+  },
+  "settings": {
+    "trees": 40,
+    "rows_per_city_location_limit": 120,
+    "seed": 42,
+    "block_m": 2500
+  },
+  "explanation": "Exact TreeSHAP on fitted model reference rows. Contributions describe the model.",
+  "rejected_cities": {}
+}

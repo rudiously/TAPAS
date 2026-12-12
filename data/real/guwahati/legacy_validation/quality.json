@@ -1,0 +1,92 @@
+{
+  "city": "guwahati",
+  "city_name": "Guwahati",
+  "status": "insufficient_observation_coverage",
+  "data_classification": "real_legacy_validation",
+  "sources": [
+    {
+      "id": "LC08_L2SP_137042_20260502_02_T2",
+      "acquired_at": "2026-05-02T04:23:28.316270Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 15.02,
+      "files": [
+        "data/processed/guwahati/landsat_validation.geojson",
+        "data/processed/guwahati/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "acquisition_dates": [
+    "2026-05-02"
+  ],
+  "grid_resolution_m": 500,
+  "crs": "EPSG:32646",
+  "total_grid_cells": 2244,
+  "valid_grid_cells": 0,
+  "observation_coverage_pct": 0.0,
+  "coverage_pct_by_date": {
+    "2026-05-02": 0.0
+  },
+  "valid_grid_cells_by_date": {
+    "2026-05-02": 0
+  },
+  "rows": 0,
+  "columns": [
+    "grid_id",
+    "geometry",
+    "observed_lst_celsius",
+    "city",
+    "observation_date",
+    "landsat_scene_id",
+    "data_classification",
+    "valid_lst_samples",
+    "lst_sample_coverage",
+    "ndvi_mean",
+    "ndbi_mean",
+    "ndwi_mean",
+    "estimated_albedo",
+    "frac_vegetation",
+    "frac_water",
+    "frac_impervious",
+    "building_density",
+    "elevation_m",
+    "air_temp_max",
+    "wind_speed_mean",
+    "solar_radiation",
+    "optical_sample_coverage",
+    "sentinel_scene_id"
+  ],
+  "available_real_predictors": [],
+  "missing_feature_pct": {
+    "ndvi_mean": null,
+    "ndbi_mean": null,
+    "ndwi_mean": null,
+    "estimated_albedo": null,
+    "frac_vegetation": null,
+    "frac_water": null,
+    "frac_impervious": null,
+    "building_density": null,
+    "elevation_m": null,
+    "air_temp_max": null,
+    "wind_speed_mean": null,
+    "solar_radiation": null
+  },
+  "observed_lst_celsius": null,
+  "pixel_qa_verified": false,
+  "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+  "hotspot_analysis_eligible": false,
+  "hotspot_scope": null,
+  "hotspot_eligible_dates": [],
+  "real_data_training_eligible": false,
+  "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+  "known_limitations": [
+    "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+    "Legacy nominal 500 m geometry is retained and only reprojected.",
+    "Grid aggregation does not increase the native thermal observation resolution.",
+    "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+    "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+  ],
+  "minimum_lst_sample_coverage": null,
+  "observations_file": null,
+  "quality_report_file": "data/real/guwahati/legacy_validation/quality.json"
+}

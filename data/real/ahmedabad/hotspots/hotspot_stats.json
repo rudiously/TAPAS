@@ -1,0 +1,229 @@
+{
+  "city": "ahmedabad",
+  "city_name": "Ahmedabad",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_148044_20260515_02_T1",
+      "acquired_at": "2026-05-15T05:31:55.452179Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.0,
+      "files": [
+        "data/processed/ahmedabad/landsat_validation.geojson",
+        "data/processed/ahmedabad/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-05-15"
+  ],
+  "observation_coverage_pct": 98.68881118881119,
+  "total_grid_cells": 2288,
+  "observed_lst_celsius": {
+    "min": 40.49817657470703,
+    "max": 56.873973173253674,
+    "mean": 49.3009315202793
+  },
+  "valid_grid_cells": 2258,
+  "analysis_dates": [
+    "2026-05-15"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-05-15",
+      "valid_cells": 2258,
+      "evaluated_cells": 2258,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 49.3009315202793,
+      "max_observed_lst_celsius": 56.873973173253674,
+      "nominal_hotspot_count": 553,
+      "nominal_coldspot_count": 594,
+      "nominal_class_counts": {
+        "not_significant": 1111,
+        "very_cold_coldspot": 331,
+        "very_hot_hotspot": 315,
+        "cold_coldspot": 167,
+        "hot_hotspot": 148,
+        "moderate_coldspot": 96,
+        "moderate_hotspot": 90
+      },
+      "fdr_hotspot_count": 351,
+      "fdr_coldspot_count": 376,
+      "cluster_count": 16,
+      "observation_coverage_pct": 98.68881118881119
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H001",
+      "observation_date": "2026-05-15",
+      "cell_count": 10,
+      "area_km2": 2.4999999999993596,
+      "mean_observed_lst_celsius": 51.901905519162085,
+      "max_observed_lst_celsius": 53.60037769990809,
+      "mean_gi_z_score": 2.7891592965715475,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H002",
+      "observation_date": "2026-05-15",
+      "cell_count": 35,
+      "area_km2": 8.750000000000982,
+      "mean_observed_lst_celsius": 52.20686470027967,
+      "max_observed_lst_celsius": 54.519509708180145,
+      "mean_gi_z_score": 3.4152292258066295,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H003",
+      "observation_date": "2026-05-15",
+      "cell_count": 11,
+      "area_km2": 2.7500000000007274,
+      "mean_observed_lst_celsius": 51.32989740986687,
+      "max_observed_lst_celsius": 53.15066707835478,
+      "mean_gi_z_score": 2.8199444407866556,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H004",
+      "observation_date": "2026-05-15",
+      "cell_count": 17,
+      "area_km2": 4.250000000000967,
+      "mean_observed_lst_celsius": 52.30080457377186,
+      "max_observed_lst_celsius": 56.873973173253674,
+      "mean_gi_z_score": 3.42055609123756,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H005",
+      "observation_date": "2026-05-15",
+      "cell_count": 7,
+      "area_km2": 1.7499999999999853,
+      "mean_observed_lst_celsius": 52.30480811269461,
+      "max_observed_lst_celsius": 53.37331771850586,
+      "mean_gi_z_score": 2.937960156400312,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H006",
+      "observation_date": "2026-05-15",
+      "cell_count": 76,
+      "area_km2": 19.00000000000082,
+      "mean_observed_lst_celsius": 53.011305946054144,
+      "max_observed_lst_celsius": 55.793785095214844,
+      "mean_gi_z_score": 4.5163125817640655,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H007",
+      "observation_date": "2026-05-15",
+      "cell_count": 3,
+      "area_km2": 0.7499999999997309,
+      "mean_observed_lst_celsius": 52.29953210604094,
+      "max_observed_lst_celsius": 52.47687675713668,
+      "mean_gi_z_score": 2.584164491774495,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H008",
+      "observation_date": "2026-05-15",
+      "cell_count": 8,
+      "area_km2": 2.0000000000003784,
+      "mean_observed_lst_celsius": 52.249337562640235,
+      "max_observed_lst_celsius": 53.486365295198965,
+      "mean_gi_z_score": 3.0450664506997622,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H009",
+      "observation_date": "2026-05-15",
+      "cell_count": 19,
+      "area_km2": 4.7499999999997815,
+      "mean_observed_lst_celsius": 53.224465391888174,
+      "max_observed_lst_celsius": 56.54125554173876,
+      "mean_gi_z_score": 4.001708012437252,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H010",
+      "observation_date": "2026-05-15",
+      "cell_count": 1,
+      "area_km2": 0.25000000000003636,
+      "mean_observed_lst_celsius": 50.471939878892734,
+      "max_observed_lst_celsius": 50.471939878892734,
+      "mean_gi_z_score": 2.452969068019668,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H011",
+      "observation_date": "2026-05-15",
+      "cell_count": 21,
+      "area_km2": 5.249999999998923,
+      "mean_observed_lst_celsius": 51.92592142079646,
+      "max_observed_lst_celsius": 53.221402600562286,
+      "mean_gi_z_score": 3.130112581440943,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H012",
+      "observation_date": "2026-05-15",
+      "cell_count": 76,
+      "area_km2": 19.00000000000085,
+      "mean_observed_lst_celsius": 52.09965580197072,
+      "max_observed_lst_celsius": 55.35491584329044,
+      "mean_gi_z_score": 3.4326069088351874,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H013",
+      "observation_date": "2026-05-15",
+      "cell_count": 5,
+      "area_km2": 1.2499999999989742,
+      "mean_observed_lst_celsius": 52.233801354008975,
+      "max_observed_lst_celsius": 53.45436006433823,
+      "mean_gi_z_score": 2.9122254061685657,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H014",
+      "observation_date": "2026-05-15",
+      "cell_count": 49,
+      "area_km2": 12.249999999999842,
+      "mean_observed_lst_celsius": 52.05491777426374,
+      "max_observed_lst_celsius": 54.134040383731616,
+      "mean_gi_z_score": 3.4285088380205577,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H015",
+      "observation_date": "2026-05-15",
+      "cell_count": 4,
+      "area_km2": 0.9999999999994761,
+      "mean_observed_lst_celsius": 51.734624869270725,
+      "max_observed_lst_celsius": 52.6835506663603,
+      "mean_gi_z_score": 2.715983404213724,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "ahmedabad-2026-05-15-H016",
+      "observation_date": "2026-05-15",
+      "cell_count": 9,
+      "area_km2": 2.250000000000189,
+      "mean_observed_lst_celsius": 52.02054086734313,
+      "max_observed_lst_celsius": 52.58663401884191,
+      "mean_gi_z_score": 3.029504181465948,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

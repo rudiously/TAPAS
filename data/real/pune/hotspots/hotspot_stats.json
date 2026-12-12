@@ -1,0 +1,824 @@
+{
+  "city": "pune",
+  "city_name": "Pune",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "real_data_qa_verified",
+  "data_classification": "real_satellite_qa",
+  "pixel_qa_verified": true,
+  "sources": [
+    {
+      "id": "LC08_L2SP_147047_20260305_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-03-05T05:27:44.924807Z",
+      "platform": "landsat-8",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.0,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260305_20260313_02_T1/LC08_L2SP_147047_20260305_20260313_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260305_20260313_02_T1/LC08_L2SP_147047_20260305_20260313_02_T1_QA_PIXEL.TIF"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-03-04T05:27:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 0.000534,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "LC09_L2SP_147047_20260313_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-03-13T05:27:50.198699Z",
+      "platform": "landsat-9",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.0,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260313_20260314_02_T1/LC09_L2SP_147047_20260313_20260314_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260313_20260314_02_T1/LC09_L2SP_147047_20260313_20260314_02_T1_QA_PIXEL.TIF"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-03-14T05:26:51.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 7.434735,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "LC09_L2SP_147047_20260414_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-04-14T05:27:36.180174Z",
+      "platform": "landsat-9",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.0,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260414_20260415_02_T1/LC09_L2SP_147047_20260414_20260415_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260414_20260415_02_T1/LC09_L2SP_147047_20260414_20260415_02_T1_QA_PIXEL.TIF"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-13T05:30:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 0.000169,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "LC08_L2SP_147047_20260321_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-03-21T05:27:35.521111Z",
+      "platform": "landsat-8",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.07,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260321_20260329_02_T1/LC08_L2SP_147047_20260321_20260329_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260321_20260329_02_T1/LC08_L2SP_147047_20260321_20260329_02_T1_QA_PIXEL.TIF"
+      }
+    },
+    {
+      "id": "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-03-19T05:26:39.024000Z",
+      "platform": "Sentinel-2B",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 0.747401,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "LC09_L2SP_147047_20260430_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-04-30T05:27:31.081334Z",
+      "platform": "landsat-9",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.07,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260430_20260501_02_T1/LC09_L2SP_147047_20260430_20260501_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260430_20260501_02_T1/LC09_L2SP_147047_20260430_20260501_02_T1_QA_PIXEL.TIF"
+      }
+    },
+    {
+      "id": "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-28T05:26:39.024000Z",
+      "platform": "Sentinel-2B",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 0.024683,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/MTD_MSIL2A.xml"
+      }
+    }
+  ],
+  "study_bounds_wgs84": [
+    73.75,
+    18.45,
+    73.95,
+    18.65
+  ],
+  "observation_acquisition_dates": [
+    "2026-03-05",
+    "2026-03-13",
+    "2026-03-21",
+    "2026-04-14",
+    "2026-04-30"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 1978,
+  "observed_lst_celsius": {
+    "min": 30.490455066456516,
+    "max": 58.03305634495296,
+    "mean": 43.55656387589243
+  },
+  "valid_grid_cells": 1978,
+  "analysis_dates": [
+    "2026-03-05",
+    "2026-03-13",
+    "2026-03-21",
+    "2026-04-14",
+    "2026-04-30"
+  ],
+  "notice": null,
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-03-05",
+      "valid_cells": 1978,
+      "evaluated_cells": 1978,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 40.71099745978769,
+      "max_observed_lst_celsius": 48.74438698316528,
+      "nominal_hotspot_count": 487,
+      "nominal_coldspot_count": 583,
+      "nominal_class_counts": {
+        "not_significant": 908,
+        "very_hot_hotspot": 332,
+        "very_cold_coldspot": 271,
+        "cold_coldspot": 219,
+        "hot_hotspot": 98,
+        "moderate_coldspot": 93,
+        "moderate_hotspot": 57
+      },
+      "fdr_hotspot_count": 358,
+      "fdr_coldspot_count": 336,
+      "cluster_count": 8,
+      "observation_coverage_pct": 100.0
+    },
+    {
+      "observation_date": "2026-03-13",
+      "valid_cells": 1978,
+      "evaluated_cells": 1978,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 42.516931965597585,
+      "max_observed_lst_celsius": 50.48810700809254,
+      "nominal_hotspot_count": 511,
+      "nominal_coldspot_count": 560,
+      "nominal_class_counts": {
+        "not_significant": 907,
+        "very_hot_hotspot": 332,
+        "very_cold_coldspot": 319,
+        "cold_coldspot": 170,
+        "hot_hotspot": 121,
+        "moderate_coldspot": 71,
+        "moderate_hotspot": 58
+      },
+      "fdr_hotspot_count": 383,
+      "fdr_coldspot_count": 379,
+      "cluster_count": 10,
+      "observation_coverage_pct": 100.0
+    },
+    {
+      "observation_date": "2026-03-21",
+      "valid_cells": 1978,
+      "evaluated_cells": 1978,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 41.16035277873298,
+      "max_observed_lst_celsius": 50.28663513817177,
+      "nominal_hotspot_count": 475,
+      "nominal_coldspot_count": 583,
+      "nominal_class_counts": {
+        "not_significant": 920,
+        "very_hot_hotspot": 338,
+        "very_cold_coldspot": 278,
+        "cold_coldspot": 209,
+        "moderate_coldspot": 96,
+        "hot_hotspot": 77,
+        "moderate_hotspot": 60
+      },
+      "fdr_hotspot_count": 357,
+      "fdr_coldspot_count": 348,
+      "cluster_count": 9,
+      "observation_coverage_pct": 100.0
+    },
+    {
+      "observation_date": "2026-04-14",
+      "valid_cells": 1978,
+      "evaluated_cells": 1978,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 47.324024112961574,
+      "max_observed_lst_celsius": 58.03305634495296,
+      "nominal_hotspot_count": 481,
+      "nominal_coldspot_count": 613,
+      "nominal_class_counts": {
+        "not_significant": 884,
+        "very_hot_hotspot": 321,
+        "very_cold_coldspot": 319,
+        "cold_coldspot": 205,
+        "hot_hotspot": 104,
+        "moderate_coldspot": 89,
+        "moderate_hotspot": 56
+      },
+      "fdr_hotspot_count": 369,
+      "fdr_coldspot_count": 407,
+      "cluster_count": 9,
+      "observation_coverage_pct": 100.0
+    },
+    {
+      "observation_date": "2026-04-30",
+      "valid_cells": 1978,
+      "evaluated_cells": 1978,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 46.07051306238234,
+      "max_observed_lst_celsius": 54.13545612480401,
+      "nominal_hotspot_count": 489,
+      "nominal_coldspot_count": 556,
+      "nominal_class_counts": {
+        "not_significant": 933,
+        "very_hot_hotspot": 310,
+        "very_cold_coldspot": 292,
+        "cold_coldspot": 181,
+        "hot_hotspot": 114,
+        "moderate_coldspot": 83,
+        "moderate_hotspot": 65
+      },
+      "fdr_hotspot_count": 346,
+      "fdr_coldspot_count": 347,
+      "cluster_count": 14,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "pune-2026-03-05-H001",
+      "observation_date": "2026-03-05",
+      "cell_count": 8,
+      "area_km2": 2.0,
+      "mean_observed_lst_celsius": 44.113559542127135,
+      "max_observed_lst_celsius": 46.662004622621104,
+      "mean_gi_z_score": 3.1304008659085785,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-05-H002",
+      "observation_date": "2026-03-05",
+      "cell_count": 10,
+      "area_km2": 2.5,
+      "mean_observed_lst_celsius": 43.30932892808452,
+      "max_observed_lst_celsius": 44.892833247729236,
+      "mean_gi_z_score": 2.631800164369451,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-05-H003",
+      "observation_date": "2026-03-05",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.363371248476234,
+      "max_observed_lst_celsius": 48.06791877746582,
+      "mean_gi_z_score": 2.565551624698526,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-05-H004",
+      "observation_date": "2026-03-05",
+      "cell_count": 296,
+      "area_km2": 74.0,
+      "mean_observed_lst_celsius": 44.52190720263538,
+      "max_observed_lst_celsius": 48.74438698316528,
+      "mean_gi_z_score": 4.0813850968369625,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-05-H005",
+      "observation_date": "2026-03-05",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 43.9476957321167,
+      "max_observed_lst_celsius": 43.9476957321167,
+      "mean_gi_z_score": 2.62481766594012,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-05-H006",
+      "observation_date": "2026-03-05",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 44.192738877860734,
+      "max_observed_lst_celsius": 45.164222902080176,
+      "mean_gi_z_score": 2.6592003453483364,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-05-H007",
+      "observation_date": "2026-03-05",
+      "cell_count": 8,
+      "area_km2": 2.0,
+      "mean_observed_lst_celsius": 44.280096885809435,
+      "max_observed_lst_celsius": 46.8464435338974,
+      "mean_gi_z_score": 3.240239091014352,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-05-H008",
+      "observation_date": "2026-03-05",
+      "cell_count": 29,
+      "area_km2": 7.25,
+      "mean_observed_lst_celsius": 44.38033912963024,
+      "max_observed_lst_celsius": 48.311736162971044,
+      "mean_gi_z_score": 3.596460019148181,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H001",
+      "observation_date": "2026-03-13",
+      "cell_count": 12,
+      "area_km2": 3.0,
+      "mean_observed_lst_celsius": 45.87214986840746,
+      "max_observed_lst_celsius": 47.89645470219912,
+      "mean_gi_z_score": 3.050283716790713,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H002",
+      "observation_date": "2026-03-13",
+      "cell_count": 23,
+      "area_km2": 5.75,
+      "mean_observed_lst_celsius": 45.1629359201146,
+      "max_observed_lst_celsius": 46.68076193332672,
+      "mean_gi_z_score": 2.783147223671531,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H003",
+      "observation_date": "2026-03-13",
+      "cell_count": 12,
+      "area_km2": 3.0,
+      "mean_observed_lst_celsius": 46.701008552979715,
+      "max_observed_lst_celsius": 50.48810700809254,
+      "mean_gi_z_score": 3.672378319147317,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H004",
+      "observation_date": "2026-03-13",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 45.356700967339904,
+      "max_observed_lst_celsius": 45.454575061798096,
+      "mean_gi_z_score": 2.6219853269613917,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H005",
+      "observation_date": "2026-03-13",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.245820147768434,
+      "max_observed_lst_celsius": 46.245820147768434,
+      "mean_gi_z_score": 2.7370256679332003,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H006",
+      "observation_date": "2026-03-13",
+      "cell_count": 281,
+      "area_km2": 70.25,
+      "mean_observed_lst_celsius": 46.12617205075902,
+      "max_observed_lst_celsius": 50.21651260745567,
+      "mean_gi_z_score": 3.8663985979463202,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H007",
+      "observation_date": "2026-03-13",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 45.63753116130829,
+      "max_observed_lst_celsius": 45.63753116130829,
+      "mean_gi_z_score": 2.5991359574577775,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H008",
+      "observation_date": "2026-03-13",
+      "cell_count": 5,
+      "area_km2": 1.25,
+      "mean_observed_lst_celsius": 46.02648447426132,
+      "max_observed_lst_celsius": 46.74720642723427,
+      "mean_gi_z_score": 2.812421772849857,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H009",
+      "observation_date": "2026-03-13",
+      "cell_count": 11,
+      "area_km2": 2.75,
+      "mean_observed_lst_celsius": 45.906037089621435,
+      "max_observed_lst_celsius": 48.79175174277547,
+      "mean_gi_z_score": 3.2055683409061215,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-13-H010",
+      "observation_date": "2026-03-13",
+      "cell_count": 35,
+      "area_km2": 8.75,
+      "mean_observed_lst_celsius": 46.25010035347951,
+      "max_observed_lst_celsius": 49.627430635340076,
+      "mean_gi_z_score": 3.7156975581100458,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H001",
+      "observation_date": "2026-03-21",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 44.445045727140766,
+      "max_observed_lst_celsius": 44.52531949211569,
+      "mean_gi_z_score": 2.5178955312629543,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H002",
+      "observation_date": "2026-03-21",
+      "cell_count": 7,
+      "area_km2": 1.75,
+      "mean_observed_lst_celsius": 46.37833966586594,
+      "max_observed_lst_celsius": 49.28659674700569,
+      "mean_gi_z_score": 3.5767306530857668,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H003",
+      "observation_date": "2026-03-21",
+      "cell_count": 3,
+      "area_km2": 0.75,
+      "mean_observed_lst_celsius": 46.43081511318203,
+      "max_observed_lst_celsius": 49.13084268569946,
+      "mean_gi_z_score": 2.589044191468991,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H004",
+      "observation_date": "2026-03-21",
+      "cell_count": 26,
+      "area_km2": 6.5,
+      "mean_observed_lst_celsius": 44.69686644382543,
+      "max_observed_lst_celsius": 46.73870353302741,
+      "mean_gi_z_score": 2.9581186797958146,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H005",
+      "observation_date": "2026-03-21",
+      "cell_count": 276,
+      "area_km2": 69.0,
+      "mean_observed_lst_celsius": 45.46807520012099,
+      "max_observed_lst_celsius": 50.28663513817177,
+      "mean_gi_z_score": 4.237030649683195,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H006",
+      "observation_date": "2026-03-21",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 44.23523688316345,
+      "max_observed_lst_celsius": 44.23523688316345,
+      "mean_gi_z_score": 2.4429703856318707,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H007",
+      "observation_date": "2026-03-21",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 44.36922954110538,
+      "max_observed_lst_celsius": 45.16161548390108,
+      "mean_gi_z_score": 2.5573120130205,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H008",
+      "observation_date": "2026-03-21",
+      "cell_count": 11,
+      "area_km2": 2.75,
+      "mean_observed_lst_celsius": 44.69279890718157,
+      "max_observed_lst_celsius": 47.660352977501894,
+      "mean_gi_z_score": 3.1507137610792584,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-03-21-H009",
+      "observation_date": "2026-03-21",
+      "cell_count": 29,
+      "area_km2": 7.25,
+      "mean_observed_lst_celsius": 45.201593142138385,
+      "max_observed_lst_celsius": 48.57558833851534,
+      "mean_gi_z_score": 3.5288222099111213,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H001",
+      "observation_date": "2026-04-14",
+      "cell_count": 7,
+      "area_km2": 1.75,
+      "mean_observed_lst_celsius": 51.01295769703724,
+      "max_observed_lst_celsius": 52.17362917995783,
+      "mean_gi_z_score": 2.764129796074358,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H002",
+      "observation_date": "2026-04-14",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 50.94887030908393,
+      "max_observed_lst_celsius": 51.658912632292115,
+      "mean_gi_z_score": 2.453961819253391,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H003",
+      "observation_date": "2026-04-14",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 51.47828606998219,
+      "max_observed_lst_celsius": 51.47828606998219,
+      "mean_gi_z_score": 2.3851824013005545,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H004",
+      "observation_date": "2026-04-14",
+      "cell_count": 3,
+      "area_km2": 0.75,
+      "mean_observed_lst_celsius": 50.39348329749762,
+      "max_observed_lst_celsius": 51.15229404673857,
+      "mean_gi_z_score": 2.4008291677245936,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H005",
+      "observation_date": "2026-04-14",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 49.025682898128736,
+      "max_observed_lst_celsius": 49.025682898128736,
+      "mean_gi_z_score": 2.475174596431574,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H006",
+      "observation_date": "2026-04-14",
+      "cell_count": 8,
+      "area_km2": 2.0,
+      "mean_observed_lst_celsius": 52.64928796933803,
+      "max_observed_lst_celsius": 54.56552494273466,
+      "mean_gi_z_score": 3.3170450076958415,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H007",
+      "observation_date": "2026-04-14",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 52.755993694582614,
+      "max_observed_lst_celsius": 53.505109318399924,
+      "mean_gi_z_score": 2.664255288350459,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H008",
+      "observation_date": "2026-04-14",
+      "cell_count": 313,
+      "area_km2": 78.25,
+      "mean_observed_lst_celsius": 52.474770447712,
+      "max_observed_lst_celsius": 58.03305634495296,
+      "mean_gi_z_score": 4.331057356083533,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-14-H009",
+      "observation_date": "2026-04-14",
+      "cell_count": 32,
+      "area_km2": 8.0,
+      "mean_observed_lst_celsius": 51.6972147548075,
+      "max_observed_lst_celsius": 55.60118877186495,
+      "mean_gi_z_score": 3.36799727224212,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H001",
+      "observation_date": "2026-04-30",
+      "cell_count": 8,
+      "area_km2": 2.0,
+      "mean_observed_lst_celsius": 49.43220328856711,
+      "max_observed_lst_celsius": 50.821713140679066,
+      "mean_gi_z_score": 2.935496945503396,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H002",
+      "observation_date": "2026-04-30",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 49.91723006358746,
+      "max_observed_lst_celsius": 50.87764672672047,
+      "mean_gi_z_score": 3.076061071231532,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H003",
+      "observation_date": "2026-04-30",
+      "cell_count": 5,
+      "area_km2": 1.25,
+      "mean_observed_lst_celsius": 48.774875158092144,
+      "max_observed_lst_celsius": 50.524247225593115,
+      "mean_gi_z_score": 2.787737650024033,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H004",
+      "observation_date": "2026-04-30",
+      "cell_count": 7,
+      "area_km2": 1.75,
+      "mean_observed_lst_celsius": 49.467213672160874,
+      "max_observed_lst_celsius": 50.444976701043466,
+      "mean_gi_z_score": 2.783448392194399,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H005",
+      "observation_date": "2026-04-30",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 50.40976526614842,
+      "max_observed_lst_celsius": 51.723690468547254,
+      "mean_gi_z_score": 3.0104126471814063,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H006",
+      "observation_date": "2026-04-30",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 49.56201407378658,
+      "max_observed_lst_celsius": 51.88024406037116,
+      "mean_gi_z_score": 2.7480436581740086,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H007",
+      "observation_date": "2026-04-30",
+      "cell_count": 3,
+      "area_km2": 0.75,
+      "mean_observed_lst_celsius": 51.02102184529398,
+      "max_observed_lst_celsius": 52.69933807849884,
+      "mean_gi_z_score": 2.4146184277390446,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H008",
+      "observation_date": "2026-04-30",
+      "cell_count": 255,
+      "area_km2": 63.75,
+      "mean_observed_lst_celsius": 50.31472416347238,
+      "max_observed_lst_celsius": 54.13545612480401,
+      "mean_gi_z_score": 4.188381233116198,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H009",
+      "observation_date": "2026-04-30",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 49.60189810096186,
+      "max_observed_lst_celsius": 50.83328183712019,
+      "mean_gi_z_score": 2.7677794705702636,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H010",
+      "observation_date": "2026-04-30",
+      "cell_count": 7,
+      "area_km2": 1.75,
+      "mean_observed_lst_celsius": 49.48374819979477,
+      "max_observed_lst_celsius": 51.779907965742595,
+      "mean_gi_z_score": 2.8368924731033767,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H011",
+      "observation_date": "2026-04-30",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 49.840054392814636,
+      "max_observed_lst_celsius": 49.840054392814636,
+      "mean_gi_z_score": 2.626710867660433,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H012",
+      "observation_date": "2026-04-30",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 49.151478711296534,
+      "max_observed_lst_celsius": 50.960108027738684,
+      "mean_gi_z_score": 2.5495174976508856,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H013",
+      "observation_date": "2026-04-30",
+      "cell_count": 37,
+      "area_km2": 9.25,
+      "mean_observed_lst_celsius": 50.50606762961545,
+      "max_observed_lst_celsius": 53.964960659251496,
+      "mean_gi_z_score": 4.0711646605414575,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "pune-2026-04-30-H014",
+      "observation_date": "2026-04-30",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 51.57848201078527,
+      "max_observed_lst_celsius": 51.57848201078527,
+      "mean_gi_z_score": 2.568118459978192,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

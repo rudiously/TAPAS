@@ -1,0 +1,42 @@
+{
+  "city": "vijayawada",
+  "city_name": "Vijayawada",
+  "available": false,
+  "observations_available": true,
+  "reason": "No acquisition meets the exploratory threshold of 50% coverage and 30 observed cells. Reported coverage: 10.53%. Observed cells: 163.",
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "insufficient_observation_coverage",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_142048_20260419_02_T1",
+      "acquired_at": "2026-04-19T04:56:51.598776Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 2.56,
+      "files": [
+        "data/processed/vijayawada/landsat_validation.geojson",
+        "data/processed/vijayawada/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-19"
+  ],
+  "observation_coverage_pct": 10.529715762273902,
+  "total_grid_cells": 1548,
+  "observed_lst_celsius": {
+    "min": 36.20365889922145,
+    "max": 50.33596211922269,
+    "mean": 43.57867492359363
+  },
+  "valid_grid_cells": 163,
+  "analysis_dates": [],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [],
+  "clusters": [],
+  "hotspot_geojson_available": false
+}

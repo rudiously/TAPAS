@@ -1,0 +1,98 @@
+{
+  "city": "chennai",
+  "city_name": "Chennai",
+  "status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "sources": [
+    {
+      "id": "LC08_L2SP_142051_20260606_02_T1",
+      "acquired_at": "2026-06-06T04:57:36.151297Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 1.84,
+      "files": [
+        "data/processed/chennai/landsat_validation.geojson",
+        "data/processed/chennai/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "acquisition_dates": [
+    "2026-06-06"
+  ],
+  "grid_resolution_m": 500,
+  "crs": "EPSG:32644",
+  "total_grid_cells": 2774,
+  "valid_grid_cells": 2774,
+  "observation_coverage_pct": 100.0,
+  "coverage_pct_by_date": {
+    "2026-06-06": 100.0
+  },
+  "valid_grid_cells_by_date": {
+    "2026-06-06": 2774
+  },
+  "rows": 2774,
+  "columns": [
+    "grid_id",
+    "geometry",
+    "observed_lst_celsius",
+    "city",
+    "observation_date",
+    "landsat_scene_id",
+    "data_classification",
+    "valid_lst_samples",
+    "lst_sample_coverage",
+    "ndvi_mean",
+    "ndbi_mean",
+    "ndwi_mean",
+    "estimated_albedo",
+    "frac_vegetation",
+    "frac_water",
+    "frac_impervious",
+    "building_density",
+    "elevation_m",
+    "air_temp_max",
+    "wind_speed_mean",
+    "solar_radiation",
+    "optical_sample_coverage",
+    "sentinel_scene_id"
+  ],
+  "available_real_predictors": [],
+  "missing_feature_pct": {
+    "ndvi_mean": 100.0,
+    "ndbi_mean": 100.0,
+    "ndwi_mean": 100.0,
+    "estimated_albedo": 100.0,
+    "frac_vegetation": 100.0,
+    "frac_water": 100.0,
+    "frac_impervious": 100.0,
+    "building_density": 100.0,
+    "elevation_m": 100.0,
+    "air_temp_max": 100.0,
+    "wind_speed_mean": 100.0,
+    "solar_radiation": 100.0
+  },
+  "observed_lst_celsius": {
+    "min": 28.005934771369486,
+    "max": 61.703010110294116,
+    "mean": 44.07900374294651
+  },
+  "pixel_qa_verified": false,
+  "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+  "hotspot_analysis_eligible": true,
+  "hotspot_scope": "exploratory_legacy_only",
+  "hotspot_eligible_dates": [
+    "2026-06-06"
+  ],
+  "real_data_training_eligible": false,
+  "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+  "known_limitations": [
+    "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+    "Legacy nominal 500 m geometry is retained and only reprojected.",
+    "Grid aggregation does not increase the native thermal observation resolution.",
+    "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+    "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+  ],
+  "minimum_lst_sample_coverage": null,
+  "observations_file": "data/real/chennai/legacy_validation/observations.parquet",
+  "quality_report_file": "data/real/chennai/legacy_validation/quality.json"
+}

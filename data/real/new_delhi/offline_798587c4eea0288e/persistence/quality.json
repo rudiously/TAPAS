@@ -1,0 +1,41 @@
+{
+  "city": "new_delhi",
+  "observations_file": "data/real/new_delhi/offline_798587c4eea0288e/observations.parquet",
+  "minimum_p_value": 0.001,
+  "bh_floor_rank_at_max_date_cells": 207,
+  "dates": [
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-23"
+  ],
+  "permutations": 999,
+  "seed": 42,
+  "fdr_alpha": 0.05,
+  "minimum_valid_dates": 3,
+  "classification_counts": {
+    "no_recurring_hotspot_detected": 4701,
+    "insufficient_observations": 4036,
+    "recurring_hotspot": 1342,
+    "occasional_hotspot": 223
+  },
+  "sensitivity": {
+    "500": {
+      "recurring_cells": 613,
+      "jaccard_vs_750m": 0.45569620253164556
+    },
+    "750": {
+      "recurring_cells": 1342,
+      "jaccard_vs_750m": 1.0
+    },
+    "1000": {
+      "recurring_cells": 1674,
+      "jaccard_vs_750m": 0.7941701368233195
+    }
+  },
+  "limitations": [
+    "Permutation inference uses temperature exchangeability across the valid grid as its null.",
+    "Small permutation counts limit p-value resolution and power after multiple-testing correction.",
+    "Recurrence describes the analyzed dates and does not estimate the probability of future heat."
+  ]
+}

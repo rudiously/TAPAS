@@ -1,0 +1,15 @@
+# Multi-objective optimization and NSGA-II
+
+A decision variable is something a planner can choose. A constraint limits allowable choices, and an objective measures something the planner wants to improve. A set of choices satisfying all limits is feasible. Several goals often conflict, such as pursuing greater cooling while spending less.
+
+In the active model decision $x_j$ is treated area in m² assigned to intervention $j$. Fixed physical inputs set per-m² response rates for the selected footprint and time period. The code computes rates via `record_effect` at one m², or the reference footprint when smaller, then normalizes by treated area.
+
+$$\min_x\left(\sum_j r_{Qj}x_j,\quad\sum_j r_{Ij}x_j,\quad\sum_j r_{Mj}x_j,\quad\sum_j r_{Wj}x_j\right).$$
+
+$r_Q$ is signed surface-energy change in W/m² of footprint per m² treated, $r_I$ installation rate, $r_M$ annual maintenance rate and $r_W$ water rate. Minimizing typically negative $\Delta Q$ maximizes energy removal. Conditional temperature equivalents use the same chosen transfer coefficient when supplied. A request may also require $-\sum_jr_{Qj}x_j\ge Q_{min}$. Other constraints include $l_j\le x_j\le u_j$, minimum and maximum total area, installation/maintenance/water budgets, shared roof and ground limits, and individual planting, pavement and water-site caps. Mapped caps restrict allowable areas in applicable mode. Surface supply and costs are scenario inputs. There is no objective for calibrated confidence. Fixed extra service-water demand is excluded from optimizer rate input.
+
+A genetic algorithm evolves a population of candidate vectors, or chromosomes, through selection, crossover and mutation. The Non-dominated Sorting Genetic Algorithm II (NSGA-II) uses Pareto ranks and crowding distance to favor strong but diverse solutions. TAPAS implements sorting, crowding and evolution in Python/NumPy. SciPy linear programming using HiGHS seeds feasible solutions. Feasibility and normalized constraint excess participate in ranking and repair. The default request uses population 36, 24 generations and seed 42. The independence flag controls whether multiple interventions can coexist in a portfolio. Without it the search restricts portfolios to one intervention at a time. Mixed portfolios assume disjoint areas and independent effects.
+
+**Hypothetical:** at equal maintenance and water, A costs ₹40k with cooling benefit 1.2°C, B costs ₹60k with 1.6°C, and C costs ₹50k with 1.0°C. A dominates C because it is better on both varying objectives. A and B are nondominated relative to each other. An evaluated Pareto frontier is the set of nondominated portfolios from the search, and the reviewer chooses a trade-off. The UI shows available strategy cards and current reference constraints. Site-aware area screening adds evidence without establishing final suitability.
+
+Trace: `models/tapas_optimizer.py:OptimizationRequest,coefficients,constraint_matrix,dominance,non_dominated_sort,crowding_distance,evolve,recommended,optimize`; `api/routers/optimization.py`; `frontend/src/pages/OptimizationLab.jsx`. No PyMOO in this path.

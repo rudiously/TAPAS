@@ -1,0 +1,38 @@
+{
+  "city": "guwahati",
+  "city_name": "Guwahati",
+  "available": false,
+  "observations_available": false,
+  "reason": "No acquisition meets the exploratory threshold of 50% coverage and 30 observed cells. Reported coverage: 0.00%. Observed cells: 0.",
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "insufficient_observation_coverage",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_137042_20260502_02_T2",
+      "acquired_at": "2026-05-02T04:23:28.316270Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 15.02,
+      "files": [
+        "data/processed/guwahati/landsat_validation.geojson",
+        "data/processed/guwahati/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-05-02"
+  ],
+  "observation_coverage_pct": 0.0,
+  "total_grid_cells": 2244,
+  "observed_lst_celsius": null,
+  "valid_grid_cells": 0,
+  "analysis_dates": [],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [],
+  "clusters": [],
+  "hotspot_geojson_available": false
+}

@@ -1,0 +1,2508 @@
+{
+  "mode": "offline",
+  "city_count": 20,
+  "city_coverage_threshold_pct": 50.0,
+  "minimum_hotspot_cells": 30,
+  "cities": {
+    "new_delhi": {
+      "city": "new_delhi",
+      "city_name": "New Delhi",
+      "status": "real_data_qa_verified",
+      "data_classification": "real_satellite_qa",
+      "sources": [
+        {
+          "id": "LC09_L2SP_147040_20260414_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-14T05:24:48.913414Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_ST_QA.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000494,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 7.400556,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 8.098898,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 15.674032,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC08_L2SP_146040_20260415_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-15T05:18:25.155105Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_ST_QA.TIF"
+          }
+        },
+        {
+          "id": "LC08_L2SP_147040_20260422_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-22T05:24:33.622570Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.01,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_ST_QA.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-23T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000153,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-23T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000405,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_146040_20260423_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-23T05:18:36.475446Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_ST_QA.TIF"
+          }
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-14",
+        "2026-04-15",
+        "2026-04-22",
+        "2026-04-23"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 10302,
+      "valid_grid_cells": 10302,
+      "observation_coverage_pct": 78.99437002523781,
+      "coverage_pct_by_date": {
+        "2026-04-14": 60.81343428460493,
+        "2026-04-15": 100.0,
+        "2026-04-22": 55.16404581634634,
+        "2026-04-23": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-14": 6265,
+        "2026-04-15": 10302,
+        "2026-04-22": 5683,
+        "2026-04-23": 10302
+      },
+      "rows": 32552,
+      "columns": [
+        "grid_id",
+        "city",
+        "geometry",
+        "observed_lst_celsius",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "optical_sample_coverage",
+        "sentinel_scene_id",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation"
+      ],
+      "available_real_predictors": [
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water"
+      ],
+      "missing_feature_pct": {
+        "ndvi_mean": 0.22118456623248955,
+        "ndbi_mean": 0.22118456623248955,
+        "ndwi_mean": 0.22118456623248955,
+        "estimated_albedo": 0.22118456623248955,
+        "frac_vegetation": 0.22118456623248955,
+        "frac_water": 0.22118456623248955,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 29.91692513330585,
+        "max": 54.20157309139476,
+        "mean": 43.71572274918631
+      },
+      "pixel_qa_verified": true,
+      "cloud_masking": "Landsat QA_PIXEL bits 0\u20135 and ST_B10 valid DN; Sentinel clear SCL classes 4\u20137",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "qa_verified",
+      "hotspot_eligible_dates": [
+        "2026-04-14",
+        "2026-04-15",
+        "2026-04-22",
+        "2026-04-23"
+      ],
+      "real_data_training_eligible": true,
+      "real_data_training_blocker": null,
+      "known_limitations": [
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation.",
+        "Optical coverage is reported separately over observed grid cells. Tile gaps may remain.",
+        "ST_QA and cloud proximity uncertainty are not used to filter this release."
+      ],
+      "study_bounds_wgs84": [
+        76.95,
+        28.4,
+        77.45,
+        28.85
+      ],
+      "minimum_lst_sample_coverage": 0.5,
+      "recovered_checkpoints": {
+        "2026-04-14": {
+          "rows": 6265,
+          "sha256": "0622080cfe0f33396cef41518ec781958453697270ddf1caf3f1f17d7ceaba1e"
+        },
+        "2026-04-15": {
+          "rows": 10302,
+          "sha256": "a702ef339eef01152027296012de01ce9bf37dd233aada305121254d5d91210b"
+        },
+        "2026-04-22": {
+          "rows": 5683,
+          "sha256": "a34e2841830f192fd9e810bb3d584de7fb6edf900ddcd24f5ea3a91caa95a308"
+        },
+        "2026-04-23": {
+          "rows": 10302,
+          "sha256": "86f4b72039abd4f9e3e7eeb35e5b5526daf4021571b369397690288e21d318b4"
+        }
+      },
+      "observations_file": "data/real/new_delhi/offline_798587c4eea0288e/observations.parquet",
+      "quality_report_file": "data/real/new_delhi/offline_798587c4eea0288e/quality.json",
+      "duplicate_grid_dates": 0,
+      "thermal_sample_coverage": {
+        "rows": 32552,
+        "minimum": 0.5224913494809689,
+        "mean": 0.9991537624011058
+      },
+      "optical_sample_coverage": {
+        "rows": 32552,
+        "minimum": 0.0,
+        "mean": 0.9929453428360777
+      },
+      "sentinel_date_offsets_days": {
+        "2026-04-14": {
+          "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816": -1,
+          "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816": -1,
+          "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816": -1,
+          "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816": -1
+        },
+        "2026-04-15": {
+          "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816": -2,
+          "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816": -2,
+          "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816": -2,
+          "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816": -2
+        },
+        "2026-04-22": {
+          "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910": 1,
+          "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910": 1
+        },
+        "2026-04-23": {
+          "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910": 0,
+          "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910": 0
+        }
+      },
+      "verified_predictor_sources": {
+        "ndvi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "ndbi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "ndwi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "estimated_albedo": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "frac_vegetation": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "frac_water": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        }
+      },
+      "analysis_release": "offline_798587c4eea0288e"
+    },
+    "mumbai": {
+      "city": "mumbai",
+      "city_name": "Mumbai",
+      "status": "insufficient_observation_coverage",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_148046_20260413_02_T1",
+          "acquired_at": "2026-04-13T05:33:10.754756Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.84,
+          "files": [
+            "data/processed/mumbai/landsat_validation.geojson",
+            "data/processed/mumbai/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-13"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 3864,
+      "valid_grid_cells": 33,
+      "observation_coverage_pct": 0.8540372670807453,
+      "coverage_pct_by_date": {
+        "2026-04-13": 0.8540372670807453
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-13": 33
+      },
+      "rows": 33,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 35.53411233836207,
+        "max": 46.20278113996479,
+        "mean": 41.59002340315972
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": false,
+      "hotspot_scope": null,
+      "hotspot_eligible_dates": [],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/mumbai/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/mumbai/legacy_validation/quality.json"
+    },
+    "bengaluru": {
+      "city": "bengaluru",
+      "city_name": "Bengaluru",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_144051_20260401_02_T1",
+          "acquired_at": "2026-04-01T05:10:29.665872Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.23,
+          "files": [
+            "data/processed/bengaluru/landsat_validation.geojson",
+            "data/processed/bengaluru/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-01"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 4225,
+      "valid_grid_cells": 4225,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-01": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-01": 4225
+      },
+      "rows": 4225,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 29.45256233215332,
+        "max": 48.12139786980969,
+        "mean": 40.253406283449706
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-01"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/bengaluru/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/bengaluru/legacy_validation/quality.json"
+    },
+    "chennai": {
+      "city": "chennai",
+      "city_name": "Chennai",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_142051_20260606_02_T1",
+          "acquired_at": "2026-06-06T04:57:36.151297Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 1.84,
+          "files": [
+            "data/processed/chennai/landsat_validation.geojson",
+            "data/processed/chennai/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-06-06"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32644",
+      "total_grid_cells": 2774,
+      "valid_grid_cells": 2774,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-06-06": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-06-06": 2774
+      },
+      "rows": 2774,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 28.005934771369486,
+        "max": 61.703010110294116,
+        "mean": 44.07900374294651
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-06-06"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/chennai/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/chennai/legacy_validation/quality.json"
+    },
+    "kolkata": {
+      "city": "kolkata",
+      "city_name": "Kolkata",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_138044_20260423_02_T1",
+          "acquired_at": "2026-04-23T04:30:32.366447Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 4.56,
+          "files": [
+            "data/processed/kolkata/landsat_validation.geojson",
+            "data/processed/kolkata/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-23"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32645",
+      "total_grid_cells": 1845,
+      "valid_grid_cells": 1845,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-23": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-23": 1845
+      },
+      "rows": 1845,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 29.995076638192042,
+        "max": 45.34373563878677,
+        "mean": 39.03472538479624
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-23"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/kolkata/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/kolkata/legacy_validation/quality.json"
+    },
+    "hyderabad": {
+      "city": "hyderabad",
+      "city_name": "Hyderabad",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_144048_20260401_02_T1",
+          "acquired_at": "2026-04-01T05:09:17.954627Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.07,
+          "files": [
+            "data/processed/hyderabad/landsat_validation.geojson",
+            "data/processed/hyderabad/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-01"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32644",
+      "total_grid_cells": 4290,
+      "valid_grid_cells": 4290,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-01": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-01": 4290
+      },
+      "rows": 4290,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 28.63918887867647,
+        "max": 47.592152315027576,
+        "mean": 39.049968534052034
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-01"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/hyderabad/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/hyderabad/legacy_validation/quality.json"
+    },
+    "pune": {
+      "city": "pune",
+      "city_name": "Pune",
+      "status": "real_data_qa_verified",
+      "data_classification": "real_satellite_qa",
+      "sources": [
+        {
+          "id": "LC08_L2SP_147047_20260305_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-03-05T05:27:44.924807Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260305_20260313_02_T1/LC08_L2SP_147047_20260305_20260313_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260305_20260313_02_T1/LC08_L2SP_147047_20260305_20260313_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-03-04T05:27:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000534,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_147047_20260313_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-03-13T05:27:50.198699Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260313_20260314_02_T1/LC09_L2SP_147047_20260313_20260314_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260313_20260314_02_T1/LC09_L2SP_147047_20260313_20260314_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-03-14T05:26:51.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 7.434735,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_147047_20260414_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-14T05:27:36.180174Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260414_20260415_02_T1/LC09_L2SP_147047_20260414_20260415_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260414_20260415_02_T1/LC09_L2SP_147047_20260414_20260415_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000169,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC08_L2SP_147047_20260321_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-03-21T05:27:35.521111Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.07,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260321_20260329_02_T1/LC08_L2SP_147047_20260321_20260329_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260321_20260329_02_T1/LC08_L2SP_147047_20260321_20260329_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-03-19T05:26:39.024000Z",
+          "platform": "Sentinel-2B",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.747401,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_147047_20260430_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-30T05:27:31.081334Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.07,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260430_20260501_02_T1/LC09_L2SP_147047_20260430_20260501_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260430_20260501_02_T1/LC09_L2SP_147047_20260430_20260501_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-28T05:26:39.024000Z",
+          "platform": "Sentinel-2B",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.024683,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/MTD_MSIL2A.xml"
+          }
+        }
+      ],
+      "acquisition_dates": [
+        "2026-03-05",
+        "2026-03-13",
+        "2026-03-21",
+        "2026-04-14",
+        "2026-04-30"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 1978,
+      "valid_grid_cells": 1978,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-03-05": 100.0,
+        "2026-03-13": 100.0,
+        "2026-03-21": 100.0,
+        "2026-04-14": 100.0,
+        "2026-04-30": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-03-05": 1978,
+        "2026-03-13": 1978,
+        "2026-03-21": 1978,
+        "2026-04-14": 1978,
+        "2026-04-30": 1978
+      },
+      "rows": 9890,
+      "columns": [
+        "grid_id",
+        "city",
+        "geometry",
+        "observed_lst_celsius",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "optical_sample_coverage",
+        "sentinel_scene_id",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation"
+      ],
+      "available_real_predictors": [
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water"
+      ],
+      "missing_feature_pct": {
+        "ndvi_mean": 0.0,
+        "ndbi_mean": 0.0,
+        "ndwi_mean": 0.0,
+        "estimated_albedo": 0.0,
+        "frac_vegetation": 0.0,
+        "frac_water": 0.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 30.490455066456516,
+        "max": 58.03305634495296,
+        "mean": 43.55656387589243
+      },
+      "pixel_qa_verified": true,
+      "cloud_masking": "Landsat QA_PIXEL bits 0\u20135 and ST_B10 valid DN; Sentinel clear SCL classes 4\u20137",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "qa_verified",
+      "hotspot_eligible_dates": [
+        "2026-03-05",
+        "2026-03-13",
+        "2026-03-21",
+        "2026-04-14",
+        "2026-04-30"
+      ],
+      "real_data_training_eligible": true,
+      "real_data_training_blocker": null,
+      "known_limitations": [
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "study_bounds_wgs84": [
+        73.75,
+        18.45,
+        73.95,
+        18.65
+      ],
+      "minimum_lst_sample_coverage": 0.5,
+      "observations_file": "data/real/pune/pune_500m/observations.parquet",
+      "quality_report_file": "data/real/pune/pune_500m/quality.json",
+      "verified_predictor_sources": {
+        "ndvi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "ndbi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "ndwi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "estimated_albedo": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "frac_vegetation": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "frac_water": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        }
+      }
+    },
+    "ahmedabad": {
+      "city": "ahmedabad",
+      "city_name": "Ahmedabad",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_148044_20260515_02_T1",
+          "acquired_at": "2026-05-15T05:31:55.452179Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.0,
+          "files": [
+            "data/processed/ahmedabad/landsat_validation.geojson",
+            "data/processed/ahmedabad/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-05-15"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 2288,
+      "valid_grid_cells": 2258,
+      "observation_coverage_pct": 98.68881118881119,
+      "coverage_pct_by_date": {
+        "2026-05-15": 98.68881118881119
+      },
+      "valid_grid_cells_by_date": {
+        "2026-05-15": 2258
+      },
+      "rows": 2258,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 40.49817657470703,
+        "max": 56.873973173253674,
+        "mean": 49.3009315202793
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-05-15"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/ahmedabad/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/ahmedabad/legacy_validation/quality.json"
+    },
+    "jaipur": {
+      "city": "jaipur",
+      "city_name": "Jaipur",
+      "status": "insufficient_observation_coverage",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_147042_20260609_02_T1",
+          "acquired_at": "2026-06-09T05:24:54.920325Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.0,
+          "files": [
+            "data/processed/jaipur/landsat_validation.geojson",
+            "data/processed/jaipur/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-06-09"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 1800,
+      "valid_grid_cells": 634,
+      "observation_coverage_pct": 35.22222222222222,
+      "coverage_pct_by_date": {
+        "2026-06-09": 35.22222222222222
+      },
+      "valid_grid_cells_by_date": {
+        "2026-06-09": 634
+      },
+      "rows": 634,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 39.30714650197072,
+        "max": 48.900950712316174,
+        "mean": 45.066736038971484
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": false,
+      "hotspot_scope": null,
+      "hotspot_eligible_dates": [],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/jaipur/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/jaipur/legacy_validation/quality.json"
+    },
+    "lucknow": {
+      "city": "lucknow",
+      "city_name": "Lucknow",
+      "status": "insufficient_observation_coverage",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC09_L2SP_144042_20260527_02_T1",
+          "acquired_at": "2026-05-27T05:06:35.564016Z",
+          "platform": "landsat-9",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.0,
+          "files": [
+            "data/processed/lucknow/landsat_validation.geojson",
+            "data/processed/lucknow/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-05-27"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32644",
+      "total_grid_cells": 1800,
+      "valid_grid_cells": 112,
+      "observation_coverage_pct": 6.222222222222222,
+      "coverage_pct_by_date": {
+        "2026-05-27": 6.222222222222222
+      },
+      "valid_grid_cells_by_date": {
+        "2026-05-27": 112
+      },
+      "rows": 112,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 36.3680850758272,
+        "max": 47.1799848615917,
+        "mean": 42.91164621467288
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": false,
+      "hotspot_scope": null,
+      "hotspot_eligible_dates": [],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/lucknow/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/lucknow/legacy_validation/quality.json"
+    },
+    "surat": {
+      "city": "surat",
+      "city_name": "Surat",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_148045_20260413_02_T1",
+          "acquired_at": "2026-04-13T05:32:46.859481Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.0,
+          "files": [
+            "data/processed/surat/landsat_validation.geojson",
+            "data/processed/surat/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-13"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 1892,
+      "valid_grid_cells": 1892,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-13": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-13": 1892
+      },
+      "rows": 1892,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 33.76028262867647,
+        "max": 52.44260787963867,
+        "mean": 45.18486107177182
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-13"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/surat/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/surat/legacy_validation/quality.json"
+    },
+    "kochi": {
+      "city": "kochi",
+      "city_name": "Kochi",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_144053_20260401_02_T1",
+          "acquired_at": "2026-04-01T05:11:17.473370Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 16.91,
+          "files": [
+            "data/processed/kochi/landsat_validation.geojson",
+            "data/processed/kochi/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-01"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 1980,
+      "valid_grid_cells": 1980,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-01": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-01": 1980
+      },
+      "rows": 1980,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 1.502904218785903,
+        "max": 43.369390679065745,
+        "mean": 27.45494972946365
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-01"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/kochi/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/kochi/legacy_validation/quality.json"
+    },
+    "chandigarh": {
+      "city": "chandigarh",
+      "city_name": "Chandigarh",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_147039_20260422_02_T1",
+          "acquired_at": "2026-04-22T05:24:09.735765Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.01,
+          "files": [
+            "data/processed/chandigarh/landsat_validation.geojson",
+            "data/processed/chandigarh/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-22"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 986,
+      "valid_grid_cells": 986,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-22": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-22": 986
+      },
+      "rows": 986,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 28.535009047564337,
+        "max": 47.044884704801035,
+        "mean": 42.582272824471175
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-22"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/chandigarh/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/chandigarh/legacy_validation/quality.json"
+    },
+    "nagpur": {
+      "city": "nagpur",
+      "city_name": "Nagpur",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_144045_20260503_02_T1",
+          "acquired_at": "2026-05-03T05:07:54.242816Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.0,
+          "files": [
+            "data/processed/nagpur/landsat_validation.geojson",
+            "data/processed/nagpur/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-05-03"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32644",
+      "total_grid_cells": 2596,
+      "valid_grid_cells": 2596,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-05-03": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-05-03": 2596
+      },
+      "rows": 2596,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 32.30257217776817,
+        "max": 61.52513212316177,
+        "mean": 50.71889561280713
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-05-03"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/nagpur/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/nagpur/legacy_validation/quality.json"
+    },
+    "patna": {
+      "city": "patna",
+      "city_name": "Patna",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_141042_20260412_02_T1",
+          "acquired_at": "2026-04-12T04:48:19.691842Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.47,
+          "files": [
+            "data/processed/patna/landsat_validation.geojson",
+            "data/processed/patna/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-12"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32645",
+      "total_grid_cells": 2343,
+      "valid_grid_cells": 2343,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-12": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-12": 2343
+      },
+      "rows": 2343,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 26.846726361443014,
+        "max": 46.73268127441406,
+        "mean": 37.71768217355691
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-12"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/patna/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/patna/legacy_validation/quality.json"
+    },
+    "bhopal": {
+      "city": "bhopal",
+      "city_name": "Bhopal",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_145044_20260526_02_T1",
+          "acquired_at": "2026-05-26T05:13:20.660058Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 0.0,
+          "files": [
+            "data/processed/bhopal/landsat_validation.geojson",
+            "data/processed/bhopal/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-05-26"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 2346,
+      "valid_grid_cells": 2346,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-05-26": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-05-26": 2346
+      },
+      "rows": 2346,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 30.236145653114185,
+        "max": 57.880737727076124,
+        "mean": 50.27626003426931
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-05-26"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/bhopal/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/bhopal/legacy_validation/quality.json"
+    },
+    "visakhapatnam": {
+      "city": "visakhapatnam",
+      "city_name": "Visakhapatnam",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_141048_20260412_02_T1",
+          "acquired_at": "2026-04-12T04:50:43.080446Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 4.65,
+          "files": [
+            "data/processed/visakhapatnam/landsat_validation.geojson",
+            "data/processed/visakhapatnam/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-12"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32644",
+      "total_grid_cells": 2385,
+      "valid_grid_cells": 2385,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-12": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-12": 2385
+      },
+      "rows": 2385,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 27.543761151059687,
+        "max": 47.667904546929066,
+        "mean": 37.265660992152185
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-12"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/visakhapatnam/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/visakhapatnam/legacy_validation/quality.json"
+    },
+    "guwahati": {
+      "city": "guwahati",
+      "city_name": "Guwahati",
+      "status": "insufficient_observation_coverage",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_137042_20260502_02_T2",
+          "acquired_at": "2026-05-02T04:23:28.316270Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 15.02,
+          "files": [
+            "data/processed/guwahati/landsat_validation.geojson",
+            "data/processed/guwahati/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-05-02"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32646",
+      "total_grid_cells": 2244,
+      "valid_grid_cells": 0,
+      "observation_coverage_pct": 0.0,
+      "coverage_pct_by_date": {
+        "2026-05-02": 0.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-05-02": 0
+      },
+      "rows": 0,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": null,
+        "ndbi_mean": null,
+        "ndwi_mean": null,
+        "estimated_albedo": null,
+        "frac_vegetation": null,
+        "frac_water": null,
+        "frac_impervious": null,
+        "building_density": null,
+        "elevation_m": null,
+        "air_temp_max": null,
+        "wind_speed_mean": null,
+        "solar_radiation": null
+      },
+      "observed_lst_celsius": null,
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": false,
+      "hotspot_scope": null,
+      "hotspot_eligible_dates": [],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": null,
+      "quality_report_file": "data/real/guwahati/legacy_validation/quality.json"
+    },
+    "vijayawada": {
+      "city": "vijayawada",
+      "city_name": "Vijayawada",
+      "status": "insufficient_observation_coverage",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_142048_20260419_02_T1",
+          "acquired_at": "2026-04-19T04:56:51.598776Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 2.56,
+          "files": [
+            "data/processed/vijayawada/landsat_validation.geojson",
+            "data/processed/vijayawada/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-19"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32644",
+      "total_grid_cells": 1548,
+      "valid_grid_cells": 163,
+      "observation_coverage_pct": 10.529715762273902,
+      "coverage_pct_by_date": {
+        "2026-04-19": 10.529715762273902
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-19": 163
+      },
+      "rows": 163,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 36.20365889922145,
+        "max": 50.33596211922269,
+        "mean": 43.57867492359363
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": false,
+      "hotspot_scope": null,
+      "hotspot_eligible_dates": [],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/vijayawada/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/vijayawada/legacy_validation/quality.json"
+    },
+    "coimbatore": {
+      "city": "coimbatore",
+      "city_name": "Coimbatore",
+      "status": "legacy_satellite_qa_unverified",
+      "data_classification": "real_legacy_validation",
+      "sources": [
+        {
+          "id": "LC08_L2SP_144052_20260401_02_T1",
+          "acquired_at": "2026-04-01T05:10:53.569621Z",
+          "platform": "landsat-8",
+          "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+          "scene_cloud_cover_pct": 6.02,
+          "files": [
+            "data/processed/coimbatore/landsat_validation.geojson",
+            "data/processed/coimbatore/landsat_validation_meta.json"
+          ]
+        }
+      ],
+      "acquisition_dates": [
+        "2026-04-01"
+      ],
+      "grid_resolution_m": 500,
+      "crs": "EPSG:32643",
+      "total_grid_cells": 1938,
+      "valid_grid_cells": 1938,
+      "observation_coverage_pct": 100.0,
+      "coverage_pct_by_date": {
+        "2026-04-01": 100.0
+      },
+      "valid_grid_cells_by_date": {
+        "2026-04-01": 1938
+      },
+      "rows": 1938,
+      "columns": [
+        "grid_id",
+        "geometry",
+        "observed_lst_celsius",
+        "city",
+        "observation_date",
+        "landsat_scene_id",
+        "data_classification",
+        "valid_lst_samples",
+        "lst_sample_coverage",
+        "ndvi_mean",
+        "ndbi_mean",
+        "ndwi_mean",
+        "estimated_albedo",
+        "frac_vegetation",
+        "frac_water",
+        "frac_impervious",
+        "building_density",
+        "elevation_m",
+        "air_temp_max",
+        "wind_speed_mean",
+        "solar_radiation",
+        "optical_sample_coverage",
+        "sentinel_scene_id"
+      ],
+      "available_real_predictors": [],
+      "missing_feature_pct": {
+        "ndvi_mean": 100.0,
+        "ndbi_mean": 100.0,
+        "ndwi_mean": 100.0,
+        "estimated_albedo": 100.0,
+        "frac_vegetation": 100.0,
+        "frac_water": 100.0,
+        "frac_impervious": 100.0,
+        "building_density": 100.0,
+        "elevation_m": 100.0,
+        "air_temp_max": 100.0,
+        "wind_speed_mean": 100.0,
+        "solar_radiation": 100.0
+      },
+      "observed_lst_celsius": {
+        "min": 21.63760627297794,
+        "max": 50.23262462153979,
+        "mean": 42.7307589092186
+      },
+      "pixel_qa_verified": false,
+      "cloud_masking": "Raw pixel QA unavailable. Scene-level cloud percentage is metadata only.",
+      "hotspot_analysis_eligible": true,
+      "hotspot_scope": "exploratory_legacy_only",
+      "hotspot_eligible_dates": [
+        "2026-04-01"
+      ],
+      "real_data_training_eligible": false,
+      "real_data_training_blocker": "QA-masked LST and real predictors are required.",
+      "known_limitations": [
+        "Bundled zonal means only. Raw pixels and QA bands are unavailable.",
+        "Legacy nominal 500 m geometry is retained and only reprojected.",
+        "Grid aggregation does not increase the native thermal observation resolution.",
+        "SCL vegetation and water fractions and estimated albedo are optical proxies.",
+        "Impervious fraction, buildings, elevation and weather are unavailable in this implementation."
+      ],
+      "minimum_lst_sample_coverage": null,
+      "observations_file": "data/real/coimbatore/legacy_validation/observations.parquet",
+      "quality_report_file": "data/real/coimbatore/legacy_validation/quality.json"
+    }
+  }
+}

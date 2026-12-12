@@ -1,0 +1,139 @@
+{
+  "city": "visakhapatnam",
+  "city_name": "Visakhapatnam",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_141048_20260412_02_T1",
+      "acquired_at": "2026-04-12T04:50:43.080446Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 4.65,
+      "files": [
+        "data/processed/visakhapatnam/landsat_validation.geojson",
+        "data/processed/visakhapatnam/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-12"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 2385,
+  "observed_lst_celsius": {
+    "min": 27.543761151059687,
+    "max": 47.667904546929066,
+    "mean": 37.265660992152185
+  },
+  "valid_grid_cells": 2385,
+  "analysis_dates": [
+    "2026-04-12"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-04-12",
+      "valid_cells": 2385,
+      "evaluated_cells": 2385,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 37.265660992152185,
+      "max_observed_lst_celsius": 47.667904546929066,
+      "nominal_hotspot_count": 898,
+      "nominal_coldspot_count": 511,
+      "nominal_class_counts": {
+        "not_significant": 976,
+        "very_cold_coldspot": 448,
+        "very_hot_hotspot": 387,
+        "hot_hotspot": 343,
+        "moderate_hotspot": 168,
+        "moderate_coldspot": 32,
+        "cold_coldspot": 31
+      },
+      "fdr_hotspot_count": 544,
+      "fdr_coldspot_count": 458,
+      "cluster_count": 7,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "visakhapatnam-2026-04-12-H001",
+      "observation_date": "2026-04-12",
+      "cell_count": 232,
+      "area_km2": 57.99999999999616,
+      "mean_observed_lst_celsius": 42.61945637876775,
+      "max_observed_lst_celsius": 46.37711397058823,
+      "mean_gi_z_score": 2.870012783309977,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "visakhapatnam-2026-04-12-H002",
+      "observation_date": "2026-04-12",
+      "cell_count": 5,
+      "area_km2": 1.2499999999996216,
+      "mean_observed_lst_celsius": 41.55818195013027,
+      "max_observed_lst_celsius": 43.12887245891003,
+      "mean_gi_z_score": 2.377010999518179,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "visakhapatnam-2026-04-12-H003",
+      "observation_date": "2026-04-12",
+      "cell_count": 1,
+      "area_km2": 0.24999999999967987,
+      "mean_observed_lst_celsius": 41.126881318933826,
+      "max_observed_lst_celsius": 41.126881318933826,
+      "mean_gi_z_score": 2.36389493889391,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "visakhapatnam-2026-04-12-H004",
+      "observation_date": "2026-04-12",
+      "cell_count": 10,
+      "area_km2": 2.5000000000002616,
+      "mean_observed_lst_celsius": 42.57091591118941,
+      "max_observed_lst_celsius": 44.43404971852022,
+      "mean_gi_z_score": 2.547446756940579,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "visakhapatnam-2026-04-12-H005",
+      "observation_date": "2026-04-12",
+      "cell_count": 229,
+      "area_km2": 57.2500000000039,
+      "mean_observed_lst_celsius": 42.82520966085943,
+      "max_observed_lst_celsius": 47.667904546929066,
+      "mean_gi_z_score": 3.023112999215589,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "visakhapatnam-2026-04-12-H006",
+      "observation_date": "2026-04-12",
+      "cell_count": 25,
+      "area_km2": 6.250000000001805,
+      "mean_observed_lst_celsius": 42.31048967566045,
+      "max_observed_lst_celsius": 44.72713694852941,
+      "mean_gi_z_score": 2.663509788464753,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "visakhapatnam-2026-04-12-H007",
+      "observation_date": "2026-04-12",
+      "cell_count": 42,
+      "area_km2": 10.499999999998836,
+      "mean_observed_lst_celsius": 42.46711895606883,
+      "max_observed_lst_celsius": 46.43003892733564,
+      "mean_gi_z_score": 2.8788425732542686,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

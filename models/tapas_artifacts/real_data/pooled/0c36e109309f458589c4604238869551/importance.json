@@ -1,0 +1,110 @@
+{
+  "unconstrained": {
+    "global": {
+      "ndvi_mean": 0.06302841752767563,
+      "ndbi_mean": 1.361867070198059,
+      "ndwi_mean": 0.26462316513061523,
+      "estimated_albedo": 0.867189884185791,
+      "frac_vegetation": 0.10601381957530975,
+      "frac_water": 0.05201166868209839
+    },
+    "direction": {
+      "ndvi_mean": {
+        "positive": 0.44965777672881757,
+        "negative": 0.5503422232711824
+      },
+      "ndbi_mean": {
+        "positive": 0.5172999763983951,
+        "negative": 0.4827000236016049
+      },
+      "ndwi_mean": {
+        "positive": 0.5493273542600897,
+        "negative": 0.45067264573991034
+      },
+      "estimated_albedo": {
+        "positive": 0.6817323578003304,
+        "negative": 0.3182676421996696
+      },
+      "frac_vegetation": {
+        "positive": 0.619400519235308,
+        "negative": 0.380599480764692
+      },
+      "frac_water": {
+        "positive": 0.9614585791833845,
+        "negative": 0.03854142081661553
+      }
+    },
+    "cities": {
+      "new_delhi": {
+        "ndvi_mean": 0.05733020603656769,
+        "ndbi_mean": 1.3780598640441895,
+        "ndwi_mean": 0.26685830950737,
+        "estimated_albedo": 0.7490488290786743,
+        "frac_vegetation": 0.113045334815979,
+        "frac_water": 0.04629338160157204
+      },
+      "pune": {
+        "ndvi_mean": 0.08173863589763641,
+        "ndbi_mean": 1.308693528175354,
+        "ndwi_mean": 0.2572820484638214,
+        "estimated_albedo": 1.2551929950714111,
+        "frac_vegetation": 0.0829227864742279,
+        "frac_water": 0.07079195976257324
+      }
+    }
+  },
+  "constrained": {
+    "global": {
+      "ndvi_mean": 0.20552940666675568,
+      "ndbi_mean": 1.3559106588363647,
+      "ndwi_mean": 0.30590885877609253,
+      "estimated_albedo": 0.0,
+      "frac_vegetation": 0.060627441853284836,
+      "frac_water": 0.1553819179534912
+    },
+    "direction": {
+      "ndvi_mean": {
+        "positive": 0.25012980882700026,
+        "negative": 0.7498701911729998
+      },
+      "ndbi_mean": {
+        "positive": 0.5280151050271419,
+        "negative": 0.47198489497285817
+      },
+      "ndwi_mean": {
+        "positive": 0.6853198017465187,
+        "negative": 0.31468019825348126
+      },
+      "estimated_albedo": {
+        "positive": 0.0,
+        "negative": 0.0
+      },
+      "frac_vegetation": {
+        "positive": 0.7948312485248997,
+        "negative": 0.2051687514751003
+      },
+      "frac_water": {
+        "positive": 0.9610809535048384,
+        "negative": 0.038919046495161674
+      }
+    },
+    "cities": {
+      "new_delhi": {
+        "ndvi_mean": 0.20627965033054352,
+        "ndbi_mean": 1.3794243335723877,
+        "ndwi_mean": 0.3127855956554413,
+        "estimated_albedo": 0.0,
+        "frac_vegetation": 0.063386470079422,
+        "frac_water": 0.1430850327014923
+      },
+      "pune": {
+        "ndvi_mean": 0.20306584239006042,
+        "ndbi_mean": 1.2787065505981445,
+        "ndwi_mean": 0.283321738243103,
+        "estimated_albedo": 0.0,
+        "frac_vegetation": 0.05156867206096649,
+        "frac_water": 0.19576172530651093
+      }
+    }
+  }
+}

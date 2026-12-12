@@ -1,0 +1,1479 @@
+{
+  "city": "new_delhi",
+  "city_name": "New Delhi",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "real_data_qa_verified",
+  "data_classification": "real_satellite_qa",
+  "pixel_qa_verified": true,
+  "sources": [
+    {
+      "id": "LC09_L2SP_147040_20260414_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-04-14T05:24:48.913414Z",
+      "platform": "landsat-9",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.0,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_QA_PIXEL.TIF",
+        "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_ST_QA.TIF"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-13T05:30:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 0.000494,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-13T05:30:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 7.400556,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-13T05:30:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 8.098898,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-13T05:30:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 15.674032,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "LC08_L2SP_146040_20260415_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-04-15T05:18:25.155105Z",
+      "platform": "landsat-8",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.0,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_QA_PIXEL.TIF",
+        "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_ST_QA.TIF"
+      }
+    },
+    {
+      "id": "LC08_L2SP_147040_20260422_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-04-22T05:24:33.622570Z",
+      "platform": "landsat-8",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.01,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_QA_PIXEL.TIF",
+        "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_ST_QA.TIF"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-23T05:30:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 0.000153,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910",
+      "collection": "sentinel-2-l2a",
+      "acquired_at": "2026-04-23T05:30:21.025000Z",
+      "platform": "Sentinel-2C",
+      "processing_level": null,
+      "published_pixel_spacing_m": null,
+      "scene_cloud_cover_pct": 0.000405,
+      "assets": {
+        "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B02_10m.tif",
+        "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B03_10m.tif",
+        "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B04_10m.tif",
+        "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B08_10m.tif",
+        "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_B11_20m.tif",
+        "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_B12_20m.tif",
+        "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_SCL_20m.tif",
+        "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/MTD_MSIL2A.xml"
+      }
+    },
+    {
+      "id": "LC09_L2SP_146040_20260423_02_T1",
+      "collection": "landsat-c2-l2",
+      "acquired_at": "2026-04-23T05:18:36.475446Z",
+      "platform": "landsat-9",
+      "processing_level": null,
+      "published_pixel_spacing_m": 30,
+      "scene_cloud_cover_pct": 0.0,
+      "assets": {
+        "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_ST_B10.TIF",
+        "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_QA_PIXEL.TIF",
+        "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_ST_QA.TIF"
+      }
+    }
+  ],
+  "study_bounds_wgs84": [
+    76.95,
+    28.4,
+    77.45,
+    28.85
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-23"
+  ],
+  "observation_coverage_pct": 78.99437002523781,
+  "total_grid_cells": 10302,
+  "observed_lst_celsius": {
+    "min": 29.91692513330585,
+    "max": 54.20157309139476,
+    "mean": 43.71572274918631
+  },
+  "valid_grid_cells": 10302,
+  "analysis_dates": [
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-23"
+  ],
+  "notice": null,
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-04-14",
+      "valid_cells": 6265,
+      "evaluated_cells": 6265,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 41.454533615453684,
+      "max_observed_lst_celsius": 50.89717920428741,
+      "nominal_hotspot_count": 1747,
+      "nominal_coldspot_count": 1776,
+      "nominal_class_counts": {
+        "not_significant": 2742,
+        "very_hot_hotspot": 1098,
+        "very_cold_coldspot": 952,
+        "cold_coldspot": 529,
+        "hot_hotspot": 430,
+        "moderate_coldspot": 295,
+        "moderate_hotspot": 219
+      },
+      "fdr_hotspot_count": 1259,
+      "fdr_coldspot_count": 1157,
+      "cluster_count": 19,
+      "observation_coverage_pct": 60.81343428460493
+    },
+    {
+      "observation_date": "2026-04-15",
+      "valid_cells": 10302,
+      "evaluated_cells": 10302,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 43.88062947626788,
+      "max_observed_lst_celsius": 54.20157309139476,
+      "nominal_hotspot_count": 2605,
+      "nominal_coldspot_count": 2490,
+      "nominal_class_counts": {
+        "not_significant": 5207,
+        "very_hot_hotspot": 1539,
+        "very_cold_coldspot": 1480,
+        "hot_hotspot": 679,
+        "cold_coldspot": 614,
+        "moderate_coldspot": 396,
+        "moderate_hotspot": 387
+      },
+      "fdr_hotspot_count": 1711,
+      "fdr_coldspot_count": 1649,
+      "cluster_count": 40,
+      "observation_coverage_pct": 100.0
+    },
+    {
+      "observation_date": "2026-04-22",
+      "valid_cells": 5683,
+      "evaluated_cells": 5683,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 44.39735291995201,
+      "max_observed_lst_celsius": 53.996843806600076,
+      "nominal_hotspot_count": 1560,
+      "nominal_coldspot_count": 1488,
+      "nominal_class_counts": {
+        "not_significant": 2635,
+        "very_hot_hotspot": 972,
+        "very_cold_coldspot": 884,
+        "hot_hotspot": 378,
+        "cold_coldspot": 368,
+        "moderate_coldspot": 236,
+        "moderate_hotspot": 210
+      },
+      "fdr_hotspot_count": 1112,
+      "fdr_coldspot_count": 999,
+      "cluster_count": 23,
+      "observation_coverage_pct": 55.16404581634634
+    },
+    {
+      "observation_date": "2026-04-23",
+      "valid_cells": 10302,
+      "evaluated_cells": 10302,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 44.54990801029861,
+      "max_observed_lst_celsius": 52.67804007876703,
+      "nominal_hotspot_count": 2683,
+      "nominal_coldspot_count": 2463,
+      "nominal_class_counts": {
+        "not_significant": 5156,
+        "very_hot_hotspot": 1580,
+        "very_cold_coldspot": 1432,
+        "hot_hotspot": 680,
+        "cold_coldspot": 633,
+        "moderate_hotspot": 423,
+        "moderate_coldspot": 398
+      },
+      "fdr_hotspot_count": 1752,
+      "fdr_coldspot_count": 1616,
+      "cluster_count": 35,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "new_delhi-2026-04-14-H001",
+      "observation_date": "2026-04-14",
+      "cell_count": 180,
+      "area_km2": 45.0,
+      "mean_observed_lst_celsius": 44.92438400301829,
+      "max_observed_lst_celsius": 50.250105808350455,
+      "mean_gi_z_score": 3.8477081851415442,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H002",
+      "observation_date": "2026-04-14",
+      "cell_count": 210,
+      "area_km2": 52.5,
+      "mean_observed_lst_celsius": 45.672973426573336,
+      "max_observed_lst_celsius": 50.89717920428741,
+      "mean_gi_z_score": 4.678687463699131,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H003",
+      "observation_date": "2026-04-14",
+      "cell_count": 497,
+      "area_km2": 124.25,
+      "mean_observed_lst_celsius": 44.681204847776144,
+      "max_observed_lst_celsius": 50.64175224964181,
+      "mean_gi_z_score": 3.5608522540685597,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H004",
+      "observation_date": "2026-04-14",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 43.205222606658936,
+      "max_observed_lst_celsius": 43.205222606658936,
+      "mean_gi_z_score": 2.383239020995117,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H005",
+      "observation_date": "2026-04-14",
+      "cell_count": 12,
+      "area_km2": 3.0,
+      "mean_observed_lst_celsius": 44.1788253242788,
+      "max_observed_lst_celsius": 45.535347658045154,
+      "mean_gi_z_score": 2.72729876265614,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H006",
+      "observation_date": "2026-04-14",
+      "cell_count": 17,
+      "area_km2": 4.25,
+      "mean_observed_lst_celsius": 44.304648425509676,
+      "max_observed_lst_celsius": 45.68106370813706,
+      "mean_gi_z_score": 3.0237604942744873,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H007",
+      "observation_date": "2026-04-14",
+      "cell_count": 33,
+      "area_km2": 8.25,
+      "mean_observed_lst_celsius": 44.25798582438217,
+      "max_observed_lst_celsius": 46.58679246902466,
+      "mean_gi_z_score": 3.061996274338997,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H008",
+      "observation_date": "2026-04-14",
+      "cell_count": 8,
+      "area_km2": 2.0,
+      "mean_observed_lst_celsius": 44.773018097434075,
+      "max_observed_lst_celsius": 46.28712283863741,
+      "mean_gi_z_score": 2.7293638622612377,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H009",
+      "observation_date": "2026-04-14",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 44.02721429118648,
+      "max_observed_lst_celsius": 45.163479187909296,
+      "mean_gi_z_score": 2.7795838029782622,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H010",
+      "observation_date": "2026-04-14",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 46.89094725251198,
+      "max_observed_lst_celsius": 50.52373571956859,
+      "mean_gi_z_score": 3.417700089558273,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H011",
+      "observation_date": "2026-04-14",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 43.991432414335364,
+      "max_observed_lst_celsius": 43.991432414335364,
+      "mean_gi_z_score": 2.4134052497469343,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H012",
+      "observation_date": "2026-04-14",
+      "cell_count": 80,
+      "area_km2": 20.0,
+      "mean_observed_lst_celsius": 45.989477375685965,
+      "max_observed_lst_celsius": 48.72881963921253,
+      "mean_gi_z_score": 4.715694797779823,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H013",
+      "observation_date": "2026-04-14",
+      "cell_count": 54,
+      "area_km2": 13.5,
+      "mean_observed_lst_celsius": 44.05728367501521,
+      "max_observed_lst_celsius": 46.501333164096295,
+      "mean_gi_z_score": 2.945445882026715,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H014",
+      "observation_date": "2026-04-14",
+      "cell_count": 32,
+      "area_km2": 8.0,
+      "mean_observed_lst_celsius": 44.199718314832054,
+      "max_observed_lst_celsius": 46.370421624101155,
+      "mean_gi_z_score": 2.838309131638511,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H015",
+      "observation_date": "2026-04-14",
+      "cell_count": 17,
+      "area_km2": 4.25,
+      "mean_observed_lst_celsius": 44.28323041220777,
+      "max_observed_lst_celsius": 47.256718916051526,
+      "mean_gi_z_score": 2.9145633136072764,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H016",
+      "observation_date": "2026-04-14",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 43.215264937456915,
+      "max_observed_lst_celsius": 43.215264937456915,
+      "mean_gi_z_score": 2.714243364350604,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H017",
+      "observation_date": "2026-04-14",
+      "cell_count": 10,
+      "area_km2": 2.5,
+      "mean_observed_lst_celsius": 44.958512072125934,
+      "max_observed_lst_celsius": 46.7182463015652,
+      "mean_gi_z_score": 3.3863524333862762,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H018",
+      "observation_date": "2026-04-14",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 44.16710908355185,
+      "max_observed_lst_celsius": 44.16710908355185,
+      "mean_gi_z_score": 2.751738538772371,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-14-H019",
+      "observation_date": "2026-04-14",
+      "cell_count": 99,
+      "area_km2": 24.75,
+      "mean_observed_lst_celsius": 44.28423041641582,
+      "max_observed_lst_celsius": 47.59584471758674,
+      "mean_gi_z_score": 3.1447348196142673,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H001",
+      "observation_date": "2026-04-15",
+      "cell_count": 144,
+      "area_km2": 36.0,
+      "mean_observed_lst_celsius": 47.31056549131401,
+      "max_observed_lst_celsius": 51.92348155513354,
+      "mean_gi_z_score": 4.154307160464023,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H002",
+      "observation_date": "2026-04-15",
+      "cell_count": 224,
+      "area_km2": 56.0,
+      "mean_observed_lst_celsius": 47.817971810510684,
+      "max_observed_lst_celsius": 52.75412589208477,
+      "mean_gi_z_score": 4.678577808342861,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H003",
+      "observation_date": "2026-04-15",
+      "cell_count": 482,
+      "area_km2": 120.5,
+      "mean_observed_lst_celsius": 46.9453992481194,
+      "max_observed_lst_celsius": 52.07176013141355,
+      "mean_gi_z_score": 3.61314386819294,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H004",
+      "observation_date": "2026-04-15",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 44.7698360506226,
+      "max_observed_lst_celsius": 45.72632277011871,
+      "mean_gi_z_score": 2.475669177426609,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H005",
+      "observation_date": "2026-04-15",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 45.804508255427265,
+      "max_observed_lst_celsius": 46.30131104413201,
+      "mean_gi_z_score": 2.652493446245139,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H006",
+      "observation_date": "2026-04-15",
+      "cell_count": 19,
+      "area_km2": 4.75,
+      "mean_observed_lst_celsius": 46.80339446714331,
+      "max_observed_lst_celsius": 49.707869473625635,
+      "mean_gi_z_score": 3.2206187139022195,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H007",
+      "observation_date": "2026-04-15",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.52117145762724,
+      "max_observed_lst_celsius": 46.52117145762724,
+      "mean_gi_z_score": 2.52579483751011,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H008",
+      "observation_date": "2026-04-15",
+      "cell_count": 32,
+      "area_km2": 8.0,
+      "mean_observed_lst_celsius": 46.861005808088194,
+      "max_observed_lst_celsius": 48.56059228177714,
+      "mean_gi_z_score": 3.3122026202469828,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H009",
+      "observation_date": "2026-04-15",
+      "cell_count": 33,
+      "area_km2": 8.25,
+      "mean_observed_lst_celsius": 46.61854016262117,
+      "max_observed_lst_celsius": 48.7525421591366,
+      "mean_gi_z_score": 3.2023868757055527,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H010",
+      "observation_date": "2026-04-15",
+      "cell_count": 9,
+      "area_km2": 2.25,
+      "mean_observed_lst_celsius": 47.200945353288006,
+      "max_observed_lst_celsius": 48.75818533055923,
+      "mean_gi_z_score": 3.0696339147919653,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H011",
+      "observation_date": "2026-04-15",
+      "cell_count": 10,
+      "area_km2": 2.5,
+      "mean_observed_lst_celsius": 48.19539813050763,
+      "max_observed_lst_celsius": 54.20157309139476,
+      "mean_gi_z_score": 3.810531364799229,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H012",
+      "observation_date": "2026-04-15",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.31357449994368,
+      "max_observed_lst_celsius": 46.36359941959381,
+      "mean_gi_z_score": 2.5015740032191576,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H013",
+      "observation_date": "2026-04-15",
+      "cell_count": 73,
+      "area_km2": 18.25,
+      "mean_observed_lst_celsius": 47.838500311562605,
+      "max_observed_lst_celsius": 50.101028217988855,
+      "mean_gi_z_score": 4.392927557976014,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H014",
+      "observation_date": "2026-04-15",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 44.88578504674575,
+      "max_observed_lst_celsius": 44.88578504674575,
+      "mean_gi_z_score": 2.4748517003372745,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H015",
+      "observation_date": "2026-04-15",
+      "cell_count": 5,
+      "area_km2": 1.25,
+      "mean_observed_lst_celsius": 46.08469151996824,
+      "max_observed_lst_celsius": 46.83199942111969,
+      "mean_gi_z_score": 2.563870700890127,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H016",
+      "observation_date": "2026-04-15",
+      "cell_count": 131,
+      "area_km2": 32.75,
+      "mean_observed_lst_celsius": 46.6387698049134,
+      "max_observed_lst_celsius": 50.33004682204302,
+      "mean_gi_z_score": 3.212253664218966,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H017",
+      "observation_date": "2026-04-15",
+      "cell_count": 12,
+      "area_km2": 3.0,
+      "mean_observed_lst_celsius": 46.7711222649583,
+      "max_observed_lst_celsius": 49.62562224444221,
+      "mean_gi_z_score": 3.083280160705186,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H018",
+      "observation_date": "2026-04-15",
+      "cell_count": 11,
+      "area_km2": 2.75,
+      "mean_observed_lst_celsius": 47.243475547223845,
+      "max_observed_lst_celsius": 49.21632749564095,
+      "mean_gi_z_score": 3.4998364410845895,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H019",
+      "observation_date": "2026-04-15",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 45.25856382376595,
+      "max_observed_lst_celsius": 45.25856382376595,
+      "mean_gi_z_score": 2.4119816284278226,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H020",
+      "observation_date": "2026-04-15",
+      "cell_count": 344,
+      "area_km2": 86.0,
+      "mean_observed_lst_celsius": 46.889523567741705,
+      "max_observed_lst_celsius": 51.27659511566162,
+      "mean_gi_z_score": 3.6226548727396937,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H021",
+      "observation_date": "2026-04-15",
+      "cell_count": 10,
+      "area_km2": 2.5,
+      "mean_observed_lst_celsius": 46.80845417650513,
+      "max_observed_lst_celsius": 49.09045051125919,
+      "mean_gi_z_score": 3.110288774205512,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H022",
+      "observation_date": "2026-04-15",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.47284339455997,
+      "max_observed_lst_celsius": 47.4953712014591,
+      "mean_gi_z_score": 2.473718221745937,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H023",
+      "observation_date": "2026-04-15",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.97955645326925,
+      "max_observed_lst_celsius": 48.89331088346594,
+      "mean_gi_z_score": 2.6255068821457694,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H024",
+      "observation_date": "2026-04-15",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.61390057732078,
+      "max_observed_lst_celsius": 47.49482435338638,
+      "mean_gi_z_score": 2.6030623129045396,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H025",
+      "observation_date": "2026-04-15",
+      "cell_count": 10,
+      "area_km2": 2.5,
+      "mean_observed_lst_celsius": 46.56352935439575,
+      "max_observed_lst_celsius": 48.04031405729406,
+      "mean_gi_z_score": 2.864336987069963,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H026",
+      "observation_date": "2026-04-15",
+      "cell_count": 9,
+      "area_km2": 2.25,
+      "mean_observed_lst_celsius": 46.692409814618635,
+      "max_observed_lst_celsius": 47.99005676718319,
+      "mean_gi_z_score": 2.8167599962387717,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H027",
+      "observation_date": "2026-04-15",
+      "cell_count": 5,
+      "area_km2": 1.25,
+      "mean_observed_lst_celsius": 46.62427794116591,
+      "max_observed_lst_celsius": 49.64831082961138,
+      "mean_gi_z_score": 2.644251852490746,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H028",
+      "observation_date": "2026-04-15",
+      "cell_count": 5,
+      "area_km2": 1.25,
+      "mean_observed_lst_celsius": 47.97147573187277,
+      "max_observed_lst_celsius": 51.33064831004423,
+      "mean_gi_z_score": 3.3630600391776837,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H029",
+      "observation_date": "2026-04-15",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.2259687535903,
+      "max_observed_lst_celsius": 46.2259687535903,
+      "mean_gi_z_score": 2.494712412643667,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H030",
+      "observation_date": "2026-04-15",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 47.08818051889281,
+      "max_observed_lst_celsius": 48.423492748432096,
+      "mean_gi_z_score": 2.7436285535616984,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H031",
+      "observation_date": "2026-04-15",
+      "cell_count": 18,
+      "area_km2": 4.5,
+      "mean_observed_lst_celsius": 46.74957084174524,
+      "max_observed_lst_celsius": 47.84448717374703,
+      "mean_gi_z_score": 2.870242752618517,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H032",
+      "observation_date": "2026-04-15",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.35539533687711,
+      "max_observed_lst_celsius": 46.52659438638126,
+      "mean_gi_z_score": 2.6766096506995307,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H033",
+      "observation_date": "2026-04-15",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 46.25332047287568,
+      "max_observed_lst_celsius": 46.70834305707146,
+      "mean_gi_z_score": 2.4742689611558646,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H034",
+      "observation_date": "2026-04-15",
+      "cell_count": 62,
+      "area_km2": 15.5,
+      "mean_observed_lst_celsius": 46.85966836824682,
+      "max_observed_lst_celsius": 49.174911723417395,
+      "mean_gi_z_score": 3.4220813359373055,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H035",
+      "observation_date": "2026-04-15",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.73454542721019,
+      "max_observed_lst_celsius": 46.73454542721019,
+      "mean_gi_z_score": 2.435029558312643,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H036",
+      "observation_date": "2026-04-15",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 46.664240139922185,
+      "max_observed_lst_celsius": 48.0711171503298,
+      "mean_gi_z_score": 2.8979956991524567,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H037",
+      "observation_date": "2026-04-15",
+      "cell_count": 3,
+      "area_km2": 0.75,
+      "mean_observed_lst_celsius": 47.15350408015092,
+      "max_observed_lst_celsius": 47.80498302684111,
+      "mean_gi_z_score": 2.9383956195512178,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H038",
+      "observation_date": "2026-04-15",
+      "cell_count": 22,
+      "area_km2": 5.5,
+      "mean_observed_lst_celsius": 46.750637418127305,
+      "max_observed_lst_celsius": 48.61738474228803,
+      "mean_gi_z_score": 3.2565465721383946,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H039",
+      "observation_date": "2026-04-15",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.779530244715076,
+      "max_observed_lst_celsius": 46.779530244715076,
+      "mean_gi_z_score": 2.584359399020438,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-15-H040",
+      "observation_date": "2026-04-15",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 47.02555160662707,
+      "max_observed_lst_celsius": 47.931570529937744,
+      "mean_gi_z_score": 2.6838580989762466,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H001",
+      "observation_date": "2026-04-22",
+      "cell_count": 243,
+      "area_km2": 60.75,
+      "mean_observed_lst_celsius": 48.35346365047628,
+      "max_observed_lst_celsius": 53.996843806600076,
+      "mean_gi_z_score": 4.1209136337659755,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H002",
+      "observation_date": "2026-04-22",
+      "cell_count": 178,
+      "area_km2": 44.5,
+      "mean_observed_lst_celsius": 48.1731056328797,
+      "max_observed_lst_celsius": 52.14712967922118,
+      "mean_gi_z_score": 3.917498651127724,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H003",
+      "observation_date": "2026-04-22",
+      "cell_count": 480,
+      "area_km2": 120.0,
+      "mean_observed_lst_celsius": 47.75186712937871,
+      "max_observed_lst_celsius": 51.821696898516485,
+      "mean_gi_z_score": 3.5130842391183195,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H004",
+      "observation_date": "2026-04-22",
+      "cell_count": 12,
+      "area_km2": 3.0,
+      "mean_observed_lst_celsius": 47.61198134367991,
+      "max_observed_lst_celsius": 49.29073019588695,
+      "mean_gi_z_score": 2.958069331889766,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H005",
+      "observation_date": "2026-04-22",
+      "cell_count": 36,
+      "area_km2": 9.0,
+      "mean_observed_lst_celsius": 47.490425625577515,
+      "max_observed_lst_celsius": 50.22856283187866,
+      "mean_gi_z_score": 2.9371493708204532,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H006",
+      "observation_date": "2026-04-22",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 45.5966091485997,
+      "max_observed_lst_celsius": 45.5966091485997,
+      "mean_gi_z_score": 2.541289532375223,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H007",
+      "observation_date": "2026-04-22",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 48.31701740540022,
+      "max_observed_lst_celsius": 49.09361451884867,
+      "mean_gi_z_score": 2.586123773301278,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H008",
+      "observation_date": "2026-04-22",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 49.19204235076904,
+      "max_observed_lst_celsius": 50.427473068237305,
+      "mean_gi_z_score": 2.7268324874839664,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H009",
+      "observation_date": "2026-04-22",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.11018931865692,
+      "max_observed_lst_celsius": 46.11018931865692,
+      "mean_gi_z_score": 2.5793784403647773,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H010",
+      "observation_date": "2026-04-22",
+      "cell_count": 22,
+      "area_km2": 5.5,
+      "mean_observed_lst_celsius": 47.355666362121816,
+      "max_observed_lst_celsius": 49.40778781138489,
+      "mean_gi_z_score": 2.902411593073509,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H011",
+      "observation_date": "2026-04-22",
+      "cell_count": 51,
+      "area_km2": 12.75,
+      "mean_observed_lst_celsius": 47.960121012476485,
+      "max_observed_lst_celsius": 49.426044186918794,
+      "mean_gi_z_score": 3.4243340886539646,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H012",
+      "observation_date": "2026-04-22",
+      "cell_count": 5,
+      "area_km2": 1.25,
+      "mean_observed_lst_celsius": 47.07227290988381,
+      "max_observed_lst_celsius": 48.084490396572235,
+      "mean_gi_z_score": 2.5400772385146606,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H013",
+      "observation_date": "2026-04-22",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 46.639261613667635,
+      "max_observed_lst_celsius": 47.24489548627068,
+      "mean_gi_z_score": 2.411680284052813,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H014",
+      "observation_date": "2026-04-22",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.31678042692297,
+      "max_observed_lst_celsius": 46.31678042692297,
+      "mean_gi_z_score": 2.3770917582300575,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H015",
+      "observation_date": "2026-04-22",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 44.53198907449584,
+      "max_observed_lst_celsius": 44.53198907449584,
+      "mean_gi_z_score": 2.3714084226031082,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H016",
+      "observation_date": "2026-04-22",
+      "cell_count": 8,
+      "area_km2": 2.0,
+      "mean_observed_lst_celsius": 47.022554736133266,
+      "max_observed_lst_celsius": 48.36320376396179,
+      "mean_gi_z_score": 2.639280267743895,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H017",
+      "observation_date": "2026-04-22",
+      "cell_count": 22,
+      "area_km2": 5.5,
+      "mean_observed_lst_celsius": 47.40979550315285,
+      "max_observed_lst_celsius": 50.950218088486615,
+      "mean_gi_z_score": 3.076381967515925,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H018",
+      "observation_date": "2026-04-22",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 47.348071454099305,
+      "max_observed_lst_celsius": 48.187010979569905,
+      "mean_gi_z_score": 2.6559850196013794,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H019",
+      "observation_date": "2026-04-22",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.126235365867615,
+      "max_observed_lst_celsius": 46.126235365867615,
+      "mean_gi_z_score": 2.357216814896546,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H020",
+      "observation_date": "2026-04-22",
+      "cell_count": 11,
+      "area_km2": 2.75,
+      "mean_observed_lst_celsius": 47.58163366358247,
+      "max_observed_lst_celsius": 49.15788381239947,
+      "mean_gi_z_score": 3.0024799138583345,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H021",
+      "observation_date": "2026-04-22",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 44.72593094320858,
+      "max_observed_lst_celsius": 44.72593094320858,
+      "mean_gi_z_score": 2.4635921752426273,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H022",
+      "observation_date": "2026-04-22",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 47.78689715478502,
+      "max_observed_lst_celsius": 48.56451336895978,
+      "mean_gi_z_score": 2.537412287833143,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-22-H023",
+      "observation_date": "2026-04-22",
+      "cell_count": 18,
+      "area_km2": 4.5,
+      "mean_observed_lst_celsius": 47.61576455907617,
+      "max_observed_lst_celsius": 50.20641871861049,
+      "mean_gi_z_score": 2.96523893519258,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H001",
+      "observation_date": "2026-04-23",
+      "cell_count": 225,
+      "area_km2": 56.25,
+      "mean_observed_lst_celsius": 48.24557243376868,
+      "max_observed_lst_celsius": 52.67804007876703,
+      "mean_gi_z_score": 4.370215597481885,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H002",
+      "observation_date": "2026-04-23",
+      "cell_count": 194,
+      "area_km2": 48.5,
+      "mean_observed_lst_celsius": 48.00053743441497,
+      "max_observed_lst_celsius": 51.54948380414177,
+      "mean_gi_z_score": 4.012393997531103,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H003",
+      "observation_date": "2026-04-23",
+      "cell_count": 515,
+      "area_km2": 128.75,
+      "mean_observed_lst_celsius": 47.731634831310785,
+      "max_observed_lst_celsius": 51.25779739960667,
+      "mean_gi_z_score": 3.7111088908778203,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H004",
+      "observation_date": "2026-04-23",
+      "cell_count": 17,
+      "area_km2": 4.25,
+      "mean_observed_lst_celsius": 47.34335153626493,
+      "max_observed_lst_celsius": 49.31003671533921,
+      "mean_gi_z_score": 3.053348712793385,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H005",
+      "observation_date": "2026-04-23",
+      "cell_count": 36,
+      "area_km2": 9.0,
+      "mean_observed_lst_celsius": 47.04844727312451,
+      "max_observed_lst_celsius": 49.17702529009651,
+      "mean_gi_z_score": 2.842246022239676,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H006",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.80310144391439,
+      "max_observed_lst_celsius": 47.459421045639935,
+      "mean_gi_z_score": 2.608443741550007,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H007",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 49.263668428449066,
+      "max_observed_lst_celsius": 50.1798392534256,
+      "mean_gi_z_score": 3.1607213464204573,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H008",
+      "observation_date": "2026-04-23",
+      "cell_count": 30,
+      "area_km2": 7.5,
+      "mean_observed_lst_celsius": 47.359923569292626,
+      "max_observed_lst_celsius": 49.481753656195934,
+      "mean_gi_z_score": 3.140914273726063,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H009",
+      "observation_date": "2026-04-23",
+      "cell_count": 53,
+      "area_km2": 13.25,
+      "mean_observed_lst_celsius": 47.644889964457796,
+      "max_observed_lst_celsius": 48.990055084228516,
+      "mean_gi_z_score": 3.444756380928919,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H010",
+      "observation_date": "2026-04-23",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 47.053267693437085,
+      "max_observed_lst_celsius": 47.59343827719507,
+      "mean_gi_z_score": 2.575014596748647,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H011",
+      "observation_date": "2026-04-23",
+      "cell_count": 98,
+      "area_km2": 24.5,
+      "mean_observed_lst_celsius": 47.02531759275587,
+      "max_observed_lst_celsius": 49.11411029327287,
+      "mean_gi_z_score": 2.873230701874862,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H012",
+      "observation_date": "2026-04-23",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 47.205426503905244,
+      "max_observed_lst_celsius": 48.199979066848755,
+      "mean_gi_z_score": 2.72554346643441,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H013",
+      "observation_date": "2026-04-23",
+      "cell_count": 18,
+      "area_km2": 4.5,
+      "mean_observed_lst_celsius": 47.841665202152356,
+      "max_observed_lst_celsius": 49.44180751919334,
+      "mean_gi_z_score": 3.451367258399744,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H014",
+      "observation_date": "2026-04-23",
+      "cell_count": 8,
+      "area_km2": 2.0,
+      "mean_observed_lst_celsius": 47.46709153303638,
+      "max_observed_lst_celsius": 49.336462133071,
+      "mean_gi_z_score": 2.917405010787618,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H015",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 47.279767260831946,
+      "max_observed_lst_celsius": 48.95037639842314,
+      "mean_gi_z_score": 2.629231026013941,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H016",
+      "observation_date": "2026-04-23",
+      "cell_count": 338,
+      "area_km2": 84.5,
+      "mean_observed_lst_celsius": 47.56837851366934,
+      "max_observed_lst_celsius": 51.1866295337677,
+      "mean_gi_z_score": 3.584629942762932,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H017",
+      "observation_date": "2026-04-23",
+      "cell_count": 24,
+      "area_km2": 6.0,
+      "mean_observed_lst_celsius": 47.23765264238384,
+      "max_observed_lst_celsius": 49.38231311124914,
+      "mean_gi_z_score": 2.951455996711612,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H018",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 47.52311187466948,
+      "max_observed_lst_celsius": 48.92877320682301,
+      "mean_gi_z_score": 2.751400655633522,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H019",
+      "observation_date": "2026-04-23",
+      "cell_count": 7,
+      "area_km2": 1.75,
+      "mean_observed_lst_celsius": 46.81033326527063,
+      "max_observed_lst_celsius": 47.90288431504194,
+      "mean_gi_z_score": 2.6610766160039203,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H020",
+      "observation_date": "2026-04-23",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 47.56540669481922,
+      "max_observed_lst_celsius": 50.11984724156997,
+      "mean_gi_z_score": 2.8004118785281107,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H021",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 47.5532032659722,
+      "max_observed_lst_celsius": 47.88549041748047,
+      "mean_gi_z_score": 2.7767461644856457,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H022",
+      "observation_date": "2026-04-23",
+      "cell_count": 5,
+      "area_km2": 1.25,
+      "mean_observed_lst_celsius": 48.51019266187939,
+      "max_observed_lst_celsius": 49.986662584192615,
+      "mean_gi_z_score": 3.328351136694694,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H023",
+      "observation_date": "2026-04-23",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.91735216820529,
+      "max_observed_lst_celsius": 46.91735216820529,
+      "mean_gi_z_score": 2.6049044557244714,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H024",
+      "observation_date": "2026-04-23",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 46.45481087179745,
+      "max_observed_lst_celsius": 46.45481087179745,
+      "mean_gi_z_score": 2.4204784488165707,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H025",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 47.189830423638895,
+      "max_observed_lst_celsius": 47.55641369671145,
+      "mean_gi_z_score": 2.507972159132571,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H026",
+      "observation_date": "2026-04-23",
+      "cell_count": 3,
+      "area_km2": 0.75,
+      "mean_observed_lst_celsius": 47.193915709217244,
+      "max_observed_lst_celsius": 47.36057393691119,
+      "mean_gi_z_score": 2.630368484439142,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H027",
+      "observation_date": "2026-04-23",
+      "cell_count": 1,
+      "area_km2": 0.25,
+      "mean_observed_lst_celsius": 47.336445450782776,
+      "max_observed_lst_celsius": 47.336445450782776,
+      "mean_gi_z_score": 2.5023997270931457,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H028",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.89763977288375,
+      "max_observed_lst_celsius": 46.92690523932962,
+      "mean_gi_z_score": 2.5802520920088288,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H029",
+      "observation_date": "2026-04-23",
+      "cell_count": 68,
+      "area_km2": 17.0,
+      "mean_observed_lst_celsius": 47.79649380464528,
+      "max_observed_lst_celsius": 49.87511545069077,
+      "mean_gi_z_score": 3.6813428993354584,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H030",
+      "observation_date": "2026-04-23",
+      "cell_count": 42,
+      "area_km2": 10.5,
+      "mean_observed_lst_celsius": 47.06108545580341,
+      "max_observed_lst_celsius": 49.77572093290441,
+      "mean_gi_z_score": 3.0585653725802096,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H031",
+      "observation_date": "2026-04-23",
+      "cell_count": 6,
+      "area_km2": 1.5,
+      "mean_observed_lst_celsius": 47.13244448538608,
+      "max_observed_lst_celsius": 47.90237870265868,
+      "mean_gi_z_score": 2.7591775836633907,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H032",
+      "observation_date": "2026-04-23",
+      "cell_count": 15,
+      "area_km2": 3.75,
+      "mean_observed_lst_celsius": 47.34832706132425,
+      "max_observed_lst_celsius": 48.78029352075913,
+      "mean_gi_z_score": 2.9604561499001414,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H033",
+      "observation_date": "2026-04-23",
+      "cell_count": 4,
+      "area_km2": 1.0,
+      "mean_observed_lst_celsius": 47.659979576058035,
+      "max_observed_lst_celsius": 48.39112652049345,
+      "mean_gi_z_score": 2.987881933217168,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H034",
+      "observation_date": "2026-04-23",
+      "cell_count": 9,
+      "area_km2": 2.25,
+      "mean_observed_lst_celsius": 47.255168139911625,
+      "max_observed_lst_celsius": 48.549294114112854,
+      "mean_gi_z_score": 2.780318318949594,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-04-23-H035",
+      "observation_date": "2026-04-23",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 47.66326798699719,
+      "max_observed_lst_celsius": 48.069588737091806,
+      "mean_gi_z_score": 2.4765881690546436,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

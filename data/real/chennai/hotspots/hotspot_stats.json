@@ -1,0 +1,139 @@
+{
+  "city": "chennai",
+  "city_name": "Chennai",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_142051_20260606_02_T1",
+      "acquired_at": "2026-06-06T04:57:36.151297Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 1.84,
+      "files": [
+        "data/processed/chennai/landsat_validation.geojson",
+        "data/processed/chennai/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-06-06"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 2774,
+  "observed_lst_celsius": {
+    "min": 28.005934771369486,
+    "max": 61.703010110294116,
+    "mean": 44.07900374294651
+  },
+  "valid_grid_cells": 2774,
+  "analysis_dates": [
+    "2026-06-06"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-06-06",
+      "valid_cells": 2774,
+      "evaluated_cells": 2774,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 44.07900374294651,
+      "max_observed_lst_celsius": 61.703010110294116,
+      "nominal_hotspot_count": 973,
+      "nominal_coldspot_count": 631,
+      "nominal_class_counts": {
+        "not_significant": 1170,
+        "very_cold_coldspot": 574,
+        "hot_hotspot": 425,
+        "moderate_hotspot": 367,
+        "very_hot_hotspot": 181,
+        "cold_coldspot": 30,
+        "moderate_coldspot": 27
+      },
+      "fdr_hotspot_count": 227,
+      "fdr_coldspot_count": 582,
+      "cluster_count": 7,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "chennai-2026-06-06-H001",
+      "observation_date": "2026-06-06",
+      "cell_count": 58,
+      "area_km2": 14.500000000000176,
+      "mean_observed_lst_celsius": 51.59087343219357,
+      "max_observed_lst_celsius": 53.812521541819855,
+      "mean_gi_z_score": 2.7591945583525086,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "chennai-2026-06-06-H002",
+      "observation_date": "2026-06-06",
+      "cell_count": 146,
+      "area_km2": 36.50000000000086,
+      "mean_observed_lst_celsius": 52.693723653907334,
+      "max_observed_lst_celsius": 61.703010110294116,
+      "mean_gi_z_score": 3.0870073059679117,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "chennai-2026-06-06-H003",
+      "observation_date": "2026-06-06",
+      "cell_count": 15,
+      "area_km2": 3.750000000000437,
+      "mean_observed_lst_celsius": 52.35596978298658,
+      "max_observed_lst_celsius": 53.441305721507355,
+      "mean_gi_z_score": 2.688509833114482,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "chennai-2026-06-06-H004",
+      "observation_date": "2026-06-06",
+      "cell_count": 1,
+      "area_km2": 0.24999999999998546,
+      "mean_observed_lst_celsius": 50.42773078469669,
+      "max_observed_lst_celsius": 50.42773078469669,
+      "mean_gi_z_score": 2.4886834777516307,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "chennai-2026-06-06-H005",
+      "observation_date": "2026-06-06",
+      "cell_count": 2,
+      "area_km2": 0.500000000000422,
+      "mean_observed_lst_celsius": 51.52884640413172,
+      "max_observed_lst_celsius": 52.011546415441174,
+      "mean_gi_z_score": 2.518067118909447,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "chennai-2026-06-06-H006",
+      "observation_date": "2026-06-06",
+      "cell_count": 1,
+      "area_km2": 0.2500000000006694,
+      "mean_observed_lst_celsius": 50.61085167063149,
+      "max_observed_lst_celsius": 50.61085167063149,
+      "mean_gi_z_score": 2.4436499000352865,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "chennai-2026-06-06-H007",
+      "observation_date": "2026-06-06",
+      "cell_count": 4,
+      "area_km2": 0.9999999999992433,
+      "mean_observed_lst_celsius": 52.552459865292874,
+      "max_observed_lst_celsius": 55.436882467830884,
+      "mean_gi_z_score": 2.6923666856419968,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

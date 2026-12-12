@@ -1,0 +1,94 @@
+{
+  "unconstrained": {
+    "global": {
+      "ndvi_mean": 0.08452599495649338,
+      "ndbi_mean": 1.4190690517425537,
+      "ndwi_mean": 0.260689914226532,
+      "estimated_albedo": 2.095945358276367,
+      "frac_vegetation": 0.44740480184555054,
+      "frac_water": 0.0029419520869851112
+    },
+    "direction": {
+      "ndvi_mean": {
+        "positive": 0.355005055611729,
+        "negative": 0.644994944388271
+      },
+      "ndbi_mean": {
+        "positive": 0.3974721941354904,
+        "negative": 0.6025278058645096
+      },
+      "ndwi_mean": {
+        "positive": 0.5458038422649141,
+        "negative": 0.4541961577350859
+      },
+      "estimated_albedo": {
+        "positive": 0.4858442871587462,
+        "negative": 0.5141557128412538
+      },
+      "frac_vegetation": {
+        "positive": 0.46370070778564204,
+        "negative": 0.5362992922143579
+      },
+      "frac_water": {
+        "positive": 0.8028311425682507,
+        "negative": 0.19716885743174925
+      }
+    },
+    "cities": {
+      "pune": {
+        "ndvi_mean": 0.08452599495649338,
+        "ndbi_mean": 1.4190690517425537,
+        "ndwi_mean": 0.260689914226532,
+        "estimated_albedo": 2.095945358276367,
+        "frac_vegetation": 0.44740480184555054,
+        "frac_water": 0.0029419520869851112
+      }
+    }
+  },
+  "constrained": {
+    "global": {
+      "ndvi_mean": 0.4987267553806305,
+      "ndbi_mean": 1.0051628351211548,
+      "ndwi_mean": 0.4736098051071167,
+      "estimated_albedo": 0.0,
+      "frac_vegetation": 0.001374335610307753,
+      "frac_water": 0.20670157670974731
+    },
+    "direction": {
+      "ndvi_mean": {
+        "positive": 0.32537917087967644,
+        "negative": 0.6746208291203235
+      },
+      "ndbi_mean": {
+        "positive": 0.32790697674418606,
+        "negative": 0.672093023255814
+      },
+      "ndwi_mean": {
+        "positive": 0.557633973710819,
+        "negative": 0.442366026289181
+      },
+      "estimated_albedo": {
+        "positive": 0.0,
+        "negative": 0.0
+      },
+      "frac_vegetation": {
+        "positive": 0.5925176946410515,
+        "negative": 0.4074823053589484
+      },
+      "frac_water": {
+        "positive": 0.9320525783619819,
+        "negative": 0.0679474216380182
+      }
+    },
+    "cities": {
+      "pune": {
+        "ndvi_mean": 0.4987267553806305,
+        "ndbi_mean": 1.0051628351211548,
+        "ndwi_mean": 0.4736098051071167,
+        "estimated_albedo": 0.0,
+        "frac_vegetation": 0.001374335610307753,
+        "frac_water": 0.20670157670974731
+      }
+    }
+  }
+}

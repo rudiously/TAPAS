@@ -1,0 +1,179 @@
+{
+  "city": "surat",
+  "city_name": "Surat",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_148045_20260413_02_T1",
+      "acquired_at": "2026-04-13T05:32:46.859481Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.0,
+      "files": [
+        "data/processed/surat/landsat_validation.geojson",
+        "data/processed/surat/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-13"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 1892,
+  "observed_lst_celsius": {
+    "min": 33.76028262867647,
+    "max": 52.44260787963867,
+    "mean": 45.18486107177182
+  },
+  "valid_grid_cells": 1892,
+  "analysis_dates": [
+    "2026-04-13"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-04-13",
+      "valid_cells": 1892,
+      "evaluated_cells": 1892,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 45.18486107177182,
+      "max_observed_lst_celsius": 52.44260787963867,
+      "nominal_hotspot_count": 442,
+      "nominal_coldspot_count": 347,
+      "nominal_class_counts": {
+        "not_significant": 1103,
+        "very_cold_coldspot": 223,
+        "hot_hotspot": 182,
+        "very_hot_hotspot": 157,
+        "moderate_hotspot": 103,
+        "cold_coldspot": 73,
+        "moderate_coldspot": 51
+      },
+      "fdr_hotspot_count": 158,
+      "fdr_coldspot_count": 223,
+      "cluster_count": 11,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "surat-2026-04-13-H001",
+      "observation_date": "2026-04-13",
+      "cell_count": 22,
+      "area_km2": 5.500000000000916,
+      "mean_observed_lst_celsius": 49.92731713243684,
+      "max_observed_lst_celsius": 52.44260787963867,
+      "mean_gi_z_score": 3.9452051397934214,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H002",
+      "observation_date": "2026-04-13",
+      "cell_count": 12,
+      "area_km2": 2.999999999998574,
+      "mean_observed_lst_celsius": 49.3383070154861,
+      "max_observed_lst_celsius": 51.937507180606616,
+      "mean_gi_z_score": 3.31132787626206,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H003",
+      "observation_date": "2026-04-13",
+      "cell_count": 3,
+      "area_km2": 0.7500000000004075,
+      "mean_observed_lst_celsius": 49.24966363785864,
+      "max_observed_lst_celsius": 50.9686520058391,
+      "mean_gi_z_score": 2.6872062158856935,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H004",
+      "observation_date": "2026-04-13",
+      "cell_count": 44,
+      "area_km2": 11.00000000000058,
+      "mean_observed_lst_celsius": 48.833989746955325,
+      "max_observed_lst_celsius": 51.72120666503906,
+      "mean_gi_z_score": 3.2341430859631917,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H005",
+      "observation_date": "2026-04-13",
+      "cell_count": 12,
+      "area_km2": 3.0000000000001603,
+      "mean_observed_lst_celsius": 48.58583654251891,
+      "max_observed_lst_celsius": 49.79476390165441,
+      "mean_gi_z_score": 2.8439109005340413,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H006",
+      "observation_date": "2026-04-13",
+      "cell_count": 14,
+      "area_km2": 3.499999999999782,
+      "mean_observed_lst_celsius": 48.60025849297562,
+      "max_observed_lst_celsius": 50.28575897216797,
+      "mean_gi_z_score": 2.949588791849529,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H007",
+      "observation_date": "2026-04-13",
+      "cell_count": 1,
+      "area_km2": 0.249999999999578,
+      "mean_observed_lst_celsius": 48.16664033777573,
+      "max_observed_lst_celsius": 48.16664033777573,
+      "mean_gi_z_score": 2.6096721119316073,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H008",
+      "observation_date": "2026-04-13",
+      "cell_count": 29,
+      "area_km2": 7.249999999999723,
+      "mean_observed_lst_celsius": 48.959470907524675,
+      "max_observed_lst_celsius": 51.39353942871094,
+      "mean_gi_z_score": 3.1555737676464,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H009",
+      "observation_date": "2026-04-13",
+      "cell_count": 1,
+      "area_km2": 0.2499999999999418,
+      "mean_observed_lst_celsius": 47.55849838256836,
+      "max_observed_lst_celsius": 47.55849838256836,
+      "mean_gi_z_score": 2.6295400831514497,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H010",
+      "observation_date": "2026-04-13",
+      "cell_count": 17,
+      "area_km2": 4.250000000000175,
+      "mean_observed_lst_celsius": 48.61681945586481,
+      "max_observed_lst_celsius": 50.32421875,
+      "mean_gi_z_score": 2.881046519888904,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "surat-2026-04-13-H011",
+      "observation_date": "2026-04-13",
+      "cell_count": 3,
+      "area_km2": 0.7499999999999127,
+      "mean_observed_lst_celsius": 47.85601731842639,
+      "max_observed_lst_celsius": 48.823432473575366,
+      "mean_gi_z_score": 2.6896761933501927,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

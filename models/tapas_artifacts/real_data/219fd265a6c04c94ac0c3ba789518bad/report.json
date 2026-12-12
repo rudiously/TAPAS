@@ -1,0 +1,947 @@
+{
+  "available": true,
+  "mode": "real_data",
+  "run_id": "219fd265a6c04c94ac0c3ba789518bad",
+  "notice": null,
+  "training_sample_count": 9890,
+  "training_grid_count": 1978,
+  "training_cities": [
+    "pune"
+  ],
+  "observation_dates": [
+    "2026-03-05",
+    "2026-03-13",
+    "2026-03-21",
+    "2026-04-14",
+    "2026-04-30"
+  ],
+  "features": [
+    "ndvi_mean",
+    "ndbi_mean",
+    "ndwi_mean",
+    "estimated_albedo",
+    "frac_vegetation",
+    "frac_water"
+  ],
+  "feature_definitions": {
+    "ndvi_mean": "Mean normalised difference vegetation index",
+    "ndbi_mean": "Mean normalised difference built-up index",
+    "ndwi_mean": "Mean normalised difference water index",
+    "estimated_albedo": "Estimated broadband surface reflectance fraction",
+    "frac_vegetation": "Vegetated surface fraction",
+    "frac_water": "Water surface fraction"
+  },
+  "constraint_vector": [
+    -1,
+    0,
+    0,
+    -1,
+    -1,
+    0
+  ],
+  "validation": {
+    "spatial_block": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 2.711205402580236,
+          "mae": 2.115008590871859,
+          "r2": 0.527010908224264,
+          "testing_sample_count": 9890,
+          "per_fold": {
+            "0": {
+              "rmse": 2.8190166099247036,
+              "mae": 2.1589021109475794,
+              "r2": 0.5140072664434521
+            },
+            "1": {
+              "rmse": 2.697503195369587,
+              "mae": 2.0581849382946715,
+              "r2": 0.5155931477077083
+            },
+            "2": {
+              "rmse": 2.647056974181606,
+              "mae": 2.093743275389056,
+              "r2": 0.5715347957356676
+            },
+            "3": {
+              "rmse": 2.6779481076873037,
+              "mae": 2.149046283365099,
+              "r2": 0.5009451296050103
+            }
+          },
+          "per_date": {
+            "2026-03-05": {
+              "rmse": 2.328436532402608,
+              "mae": 1.98325933475868,
+              "r2": 0.21911416954331675,
+              "count": 1978
+            },
+            "2026-03-13": {
+              "rmse": 1.55993039067195,
+              "mae": 1.1914656870259868,
+              "r2": 0.6415210540797704,
+              "count": 1978
+            },
+            "2026-03-21": {
+              "rmse": 2.7458941545916793,
+              "mae": 2.317612290385149,
+              "r2": 0.10242401274137436,
+              "count": 1978
+            },
+            "2026-04-14": {
+              "rmse": 3.949146648474262,
+              "mae": 3.222080739828096,
+              "r2": -0.3169612894215308,
+              "count": 1978
+            },
+            "2026-04-30": {
+              "rmse": 2.4005166540467964,
+              "mae": 1.8606249023613834,
+              "r2": 0.3054667519200649,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 2.711205402580236,
+              "mae": 2.115008590871859,
+              "r2": 0.527010908224264,
+              "testing_sample_count": 9890
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 2.3730735389319704,
+          "mae": 1.723690245542736,
+          "r2": 0.6376329703995722,
+          "testing_sample_count": 9890,
+          "per_fold": {
+            "0": {
+              "rmse": 2.5334165669825803,
+              "mae": 1.8229655582252522,
+              "r2": 0.6074927176897214
+            },
+            "1": {
+              "rmse": 2.3766050413505955,
+              "mae": 1.6785765339012493,
+              "r2": 0.6239891556551795
+            },
+            "2": {
+              "rmse": 2.346851679192779,
+              "mae": 1.7278891103124685,
+              "r2": 0.6632091633396793
+            },
+            "3": {
+              "rmse": 2.225203835892676,
+              "mae": 1.665247123475668,
+              "r2": 0.6554251435771274
+            }
+          },
+          "per_date": {
+            "2026-03-05": {
+              "rmse": 1.8999859426869037,
+              "mae": 1.488368175984535,
+              "r2": 0.4800524827797277,
+              "count": 1978
+            },
+            "2026-03-13": {
+              "rmse": 1.6673596763661032,
+              "mae": 1.258296422905722,
+              "r2": 0.5904454037507004,
+              "count": 1978
+            },
+            "2026-03-21": {
+              "rmse": 2.493531380230857,
+              "mae": 1.976533620193119,
+              "r2": 0.2598268679019642,
+              "count": 1978
+            },
+            "2026-04-14": {
+              "rmse": 3.3702197863265697,
+              "mae": 2.4053479233511412,
+              "r2": 0.04085794194940051,
+              "count": 1978
+            },
+            "2026-04-30": {
+              "rmse": 2.0472603842142063,
+              "mae": 1.4899050852791633,
+              "r2": 0.4948390638748088,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 2.3730735389319704,
+              "mae": 1.723690245542736,
+              "r2": 0.6376329703995722,
+              "testing_sample_count": 9890
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 3.565876577032658,
+          "mae": 2.9821367852325826,
+          "r2": 0.18180108938864747,
+          "testing_sample_count": 9890,
+          "per_fold": {
+            "0": {
+              "rmse": 3.5714384327821924,
+              "mae": 2.9594773997982116,
+              "r2": 0.219952872493416
+            },
+            "1": {
+              "rmse": 3.543291743789198,
+              "mae": 2.952702095658775,
+              "r2": 0.1642042337421894
+            },
+            "2": {
+              "rmse": 3.607660300534868,
+              "mae": 3.0197060395283764,
+              "r2": 0.2041334436002824
+            },
+            "3": {
+              "rmse": 3.5407460390118835,
+              "mae": 2.9966780394090518,
+              "r2": 0.12756407617808319
+            }
+          },
+          "per_date": {
+            "2026-03-05": {
+              "rmse": 3.568794274228909,
+              "mae": 3.1601458183177678,
+              "r2": -0.834432601732652,
+              "count": 1978
+            },
+            "2026-03-13": {
+              "rmse": 2.0231573044817184,
+              "mae": 1.632516035952851,
+              "r2": 0.3970066559370633,
+              "count": 1978
+            },
+            "2026-03-21": {
+              "rmse": 3.4052557378690755,
+              "mae": 2.9313710076023054,
+              "r2": -0.38039414039372166,
+              "count": 1978
+            },
+            "2026-04-14": {
+              "rmse": 4.882327778790466,
+              "mae": 4.275596601601621,
+              "r2": -1.0128914382530132,
+              "count": 1978
+            },
+            "2026-04-30": {
+              "rmse": 3.363782035576123,
+              "mae": 2.9110544626883654,
+              "r2": -0.36376420688428834,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 3.565876577032658,
+              "mae": 2.9821367852325826,
+              "r2": 0.18180108938864747,
+              "testing_sample_count": 9890
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 7415,
+          "testing_sample_count": 2475,
+          "training_grid_count": 1483,
+          "testing_grid_count": 495,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        },
+        {
+          "training_sample_count": 7420,
+          "testing_sample_count": 2470,
+          "training_grid_count": 1484,
+          "testing_grid_count": 494,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        },
+        {
+          "training_sample_count": 7420,
+          "testing_sample_count": 2470,
+          "training_grid_count": 1484,
+          "testing_grid_count": 494,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        },
+        {
+          "training_sample_count": 7415,
+          "testing_sample_count": 2475,
+          "training_grid_count": 1483,
+          "testing_grid_count": 495,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14",
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        }
+      ]
+    },
+    "temporal_holdout": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 2.7883211598157938,
+          "mae": 2.192997980628346,
+          "r2": 0.06293615198050861,
+          "testing_sample_count": 1978,
+          "per_fold": {
+            "0": {
+              "rmse": 2.7883211598157938,
+              "mae": 2.192997980628346,
+              "r2": 0.06293615198050861
+            }
+          },
+          "per_date": {
+            "2026-04-30": {
+              "rmse": 2.7883211598157938,
+              "mae": 2.192997980628346,
+              "r2": 0.06293615198050861,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 2.7883211598157938,
+              "mae": 2.192997980628346,
+              "r2": 0.06293615198050861,
+              "testing_sample_count": 1978
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 2.439334622170607,
+          "mae": 1.9187976548455183,
+          "r2": 0.2828229988855935,
+          "testing_sample_count": 1978,
+          "per_fold": {
+            "0": {
+              "rmse": 2.439334622170607,
+              "mae": 1.9187976548455183,
+              "r2": 0.2828229988855935
+            }
+          },
+          "per_date": {
+            "2026-04-30": {
+              "rmse": 2.439334622170607,
+              "mae": 1.9187976548455183,
+              "r2": 0.2828229988855935,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 2.439334622170607,
+              "mae": 1.9187976548455183,
+              "r2": 0.2828229988855935,
+              "testing_sample_count": 1978
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 4.0180006315080865,
+          "mae": 3.5957071888643295,
+          "r2": -0.9458241779336682,
+          "testing_sample_count": 1978,
+          "per_fold": {
+            "0": {
+              "rmse": 4.0180006315080865,
+              "mae": 3.5957071888643295,
+              "r2": -0.9458241779336682
+            }
+          },
+          "per_date": {
+            "2026-04-30": {
+              "rmse": 4.0180006315080865,
+              "mae": 3.5957071888643295,
+              "r2": -0.9458241779336682,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 4.0180006315080865,
+              "mae": 3.5957071888643295,
+              "r2": -0.9458241779336682,
+              "testing_sample_count": 1978
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 7912,
+          "testing_sample_count": 1978,
+          "training_grid_count": 1978,
+          "testing_grid_count": 1978,
+          "shared_grid_count": 1978,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14"
+          ],
+          "testing_dates": [
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        }
+      ]
+    },
+    "joint_holdout": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 2.912285052128751,
+          "mae": 2.3140428251320393,
+          "r2": -0.02223643528846697,
+          "testing_sample_count": 1978,
+          "per_fold": {
+            "0": {
+              "rmse": 3.091462061034618,
+              "mae": 2.471466185170543,
+              "r2": -0.10464997067630466
+            },
+            "1": {
+              "rmse": 3.0371511621506326,
+              "mae": 2.4113213844016,
+              "r2": -0.10524466150801381
+            },
+            "2": {
+              "rmse": 2.6326515725750514,
+              "mae": 2.0549675837547077,
+              "r2": 0.201357374098468
+            },
+            "3": {
+              "rmse": 2.865607455640761,
+              "mae": 2.3180892852172503,
+              "r2": -0.09894730455212075
+            }
+          },
+          "per_date": {
+            "2026-04-30": {
+              "rmse": 2.912285052128751,
+              "mae": 2.3140428251320393,
+              "r2": -0.02223643528846697,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 2.912285052128751,
+              "mae": 2.3140428251320393,
+              "r2": -0.02223643528846697,
+              "testing_sample_count": 1978
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 2.511410564264824,
+          "mae": 1.9638572923744757,
+          "r2": 0.23981546940819765,
+          "testing_sample_count": 1978,
+          "per_fold": {
+            "0": {
+              "rmse": 2.6975855930164405,
+              "mae": 2.053321821456862,
+              "r2": 0.15890062524093085
+            },
+            "1": {
+              "rmse": 2.6040907577477137,
+              "mae": 2.049753783335612,
+              "r2": 0.1874729225084909
+            },
+            "2": {
+              "rmse": 2.3907150486560607,
+              "mae": 1.8658598536866116,
+              "r2": 0.34140057500545307
+            },
+            "3": {
+              "rmse": 2.335534081600241,
+              "mae": 1.886469264659773,
+              "r2": 0.27001171656085765
+            }
+          },
+          "per_date": {
+            "2026-04-30": {
+              "rmse": 2.511410564264824,
+              "mae": 1.9638572923744757,
+              "r2": 0.23981546940819765,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 2.511410564264824,
+              "mae": 1.9638572923744757,
+              "r2": 0.23981546940819765,
+              "testing_sample_count": 1978
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 4.111494746003616,
+          "mae": 3.682747402169591,
+          "r2": -1.0374317673601294,
+          "testing_sample_count": 1978,
+          "per_fold": {
+            "0": {
+              "rmse": 4.160194664641476,
+              "mae": 3.699772812855922,
+              "r2": -1.0004336368106186
+            },
+            "1": {
+              "rmse": 4.242794208073908,
+              "mae": 3.8860230875309516,
+              "r2": -1.1568976885229985
+            },
+            "2": {
+              "rmse": 3.8791037651291917,
+              "mae": 3.413178665003572,
+              "r2": -0.7339178228805474
+            },
+            "3": {
+              "rmse": 4.1545219234414725,
+              "mae": 3.7318811179307363,
+              "r2": -1.3098595916008362
+            }
+          },
+          "per_date": {
+            "2026-04-30": {
+              "rmse": 4.111494746003616,
+              "mae": 3.682747402169591,
+              "r2": -1.0374317673601294,
+              "count": 1978
+            }
+          },
+          "cities": {
+            "pune": {
+              "rmse": 4.111494746003616,
+              "mae": 3.682747402169591,
+              "r2": -1.0374317673601294,
+              "testing_sample_count": 1978
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 5932,
+          "testing_sample_count": 495,
+          "training_grid_count": 1483,
+          "testing_grid_count": 495,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14"
+          ],
+          "testing_dates": [
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        },
+        {
+          "training_sample_count": 5936,
+          "testing_sample_count": 494,
+          "training_grid_count": 1484,
+          "testing_grid_count": 494,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14"
+          ],
+          "testing_dates": [
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        },
+        {
+          "training_sample_count": 5936,
+          "testing_sample_count": 494,
+          "training_grid_count": 1484,
+          "testing_grid_count": 494,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14"
+          ],
+          "testing_dates": [
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        },
+        {
+          "training_sample_count": 5932,
+          "testing_sample_count": 495,
+          "training_grid_count": 1483,
+          "testing_grid_count": 495,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-03-05",
+            "2026-03-13",
+            "2026-03-21",
+            "2026-04-14"
+          ],
+          "testing_dates": [
+            "2026-04-30"
+          ],
+          "testing_cities": [
+            "pune"
+          ]
+        }
+      ]
+    },
+    "leave_one_city_out": {
+      "status": "not_requested",
+      "reason": "Method not requested."
+    }
+  },
+  "provenance": {
+    "pune": {
+      "path": "data/real/pune/pune_500m/observations.parquet",
+      "sha256": "00c1356e8b313dd62e9f31ac6702570387b756ff32a008391173011cf0ce916e",
+      "satellite_sources": [
+        {
+          "id": "LC08_L2SP_147047_20260305_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-03-05T05:27:44.924807Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260305_20260313_02_T1/LC08_L2SP_147047_20260305_20260313_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260305_20260313_02_T1/LC08_L2SP_147047_20260305_20260313_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-03-04T05:27:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000534,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R10m/T43QCA_20260304T052721_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/GRANULE/L2A_T43QCA_A007797_20260304T053709/IMG_DATA/R20m/T43QCA_20260304T052721_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/04/S2C_MSIL2A_20260304T052721_N0512_R105_T43QCA_20260304T102911.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_147047_20260313_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-03-13T05:27:50.198699Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260313_20260314_02_T1/LC09_L2SP_147047_20260313_20260314_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260313_20260314_02_T1/LC09_L2SP_147047_20260313_20260314_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-03-14T05:26:51.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 7.434735,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R10m/T43QCA_20260314T052651_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/GRANULE/L2A_T43QCA_A007940_20260314T053526/IMG_DATA/R20m/T43QCA_20260314T052651_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/14/S2C_MSIL2A_20260314T052651_N0512_R105_T43QCA_20260314T105213.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_147047_20260414_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-14T05:27:36.180174Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260414_20260415_02_T1/LC09_L2SP_147047_20260414_20260415_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260414_20260415_02_T1/LC09_L2SP_147047_20260414_20260415_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000169,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R10m/T43QCA_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/GRANULE/L2A_T43QCA_A008369_20260413T053935/IMG_DATA/R20m/T43QCA_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43QCA_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC08_L2SP_147047_20260321_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-03-21T05:27:35.521111Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.07,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260321_20260329_02_T1/LC08_L2SP_147047_20260321_20260329_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC08_L2SP_147047_20260321_20260329_02_T1/LC08_L2SP_147047_20260321_20260329_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-03-19T05:26:39.024000Z",
+          "platform": "Sentinel-2B",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.747401,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R10m/T43QCA_20260319T052639_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/GRANULE/L2A_T43QCA_A047178_20260319T053946/IMG_DATA/R20m/T43QCA_20260319T052639_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/03/19/S2B_MSIL2A_20260319T052639_N0512_R105_T43QCA_20260319T091942.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_147047_20260430_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-30T05:27:31.081334Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.07,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260430_20260501_02_T1/LC09_L2SP_147047_20260430_20260501_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/047/LC09_L2SP_147047_20260430_20260501_02_T1/LC09_L2SP_147047_20260430_20260501_02_T1_QA_PIXEL.TIF"
+          }
+        },
+        {
+          "id": "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-28T05:26:39.024000Z",
+          "platform": "Sentinel-2B",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.024683,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R10m/T43QCA_20260428T052639_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/GRANULE/L2A_T43QCA_A047750_20260428T053633/IMG_DATA/R20m/T43QCA_20260428T052639_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/Q/CA/2026/04/28/S2B_MSIL2A_20260428T052639_N0512_R105_T43QCA_20260428T091040.SAFE/MTD_MSIL2A.xml"
+          }
+        }
+      ],
+      "verified_predictor_sources": {
+        "ndvi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "ndbi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "ndwi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "estimated_albedo": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "frac_vegetation": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        },
+        "frac_water": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2B_MSIL2A_20260319T052639_R105_T43QCA_20260319T091942",
+            "S2B_MSIL2A_20260428T052639_R105_T43QCA_20260428T091040",
+            "S2C_MSIL2A_20260304T052721_R105_T43QCA_20260304T102911",
+            "S2C_MSIL2A_20260314T052651_R105_T43QCA_20260314T105213",
+            "S2C_MSIL2A_20260413T053021_R105_T43QCA_20260413T084816"
+          ]
+        }
+      }
+    }
+  },
+  "settings": {
+    "trees": 40,
+    "rows_per_city_location_limit": 0,
+    "seed": 42,
+    "block_m": 2500
+  },
+  "explanation": "Exact TreeSHAP on fitted model reference rows. Contributions describe the model.",
+  "rejected_cities": {
+    "new_delhi": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "mumbai": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "bengaluru": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "chennai": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "kolkata": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "hyderabad": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "ahmedabad": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "jaipur": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "lucknow": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "surat": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "kochi": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "chandigarh": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "nagpur": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "patna": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "bhopal": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "visakhapatnam": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "guwahati": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "vijayawada": "QA-verified Landsat target accepted by the Phase 1 training loader",
+    "coimbatore": "QA-verified Landsat target accepted by the Phase 1 training loader"
+  }
+}

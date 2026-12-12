@@ -1,0 +1,229 @@
+{
+  "city": "coimbatore",
+  "city_name": "Coimbatore",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_144052_20260401_02_T1",
+      "acquired_at": "2026-04-01T05:10:53.569621Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 6.02,
+      "files": [
+        "data/processed/coimbatore/landsat_validation.geojson",
+        "data/processed/coimbatore/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-01"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 1938,
+  "observed_lst_celsius": {
+    "min": 21.63760627297794,
+    "max": 50.23262462153979,
+    "mean": 42.7307589092186
+  },
+  "valid_grid_cells": 1938,
+  "analysis_dates": [
+    "2026-04-01"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-04-01",
+      "valid_cells": 1938,
+      "evaluated_cells": 1938,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 42.7307589092186,
+      "max_observed_lst_celsius": 50.23262462153979,
+      "nominal_hotspot_count": 404,
+      "nominal_coldspot_count": 355,
+      "nominal_class_counts": {
+        "not_significant": 1179,
+        "very_cold_coldspot": 254,
+        "very_hot_hotspot": 178,
+        "hot_hotspot": 137,
+        "moderate_hotspot": 89,
+        "cold_coldspot": 69,
+        "moderate_coldspot": 32
+      },
+      "fdr_hotspot_count": 183,
+      "fdr_coldspot_count": 259,
+      "cluster_count": 16,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "coimbatore-2026-04-01-H001",
+      "observation_date": "2026-04-01",
+      "cell_count": 13,
+      "area_km2": 3.2500000000004077,
+      "mean_observed_lst_celsius": 46.89953306846425,
+      "max_observed_lst_celsius": 49.10271815527682,
+      "mean_gi_z_score": 2.9176286145185903,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H002",
+      "observation_date": "2026-04-01",
+      "cell_count": 9,
+      "area_km2": 2.2499999999993596,
+      "mean_observed_lst_celsius": 46.804413818570566,
+      "max_observed_lst_celsius": 48.383796243106616,
+      "mean_gi_z_score": 3.2167942402148477,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H003",
+      "observation_date": "2026-04-01",
+      "cell_count": 3,
+      "area_km2": 0.7499999999996798,
+      "mean_observed_lst_celsius": 46.26408243674308,
+      "max_observed_lst_celsius": 47.618415383731616,
+      "mean_gi_z_score": 2.8010240740142116,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H004",
+      "observation_date": "2026-04-01",
+      "cell_count": 1,
+      "area_km2": 0.24999999999973807,
+      "mean_observed_lst_celsius": 50.0731632008272,
+      "max_observed_lst_celsius": 50.0731632008272,
+      "mean_gi_z_score": 2.6886638004360024,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H005",
+      "observation_date": "2026-04-01",
+      "cell_count": 5,
+      "area_km2": 1.2499999999989813,
+      "mean_observed_lst_celsius": 47.00778970157399,
+      "max_observed_lst_celsius": 48.735340791590076,
+      "mean_gi_z_score": 2.7799293646842576,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H006",
+      "observation_date": "2026-04-01",
+      "cell_count": 10,
+      "area_km2": 2.499999999999826,
+      "mean_observed_lst_celsius": 47.22894536582656,
+      "max_observed_lst_celsius": 49.0589599609375,
+      "mean_gi_z_score": 2.9801996046812262,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H007",
+      "observation_date": "2026-04-01",
+      "cell_count": 31,
+      "area_km2": 7.749999999999564,
+      "mean_observed_lst_celsius": 47.58779161318909,
+      "max_observed_lst_celsius": 49.258393706747405,
+      "mean_gi_z_score": 3.5983212653997922,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H008",
+      "observation_date": "2026-04-01",
+      "cell_count": 15,
+      "area_km2": 3.7499999999984874,
+      "mean_observed_lst_celsius": 47.68657271793282,
+      "max_observed_lst_celsius": 49.41491340188419,
+      "mean_gi_z_score": 3.453556499639604,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H009",
+      "observation_date": "2026-04-01",
+      "cell_count": 2,
+      "area_km2": 0.5,
+      "mean_observed_lst_celsius": 46.64220304390139,
+      "max_observed_lst_celsius": 47.259606806877166,
+      "mean_gi_z_score": 2.60596603147208,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H010",
+      "observation_date": "2026-04-01",
+      "cell_count": 33,
+      "area_km2": 8.249999999999739,
+      "mean_observed_lst_celsius": 47.2560538001639,
+      "max_observed_lst_celsius": 50.23262462153979,
+      "mean_gi_z_score": 3.330005588566574,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H011",
+      "observation_date": "2026-04-01",
+      "cell_count": 22,
+      "area_km2": 5.500000000001134,
+      "mean_observed_lst_celsius": 47.8215578846603,
+      "max_observed_lst_celsius": 49.59161735983456,
+      "mean_gi_z_score": 3.326863204396096,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H012",
+      "observation_date": "2026-04-01",
+      "cell_count": 11,
+      "area_km2": 2.7500000000006986,
+      "mean_observed_lst_celsius": 47.39958087480754,
+      "max_observed_lst_celsius": 49.71906087802768,
+      "mean_gi_z_score": 3.1142402070017514,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H013",
+      "observation_date": "2026-04-01",
+      "cell_count": 12,
+      "area_km2": 3.000000000000466,
+      "mean_observed_lst_celsius": 47.68715335423559,
+      "max_observed_lst_celsius": 49.6582145690918,
+      "mean_gi_z_score": 3.1891352487735833,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H014",
+      "observation_date": "2026-04-01",
+      "cell_count": 2,
+      "area_km2": 0.5000000000002328,
+      "mean_observed_lst_celsius": 47.76815616383272,
+      "max_observed_lst_celsius": 49.132640165441174,
+      "mean_gi_z_score": 2.9272627422305297,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H015",
+      "observation_date": "2026-04-01",
+      "cell_count": 12,
+      "area_km2": 2.9999999999981664,
+      "mean_observed_lst_celsius": 47.274607056482445,
+      "max_observed_lst_celsius": 49.36549682617188,
+      "mean_gi_z_score": 3.184276016786463,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "coimbatore-2026-04-01-H016",
+      "observation_date": "2026-04-01",
+      "cell_count": 2,
+      "area_km2": 0.5000000000002037,
+      "mean_observed_lst_celsius": 48.34072157915901,
+      "max_observed_lst_celsius": 49.51650462431066,
+      "mean_gi_z_score": 2.7978175944390844,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

@@ -1,0 +1,94 @@
+{
+  "unconstrained": {
+    "global": {
+      "ndvi_mean": 0.04948544502258301,
+      "ndbi_mean": 1.3184611797332764,
+      "ndwi_mean": 0.24785685539245605,
+      "estimated_albedo": 0.382088840007782,
+      "frac_vegetation": 0.3384597897529602,
+      "frac_water": 0.07643293589353561
+    },
+    "direction": {
+      "ndvi_mean": {
+        "positive": 0.5241995073891625,
+        "negative": 0.47580049261083746
+      },
+      "ndbi_mean": {
+        "positive": 0.5545566502463054,
+        "negative": 0.4454433497536946
+      },
+      "ndwi_mean": {
+        "positive": 0.5832820197044335,
+        "negative": 0.4167179802955665
+      },
+      "estimated_albedo": {
+        "positive": 0.46019088669950736,
+        "negative": 0.5398091133004926
+      },
+      "frac_vegetation": {
+        "positive": 0.5214593596059113,
+        "negative": 0.47854064039408867
+      },
+      "frac_water": {
+        "positive": 0.9685344827586206,
+        "negative": 0.03146551724137931
+      }
+    },
+    "cities": {
+      "new_delhi": {
+        "ndvi_mean": 0.04948544502258301,
+        "ndbi_mean": 1.3184611797332764,
+        "ndwi_mean": 0.24785685539245605,
+        "estimated_albedo": 0.382088840007782,
+        "frac_vegetation": 0.3384597897529602,
+        "frac_water": 0.07643293589353561
+      }
+    }
+  },
+  "constrained": {
+    "global": {
+      "ndvi_mean": 0.14951281249523163,
+      "ndbi_mean": 1.2332040071487427,
+      "ndwi_mean": 0.3224436640739441,
+      "estimated_albedo": 0.0,
+      "frac_vegetation": 0.47927355766296387,
+      "frac_water": 0.12710973620414734
+    },
+    "direction": {
+      "ndvi_mean": {
+        "positive": 0.20720443349753695,
+        "negative": 0.7927955665024631
+      },
+      "ndbi_mean": {
+        "positive": 0.5470443349753694,
+        "negative": 0.4529556650246305
+      },
+      "ndwi_mean": {
+        "positive": 0.691902709359606,
+        "negative": 0.3080972906403941
+      },
+      "estimated_albedo": {
+        "positive": 0.0,
+        "negative": 0.0
+      },
+      "frac_vegetation": {
+        "positive": 0.5733990147783251,
+        "negative": 0.4266009852216749
+      },
+      "frac_water": {
+        "positive": 0.9693041871921182,
+        "negative": 0.030695812807881775
+      }
+    },
+    "cities": {
+      "new_delhi": {
+        "ndvi_mean": 0.14951281249523163,
+        "ndbi_mean": 1.2332040071487427,
+        "ndwi_mean": 0.3224436640739441,
+        "estimated_albedo": 0.0,
+        "frac_vegetation": 0.47927355766296387,
+        "frac_water": 0.12710973620414734
+      }
+    }
+  }
+}

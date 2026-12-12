@@ -1,0 +1,289 @@
+{
+  "city": "hyderabad",
+  "city_name": "Hyderabad",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_144048_20260401_02_T1",
+      "acquired_at": "2026-04-01T05:09:17.954627Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.07,
+      "files": [
+        "data/processed/hyderabad/landsat_validation.geojson",
+        "data/processed/hyderabad/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-04-01"
+  ],
+  "observation_coverage_pct": 100.0,
+  "total_grid_cells": 4290,
+  "observed_lst_celsius": {
+    "min": 28.63918887867647,
+    "max": 47.592152315027576,
+    "mean": 39.049968534052034
+  },
+  "valid_grid_cells": 4290,
+  "analysis_dates": [
+    "2026-04-01"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-04-01",
+      "valid_cells": 4290,
+      "evaluated_cells": 4290,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 39.049968534052034,
+      "max_observed_lst_celsius": 47.592152315027576,
+      "nominal_hotspot_count": 807,
+      "nominal_coldspot_count": 639,
+      "nominal_class_counts": {
+        "not_significant": 2844,
+        "very_cold_coldspot": 358,
+        "very_hot_hotspot": 304,
+        "hot_hotspot": 290,
+        "moderate_hotspot": 213,
+        "cold_coldspot": 177,
+        "moderate_coldspot": 104
+      },
+      "fdr_hotspot_count": 276,
+      "fdr_coldspot_count": 343,
+      "cluster_count": 22,
+      "observation_coverage_pct": 100.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "hyderabad-2026-04-01-H001",
+      "observation_date": "2026-04-01",
+      "cell_count": 19,
+      "area_km2": 4.749999999999563,
+      "mean_observed_lst_celsius": 41.982406716945064,
+      "max_observed_lst_celsius": 44.7683895335478,
+      "mean_gi_z_score": 3.4739859877219272,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H002",
+      "observation_date": "2026-04-01",
+      "cell_count": 7,
+      "area_km2": 1.75000000000016,
+      "mean_observed_lst_celsius": 42.006007073365154,
+      "max_observed_lst_celsius": 44.11075367647059,
+      "mean_gi_z_score": 3.4417793282201274,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H003",
+      "observation_date": "2026-04-01",
+      "cell_count": 28,
+      "area_km2": 7.000000000001833,
+      "mean_observed_lst_celsius": 41.99235972801883,
+      "max_observed_lst_celsius": 45.026363808391004,
+      "mean_gi_z_score": 3.601339725392301,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H004",
+      "observation_date": "2026-04-01",
+      "cell_count": 71,
+      "area_km2": 17.749999999998533,
+      "mean_observed_lst_celsius": 42.951509201397094,
+      "max_observed_lst_celsius": 47.592152315027576,
+      "mean_gi_z_score": 4.689406608457517,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H005",
+      "observation_date": "2026-04-01",
+      "cell_count": 5,
+      "area_km2": 1.2500000000001308,
+      "mean_observed_lst_celsius": 42.10788874114674,
+      "max_observed_lst_celsius": 43.30887759515571,
+      "mean_gi_z_score": 3.231338085915651,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H006",
+      "observation_date": "2026-04-01",
+      "cell_count": 2,
+      "area_km2": 0.5000000000009605,
+      "mean_observed_lst_celsius": 41.93110746495864,
+      "max_observed_lst_celsius": 42.22882080078125,
+      "mean_gi_z_score": 2.773850622803108,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H007",
+      "observation_date": "2026-04-01",
+      "cell_count": 10,
+      "area_km2": 2.500000000000422,
+      "mean_observed_lst_celsius": 42.16376249055961,
+      "max_observed_lst_celsius": 43.251258850097656,
+      "mean_gi_z_score": 3.1562107943483704,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H008",
+      "observation_date": "2026-04-01",
+      "cell_count": 3,
+      "area_km2": 0.7499999999997236,
+      "mean_observed_lst_celsius": 41.53423178209703,
+      "max_observed_lst_celsius": 41.928619701557096,
+      "mean_gi_z_score": 2.87372799409397,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H009",
+      "observation_date": "2026-04-01",
+      "cell_count": 8,
+      "area_km2": 2.0000000000004947,
+      "mean_observed_lst_celsius": 41.67524904033304,
+      "max_observed_lst_celsius": 44.381798767301035,
+      "mean_gi_z_score": 3.048622419676514,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H010",
+      "observation_date": "2026-04-01",
+      "cell_count": 1,
+      "area_km2": 0.2500000000005821,
+      "mean_observed_lst_celsius": 42.14444508272059,
+      "max_observed_lst_celsius": 42.14444508272059,
+      "mean_gi_z_score": 2.8276471958279226,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H011",
+      "observation_date": "2026-04-01",
+      "cell_count": 1,
+      "area_km2": 0.24999999999951977,
+      "mean_observed_lst_celsius": 43.663319307215076,
+      "max_observed_lst_celsius": 43.663319307215076,
+      "mean_gi_z_score": 2.8537749140836977,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H012",
+      "observation_date": "2026-04-01",
+      "cell_count": 2,
+      "area_km2": 0.4999999999992142,
+      "mean_observed_lst_celsius": 41.53778329605049,
+      "max_observed_lst_celsius": 41.69949879365809,
+      "mean_gi_z_score": 2.9501122743188635,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H013",
+      "observation_date": "2026-04-01",
+      "cell_count": 19,
+      "area_km2": 4.749999999999985,
+      "mean_observed_lst_celsius": 41.940275127999314,
+      "max_observed_lst_celsius": 43.302513122558594,
+      "mean_gi_z_score": 3.275999512166909,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H014",
+      "observation_date": "2026-04-01",
+      "cell_count": 23,
+      "area_km2": 5.750000000001339,
+      "mean_observed_lst_celsius": 42.350782551370166,
+      "max_observed_lst_celsius": 44.136802673339844,
+      "mean_gi_z_score": 3.540065802343141,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H015",
+      "observation_date": "2026-04-01",
+      "cell_count": 1,
+      "area_km2": 0.2500000000003638,
+      "mean_observed_lst_celsius": 41.68333017949827,
+      "max_observed_lst_celsius": 41.68333017949827,
+      "mean_gi_z_score": 2.712282480696785,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H016",
+      "observation_date": "2026-04-01",
+      "cell_count": 11,
+      "area_km2": 2.750000000000407,
+      "mean_observed_lst_celsius": 41.64752236864559,
+      "max_observed_lst_celsius": 42.8663089316609,
+      "mean_gi_z_score": 3.0408831497251403,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H017",
+      "observation_date": "2026-04-01",
+      "cell_count": 19,
+      "area_km2": 4.750000000000059,
+      "mean_observed_lst_celsius": 42.76016178593091,
+      "max_observed_lst_celsius": 46.735462861902576,
+      "mean_gi_z_score": 3.878880350786565,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H018",
+      "observation_date": "2026-04-01",
+      "cell_count": 14,
+      "area_km2": 3.500000000001353,
+      "mean_observed_lst_celsius": 42.0657233343346,
+      "max_observed_lst_celsius": 42.82846248851103,
+      "mean_gi_z_score": 3.4374360842508875,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H019",
+      "observation_date": "2026-04-01",
+      "cell_count": 7,
+      "area_km2": 1.75000000000016,
+      "mean_observed_lst_celsius": 42.44601531695802,
+      "max_observed_lst_celsius": 43.211322718425606,
+      "mean_gi_z_score": 3.424485560264612,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H020",
+      "observation_date": "2026-04-01",
+      "cell_count": 14,
+      "area_km2": 3.499999999999876,
+      "mean_observed_lst_celsius": 41.759250091798215,
+      "max_observed_lst_celsius": 43.3205135569853,
+      "mean_gi_z_score": 3.008496369215861,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H021",
+      "observation_date": "2026-04-01",
+      "cell_count": 9,
+      "area_km2": 2.2500000000008007,
+      "mean_observed_lst_celsius": 42.73686881657186,
+      "max_observed_lst_celsius": 45.73089451773357,
+      "mean_gi_z_score": 3.786058936357053,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "hyderabad-2026-04-01-H022",
+      "observation_date": "2026-04-01",
+      "cell_count": 2,
+      "area_km2": 0.5000000000005166,
+      "mean_observed_lst_celsius": 41.90594123391544,
+      "max_observed_lst_celsius": 42.06216251148897,
+      "mean_gi_z_score": 2.8381086177850117,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}

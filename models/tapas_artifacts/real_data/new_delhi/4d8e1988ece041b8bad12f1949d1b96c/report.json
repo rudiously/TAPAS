@@ -1,0 +1,907 @@
+{
+  "available": true,
+  "mode": "real_data",
+  "run_id": "4d8e1988ece041b8bad12f1949d1b96c",
+  "notice": null,
+  "scope": "new_delhi",
+  "training_sample_count": 32480,
+  "training_grid_count": 10302,
+  "training_cities": [
+    "new_delhi"
+  ],
+  "observation_dates": [
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-22",
+    "2026-04-23"
+  ],
+  "features": [
+    "ndvi_mean",
+    "ndbi_mean",
+    "ndwi_mean",
+    "estimated_albedo",
+    "frac_vegetation",
+    "frac_water"
+  ],
+  "feature_definitions": {
+    "ndvi_mean": "Mean normalised difference vegetation index",
+    "ndbi_mean": "Mean normalised difference built-up index",
+    "ndwi_mean": "Mean normalised difference water index",
+    "estimated_albedo": "Estimated broadband surface reflectance fraction",
+    "frac_vegetation": "Vegetated surface fraction",
+    "frac_water": "Water surface fraction"
+  },
+  "constraint_vector": [
+    -1,
+    0,
+    0,
+    -1,
+    -1,
+    0
+  ],
+  "validation": {
+    "spatial_block": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 1.6105463762732395,
+          "mae": 1.2329175993490877,
+          "r2": 0.6545648832641037,
+          "testing_sample_count": 32480,
+          "per_fold": {
+            "0": {
+              "rmse": 1.5753743822286101,
+              "mae": 1.1899307921380697,
+              "r2": 0.6803655481806503
+            },
+            "1": {
+              "rmse": 1.6217212307866284,
+              "mae": 1.2441565992622607,
+              "r2": 0.6296880925692978
+            },
+            "2": {
+              "rmse": 1.61031246820556,
+              "mae": 1.2488684193719024,
+              "r2": 0.6471864472065807
+            },
+            "3": {
+              "rmse": 1.6342022506064966,
+              "mae": 1.2487430242218607,
+              "r2": 0.6569405933006899
+            }
+          },
+          "per_date": {
+            "2026-04-14": {
+              "rmse": 2.1345564114784,
+              "mae": 1.83401561318395,
+              "r2": 0.31018247660479137,
+              "count": 6265
+            },
+            "2026-04-15": {
+              "rmse": 1.4768604015657767,
+              "mae": 1.1452269333890834,
+              "r2": 0.6164749521488748,
+              "count": 10230
+            },
+            "2026-04-22": {
+              "rmse": 1.518468536080756,
+              "mae": 1.1093851523409939,
+              "r2": 0.6877799244243106,
+              "count": 5683
+            },
+            "2026-04-23": {
+              "rmse": 1.4032841660701096,
+              "mae": 1.0225925510519052,
+              "r2": 0.6631855435602501,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.6105463762732395,
+              "mae": 1.2329175993490877,
+              "r2": 0.6545648832641037,
+              "testing_sample_count": 32480
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 1.520245670379131,
+          "mae": 1.1754995173159362,
+          "r2": 0.6922149181329209,
+          "testing_sample_count": 32480,
+          "per_fold": {
+            "0": {
+              "rmse": 1.4911508956866761,
+              "mae": 1.1464218462673201,
+              "r2": 0.7136288832333326
+            },
+            "1": {
+              "rmse": 1.5204410173179135,
+              "mae": 1.1787437805311696,
+              "r2": 0.6744974263477337
+            },
+            "2": {
+              "rmse": 1.5048816333578798,
+              "mae": 1.1686983902407095,
+              "r2": 0.6918730876762396
+            },
+            "3": {
+              "rmse": 1.5635521144707787,
+              "mae": 1.208151121719331,
+              "r2": 0.6859618241045017
+            }
+          },
+          "per_date": {
+            "2026-04-14": {
+              "rmse": 2.06386664546345,
+              "mae": 1.792114415409436,
+              "r2": 0.3551150913116692,
+              "count": 6265
+            },
+            "2026-04-15": {
+              "rmse": 1.398345386275127,
+              "mae": 1.0964513889930705,
+              "r2": 0.6561700150268612,
+              "count": 10230
+            },
+            "2026-04-22": {
+              "rmse": 1.4429779824076,
+              "mae": 1.056886376631882,
+              "r2": 0.7180522464325461,
+              "count": 5683
+            },
+            "2026-04-23": {
+              "rmse": 1.2672228482209322,
+              "mae": 0.94444229490229,
+              "r2": 0.7253336455751758,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.520245670379131,
+              "mae": 1.1754995173159362,
+              "r2": 0.6922149181329209,
+              "testing_sample_count": 32480
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 1.607331371060704,
+          "mae": 1.2287166505467377,
+          "r2": 0.6559426358584016,
+          "testing_sample_count": 32480,
+          "per_fold": {
+            "0": {
+              "rmse": 1.5731927325815185,
+              "mae": 1.196930531280688,
+              "r2": 0.6812502236578586
+            },
+            "1": {
+              "rmse": 1.632767729577389,
+              "mae": 1.2465004115899896,
+              "r2": 0.6246260857662951
+            },
+            "2": {
+              "rmse": 1.5645358316121631,
+              "mae": 1.2084965603778757,
+              "r2": 0.6669603232403729
+            },
+            "3": {
+              "rmse": 1.6569455309821923,
+              "mae": 1.2629561836170726,
+              "r2": 0.6473253957239856
+            }
+          },
+          "per_date": {
+            "2026-04-14": {
+              "rmse": 2.171812820365969,
+              "mae": 1.8536876983067498,
+              "r2": 0.2858922702513391,
+              "count": 6265
+            },
+            "2026-04-15": {
+              "rmse": 1.4712220960815465,
+              "mae": 1.1490958758279795,
+              "r2": 0.6193977789120167,
+              "count": 10230
+            },
+            "2026-04-22": {
+              "rmse": 1.5434712759741802,
+              "mae": 1.122030360898666,
+              "r2": 0.677413392673478,
+              "count": 5683
+            },
+            "2026-04-23": {
+              "rmse": 1.3465862331012812,
+              "mae": 0.9865670771849062,
+              "r2": 0.6898528361582932,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.607331371060704,
+              "mae": 1.2287166505467377,
+              "r2": 0.6559426358584016,
+              "testing_sample_count": 32480
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 24356,
+          "testing_sample_count": 8124,
+          "training_grid_count": 7724,
+          "testing_grid_count": 2578,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        },
+        {
+          "training_sample_count": 24361,
+          "testing_sample_count": 8119,
+          "training_grid_count": 7727,
+          "testing_grid_count": 2575,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        },
+        {
+          "training_sample_count": 24362,
+          "testing_sample_count": 8118,
+          "training_grid_count": 7718,
+          "testing_grid_count": 2584,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        },
+        {
+          "training_sample_count": 24361,
+          "testing_sample_count": 8119,
+          "training_grid_count": 7737,
+          "testing_grid_count": 2565,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_dates": [
+            "2026-04-14",
+            "2026-04-15",
+            "2026-04-22",
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        }
+      ]
+    },
+    "temporal_holdout": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 1.5830692061046245,
+          "mae": 1.151269114092368,
+          "r2": 0.5713535058886938,
+          "testing_sample_count": 10302,
+          "per_fold": {
+            "0": {
+              "rmse": 1.5830692061046245,
+              "mae": 1.151269114092368,
+              "r2": 0.5713535058886938
+            }
+          },
+          "per_date": {
+            "2026-04-23": {
+              "rmse": 1.5830692061046245,
+              "mae": 1.151269114092368,
+              "r2": 0.5713535058886938,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.5830692061046245,
+              "mae": 1.151269114092368,
+              "r2": 0.5713535058886938,
+              "testing_sample_count": 10302
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 1.4619930144338416,
+          "mae": 1.1065322277754168,
+          "r2": 0.6344135684341332,
+          "testing_sample_count": 10302,
+          "per_fold": {
+            "0": {
+              "rmse": 1.4619930144338416,
+              "mae": 1.1065322277754168,
+              "r2": 0.6344135684341332
+            }
+          },
+          "per_date": {
+            "2026-04-23": {
+              "rmse": 1.4619930144338416,
+              "mae": 1.1065322277754168,
+              "r2": 0.6344135684341332,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.4619930144338416,
+              "mae": 1.1065322277754168,
+              "r2": 0.6344135684341332,
+              "testing_sample_count": 10302
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 1.5391581790240558,
+          "mae": 1.152303435490525,
+          "r2": 0.5948032224564581,
+          "testing_sample_count": 10302,
+          "per_fold": {
+            "0": {
+              "rmse": 1.5391581790240558,
+              "mae": 1.152303435490525,
+              "r2": 0.5948032224564581
+            }
+          },
+          "per_date": {
+            "2026-04-23": {
+              "rmse": 1.5391581790240558,
+              "mae": 1.152303435490525,
+              "r2": 0.5948032224564581,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.5391581790240558,
+              "mae": 1.152303435490525,
+              "r2": 0.5948032224564581,
+              "testing_sample_count": 10302
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 16495,
+          "testing_sample_count": 10302,
+          "training_grid_count": 10230,
+          "testing_grid_count": 10302,
+          "shared_grid_count": 10230,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15"
+          ],
+          "testing_dates": [
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        }
+      ]
+    },
+    "joint_holdout": {
+      "status": "evaluated",
+      "models": {
+        "ridge": {
+          "rmse": 1.5899455979167747,
+          "mae": 1.1531067936475046,
+          "r2": 0.5676215870798405,
+          "testing_sample_count": 10302,
+          "per_fold": {
+            "0": {
+              "rmse": 1.6485798889396703,
+              "mae": 1.1231640403026566,
+              "r2": 0.5939504245258784
+            },
+            "1": {
+              "rmse": 1.4953522776144328,
+              "mae": 1.1441705126452044,
+              "r2": 0.5616962273471747
+            },
+            "2": {
+              "rmse": 1.5730719917552463,
+              "mae": 1.1825891379023838,
+              "r2": 0.5426203920848587
+            },
+            "3": {
+              "rmse": 1.6382396646546966,
+              "mae": 1.162471691951338,
+              "r2": 0.5645362736883809
+            }
+          },
+          "per_date": {
+            "2026-04-23": {
+              "rmse": 1.5899455979167747,
+              "mae": 1.1531067936475046,
+              "r2": 0.5676215870798405,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.5899455979167747,
+              "mae": 1.1531067936475046,
+              "r2": 0.5676215870798405,
+              "testing_sample_count": 10302
+            }
+          }
+        },
+        "unconstrained": {
+          "rmse": 1.4899033415715777,
+          "mae": 1.1256831239652778,
+          "r2": 0.6203217997495407,
+          "testing_sample_count": 10302,
+          "per_fold": {
+            "0": {
+              "rmse": 1.56870065121938,
+              "mae": 1.1469740786229512,
+              "r2": 0.6323460643926047
+            },
+            "1": {
+              "rmse": 1.4301022277962188,
+              "mae": 1.1086374289670613,
+              "r2": 0.599112659416811
+            },
+            "2": {
+              "rmse": 1.4210866906731556,
+              "mae": 1.0893816756217476,
+              "r2": 0.6267320129115916
+            },
+            "3": {
+              "rmse": 1.5344997697442508,
+              "mae": 1.1579667598454364,
+              "r2": 0.6179407082640558
+            }
+          },
+          "per_date": {
+            "2026-04-23": {
+              "rmse": 1.4899033415715777,
+              "mae": 1.1256831239652778,
+              "r2": 0.6203217997495407,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.4899033415715777,
+              "mae": 1.1256831239652778,
+              "r2": 0.6203217997495407,
+              "testing_sample_count": 10302
+            }
+          }
+        },
+        "constrained": {
+          "rmse": 1.5629469260015298,
+          "mae": 1.156434679819983,
+          "r2": 0.5821812406640907,
+          "testing_sample_count": 10302,
+          "per_fold": {
+            "0": {
+              "rmse": 1.6756755228823872,
+              "mae": 1.1779593290558064,
+              "r2": 0.5804932846517318
+            },
+            "1": {
+              "rmse": 1.5066842613071247,
+              "mae": 1.1468837928217714,
+              "r2": 0.55502800472564
+            },
+            "2": {
+              "rmse": 1.4398272030117345,
+              "mae": 1.1062609266805776,
+              "r2": 0.6168221910616034
+            },
+            "3": {
+              "rmse": 1.619162000283138,
+              "mae": 1.1949344717898323,
+              "r2": 0.5746193633519006
+            }
+          },
+          "per_date": {
+            "2026-04-23": {
+              "rmse": 1.5629469260015298,
+              "mae": 1.156434679819983,
+              "r2": 0.5821812406640907,
+              "count": 10302
+            }
+          },
+          "cities": {
+            "new_delhi": {
+              "rmse": 1.5629469260015298,
+              "mae": 1.156434679819983,
+              "r2": 0.5821812406640907,
+              "testing_sample_count": 10302
+            }
+          }
+        }
+      },
+      "folds": [
+        {
+          "training_sample_count": 12361,
+          "testing_sample_count": 2578,
+          "training_grid_count": 7654,
+          "testing_grid_count": 2578,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15"
+          ],
+          "testing_dates": [
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        },
+        {
+          "training_sample_count": 12378,
+          "testing_sample_count": 2575,
+          "training_grid_count": 7679,
+          "testing_grid_count": 2575,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15"
+          ],
+          "testing_dates": [
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        },
+        {
+          "training_sample_count": 12358,
+          "testing_sample_count": 2584,
+          "training_grid_count": 7661,
+          "testing_grid_count": 2584,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15"
+          ],
+          "testing_dates": [
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        },
+        {
+          "training_sample_count": 12388,
+          "testing_sample_count": 2565,
+          "training_grid_count": 7696,
+          "testing_grid_count": 2565,
+          "shared_grid_count": 0,
+          "training_dates": [
+            "2026-04-14",
+            "2026-04-15"
+          ],
+          "testing_dates": [
+            "2026-04-23"
+          ],
+          "testing_cities": [
+            "new_delhi"
+          ]
+        }
+      ]
+    },
+    "leave_one_city_out": {
+      "status": "not_requested",
+      "reason": "Method not requested."
+    }
+  },
+  "provenance": {
+    "new_delhi": {
+      "path": "data/real/new_delhi/offline_798587c4eea0288e/observations.parquet",
+      "sha256": "6a487a6b6dc247910d95c8d58dfcde129b90855e56c077a409415b67d784a9f2",
+      "satellite_sources": [
+        {
+          "id": "LC09_L2SP_147040_20260414_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-14T05:24:48.913414Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC09_L2SP_147040_20260414_20260415_02_T1/LC09_L2SP_147040_20260414_20260415_02_T1_ST_QA.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000494,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R10m/T43RFN_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/GRANULE/L2A_T43RFN_A008369_20260413T053935/IMG_DATA/R20m/T43RFN_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFN_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 7.400556,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R10m/T43RGN_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/GRANULE/L2A_T43RGN_A008369_20260413T053935/IMG_DATA/R20m/T43RGN_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GN/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGN_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 8.098898,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R10m/T43RGM_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/GRANULE/L2A_T43RGM_A008369_20260413T053935/IMG_DATA/R20m/T43RGM_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RGM_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-13T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 15.674032,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R10m/T43RFM_20260413T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/GRANULE/L2A_T43RFM_A008369_20260413T053935/IMG_DATA/R20m/T43RFM_20260413T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/13/S2C_MSIL2A_20260413T053021_N0512_R105_T43RFM_20260413T084816.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC08_L2SP_146040_20260415_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-15T05:18:25.155105Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC08_L2SP_146040_20260415_20260424_02_T1/LC08_L2SP_146040_20260415_20260424_02_T1_ST_QA.TIF"
+          }
+        },
+        {
+          "id": "LC08_L2SP_147040_20260422_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-22T05:24:33.622570Z",
+          "platform": "landsat-8",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.01,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/147/040/LC08_L2SP_147040_20260422_20260501_02_T1/LC08_L2SP_147040_20260422_20260501_02_T1_ST_QA.TIF"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-23T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000153,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R10m/T43RFM_20260423T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/GRANULE/L2A_T43RFM_A008512_20260423T053343/IMG_DATA/R20m/T43RFM_20260423T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/FM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RFM_20260423T084910.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910",
+          "collection": "sentinel-2-l2a",
+          "acquired_at": "2026-04-23T05:30:21.025000Z",
+          "platform": "Sentinel-2C",
+          "processing_level": null,
+          "published_pixel_spacing_m": null,
+          "scene_cloud_cover_pct": 0.000405,
+          "assets": {
+            "B02": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B02_10m.tif",
+            "B03": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B03_10m.tif",
+            "B04": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B04_10m.tif",
+            "B08": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R10m/T43RGM_20260423T053021_B08_10m.tif",
+            "B11": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_B11_20m.tif",
+            "B12": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_B12_20m.tif",
+            "SCL": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/GRANULE/L2A_T43RGM_A008512_20260423T053343/IMG_DATA/R20m/T43RGM_20260423T053021_SCL_20m.tif",
+            "product-metadata": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/43/R/GM/2026/04/23/S2C_MSIL2A_20260423T053021_N0512_R105_T43RGM_20260423T084910.SAFE/MTD_MSIL2A.xml"
+          }
+        },
+        {
+          "id": "LC09_L2SP_146040_20260423_02_T1",
+          "collection": "landsat-c2-l2",
+          "acquired_at": "2026-04-23T05:18:36.475446Z",
+          "platform": "landsat-9",
+          "processing_level": null,
+          "published_pixel_spacing_m": 30,
+          "scene_cloud_cover_pct": 0.0,
+          "assets": {
+            "lwir11": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_ST_B10.TIF",
+            "qa_pixel": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_QA_PIXEL.TIF",
+            "qa": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/146/040/LC09_L2SP_146040_20260423_20260424_02_T1/LC09_L2SP_146040_20260423_20260424_02_T1_ST_QA.TIF"
+          }
+        }
+      ],
+      "verified_predictor_sources": {
+        "ndvi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "ndbi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "ndwi_mean": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "estimated_albedo": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "frac_vegetation": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        },
+        "frac_water": {
+          "verified": true,
+          "source": "Planetary Computer Sentinel-2 L2A BOA and SCL",
+          "scene_ids": [
+            "S2C_MSIL2A_20260413T053021_R105_T43RFM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RFN_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGM_20260413T084816",
+            "S2C_MSIL2A_20260413T053021_R105_T43RGN_20260413T084816",
+            "S2C_MSIL2A_20260423T053021_R105_T43RFM_20260423T084910",
+            "S2C_MSIL2A_20260423T053021_R105_T43RGM_20260423T084910"
+          ]
+        }
+      }
+    }
+  },
+  "settings": {
+    "trees": 40,
+    "rows_per_city_location_limit": 0,
+    "seed": 42,
+    "block_m": 2500
+  },
+  "explanation": "Exact TreeSHAP on fitted model reference rows. Contributions describe the model.",
+  "rejected_cities": {}
+}

@@ -1,0 +1,209 @@
+{
+  "city": "new_delhi",
+  "city_name": "New Delhi",
+  "available": true,
+  "observations_available": true,
+  "reason": null,
+  "method": "getis_ord_gi_star",
+  "data_quality_status": "legacy_satellite_qa_unverified",
+  "data_classification": "real_legacy_validation",
+  "pixel_qa_verified": false,
+  "sources": [
+    {
+      "id": "LC08_L2SP_147040_20260609_02_T1",
+      "acquired_at": "2026-06-09T05:24:07.129771Z",
+      "platform": "landsat-8",
+      "source": "Landsat Collection 2 Level-2 Surface Temperature (USGS/NASA, via Microsoft Planetary Computer)",
+      "scene_cloud_cover_pct": 0.0,
+      "files": [
+        "data/processed/new_delhi/landsat_validation.geojson",
+        "data/processed/new_delhi/landsat_validation_meta.json"
+      ]
+    }
+  ],
+  "observation_acquisition_dates": [
+    "2026-06-09"
+  ],
+  "observation_coverage_pct": 68.82148692810458,
+  "total_grid_cells": 9792,
+  "observed_lst_celsius": {
+    "min": 36.0842749783737,
+    "max": 58.115516662597656,
+    "mean": 46.63846996601642
+  },
+  "valid_grid_cells": 6739,
+  "analysis_dates": [
+    "2026-06-09"
+  ],
+  "notice": "Exploratory analysis of legacy Landsat-derived observations. Pixel-level QA has not been independently verified.",
+  "radius_m": 750.0,
+  "fdr_alpha": 0.05,
+  "date_stats": [
+    {
+      "observation_date": "2026-06-09",
+      "valid_cells": 6739,
+      "evaluated_cells": 6739,
+      "isolated_cells": 0,
+      "mean_observed_lst_celsius": 46.63846996601642,
+      "max_observed_lst_celsius": 58.115516662597656,
+      "nominal_hotspot_count": 1783,
+      "nominal_coldspot_count": 1985,
+      "nominal_class_counts": {
+        "not_significant": 2971,
+        "very_hot_hotspot": 1192,
+        "very_cold_coldspot": 1154,
+        "cold_coldspot": 532,
+        "hot_hotspot": 356,
+        "moderate_coldspot": 299,
+        "moderate_hotspot": 235
+      },
+      "fdr_hotspot_count": 1343,
+      "fdr_coldspot_count": 1387,
+      "cluster_count": 14,
+      "observation_coverage_pct": 68.82148692810458
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": "new_delhi-2026-06-09-H001",
+      "observation_date": "2026-06-09",
+      "cell_count": 249,
+      "area_km2": 62.25000000000288,
+      "mean_observed_lst_celsius": 50.75263870001134,
+      "max_observed_lst_celsius": 54.84449678308823,
+      "mean_gi_z_score": 3.6109857681122626,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H002",
+      "observation_date": "2026-06-09",
+      "cell_count": 826,
+      "area_km2": 206.50000000000387,
+      "mean_observed_lst_celsius": 51.776042908395624,
+      "max_observed_lst_celsius": 58.115516662597656,
+      "mean_gi_z_score": 4.525238491297799,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H003",
+      "observation_date": "2026-06-09",
+      "cell_count": 1,
+      "area_km2": 0.2500000000001164,
+      "mean_observed_lst_celsius": 50.93464570886948,
+      "max_observed_lst_celsius": 50.93464570886948,
+      "mean_gi_z_score": 2.5521855302389604,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H004",
+      "observation_date": "2026-06-09",
+      "cell_count": 1,
+      "area_km2": 0.2500000000006112,
+      "mean_observed_lst_celsius": 49.23590911548443,
+      "max_observed_lst_celsius": 49.23590911548443,
+      "mean_gi_z_score": 2.335030441716577,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H005",
+      "observation_date": "2026-06-09",
+      "cell_count": 5,
+      "area_km2": 1.249999999998923,
+      "mean_observed_lst_celsius": 49.90057616712313,
+      "max_observed_lst_celsius": 50.80816122404844,
+      "mean_gi_z_score": 2.6856719719959363,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H006",
+      "observation_date": "2026-06-09",
+      "cell_count": 7,
+      "area_km2": 1.7500000000004947,
+      "mean_observed_lst_celsius": 52.040154029518085,
+      "max_observed_lst_celsius": 56.08672736672794,
+      "mean_gi_z_score": 3.1692143774097965,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H007",
+      "observation_date": "2026-06-09",
+      "cell_count": 17,
+      "area_km2": 4.250000000001222,
+      "mean_observed_lst_celsius": 50.45640057874944,
+      "max_observed_lst_celsius": 52.54985046386719,
+      "mean_gi_z_score": 2.6900616228563683,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H008",
+      "observation_date": "2026-06-09",
+      "cell_count": 12,
+      "area_km2": 3.0000000000022706,
+      "mean_observed_lst_celsius": 50.09268290553814,
+      "max_observed_lst_celsius": 52.22557580017301,
+      "mean_gi_z_score": 2.5867719218768106,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H009",
+      "observation_date": "2026-06-09",
+      "cell_count": 39,
+      "area_km2": 9.750000000001457,
+      "mean_observed_lst_celsius": 50.733601200623966,
+      "max_observed_lst_celsius": 52.24276532763841,
+      "mean_gi_z_score": 3.219062118868407,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H010",
+      "observation_date": "2026-06-09",
+      "cell_count": 82,
+      "area_km2": 20.500000000002064,
+      "mean_observed_lst_celsius": 50.083237106529715,
+      "max_observed_lst_celsius": 53.2095947265625,
+      "mean_gi_z_score": 3.0278553870890463,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H011",
+      "observation_date": "2026-06-09",
+      "cell_count": 1,
+      "area_km2": 0.2500000000003492,
+      "mean_observed_lst_celsius": 45.30408477783203,
+      "max_observed_lst_celsius": 45.30408477783203,
+      "mean_gi_z_score": 2.4033609486506102,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H012",
+      "observation_date": "2026-06-09",
+      "cell_count": 1,
+      "area_km2": 0.250000000000844,
+      "mean_observed_lst_celsius": 48.76002919550173,
+      "max_observed_lst_celsius": 48.76002919550173,
+      "mean_gi_z_score": 2.5569659961041387,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H013",
+      "observation_date": "2026-06-09",
+      "cell_count": 16,
+      "area_km2": 3.999999999999389,
+      "mean_observed_lst_celsius": 50.0505466708675,
+      "max_observed_lst_celsius": 52.57066434972427,
+      "mean_gi_z_score": 2.840299053002106,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    },
+    {
+      "cluster_id": "new_delhi-2026-06-09-H014",
+      "observation_date": "2026-06-09",
+      "cell_count": 86,
+      "area_km2": 21.50000000000087,
+      "mean_observed_lst_celsius": 50.30643007716576,
+      "max_observed_lst_celsius": 54.162403779871326,
+      "mean_gi_z_score": 3.1532698384167785,
+      "statistical_significance": "benjamini_hochberg_fdr_significant_hot_cells"
+    }
+  ],
+  "hotspot_geojson_available": true
+}
